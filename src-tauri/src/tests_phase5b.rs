@@ -321,7 +321,11 @@ async fn ssh_parallel_limit_and_progress_over_two_servers() {
             }
         }
         if mine.iter().all(|x| x.state.is_finished()) {
-            assert!(mine.iter().all(|x| x.state == TransferState::Completed));
+            // Diagnostics for CI: the full state (error, counts) of each one.
+            assert!(
+                mine.iter().all(|x| x.state == TransferState::Completed),
+                "not all completed: {mine:#?}"
+            );
             break;
         }
         tokio::time::sleep(Duration::from_millis(50)).await;

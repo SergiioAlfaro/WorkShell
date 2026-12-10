@@ -152,6 +152,12 @@ jobs:
       - run: npm ci && npm run build
       - run: scripts/test-servers.sh up
       - run: SSHM_TEST_SSH=1 cargo test --workspace
+      # Diagnostics: disk space of the runner and of the test servers.
+      - if: always()
+        run: |
+          df -h
+          docker system df
+          for c in $(docker ps --format '{{.Names}}'); do echo "== $c"; docker exec "$c" df -h /tmp /var/tmp || true; done
       - run: SSHM_TEST_SSH=1 cargo test --release -p sshm-ssh --test openssh -- --ignored --test-threads=1 --nocapture
       - run: SSHM_TEST_SSH=1 cargo test --release -p sshm-transfer --test sftp -- --ignored --nocapture
       - run: SSHM_TEST_SSH=1 SSHM_TEST_DOCKER=1 cargo test -p workshell tests_phase5b -- --test-threads=1
