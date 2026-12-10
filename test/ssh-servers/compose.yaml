@@ -1,0 +1,75 @@
+# Test servers. Start with: scripts/test-servers.sh up
+# Every port is bound to 127.0.0.1 only.
+name: sshm-test
+
+x-server: &server
+  build: { context: ., network: host, args: { BASE: "${SSHM_TEST_BASE:-debian:13}" } }
+  volumes: ["./.keys:/keys:ro"]
+  restart: "no"
+
+services:
+  debian13:
+    <<: *server
+    hostname: debian13
+    environment: { SSHM_TEST_NAME: debian13 }
+    ports: ["127.0.0.1:2201:22"]
+  ubuntu2404:
+    <<: *server
+    hostname: ubuntu2404
+    environment: { SSHM_TEST_NAME: ubuntu2404 }
+    build: { context: ., network: host, args: { BASE: "${SSHM_TEST_BASE_UBUNTU:-ubuntu:24.04}" } }
+    ports: ["127.0.0.1:2202:22"]
+  sftp-off:
+    <<: *server
+    hostname: sftp-off
+    environment: { SSHM_TEST_NAME: sftp-off }
+    build: { context: ., network: host, args: { BASE: "${SSHM_TEST_BASE:-debian:13}", SFTP: "off" } }
+    ports: ["127.0.0.1:2203:22"]
+  scp-off:
+    <<: *server
+    hostname: scp-off
+    environment: { SSHM_TEST_NAME: scp-off }
+    build: { context: ., network: host, args: { BASE: "${SSHM_TEST_BASE:-debian:13}", SCP: "off" } }
+    ports: ["127.0.0.1:2204:22"]
+  busybox:
+    # BusyBox userland and ash shell (stands in for Alpine; RNF-44).
+    <<: *server
+    hostname: busybox
+    environment: { SSHM_TEST_NAME: busybox }
+    build: { context: ., network: host, args: { BASE: "${SSHM_TEST_BASE:-debian:13}", BUSYBOX: "on" } }
+    ports: ["127.0.0.1:2206:22"]
+  monitor-lab:
+    # Throw-away server the monitor tests may break (hide files, remove tools).
+    <<: *server
+    hostname: monitor-lab
+    environment: { SSHM_TEST_NAME: monitor-lab }
+    build: { context: ., network: host, args: { BASE: "${SSHM_TEST_BASE:-debian:13}", BUSYBOX: "installed" } }
+    ports: ["127.0.0.1:2207:22"]
+    # Lets the tests bind-mount over /proc files (e.g. hide /proc/meminfo).
+    cap_add: [SYS_ADMIN]
+    security_opt: ["apparmor=unconfined"]
+  bastion:
+    <<: *server
+    hostname: bastion
+    environment: { SSHM_TEST_NAME: bastion }
+    ports: ["127.0.0.1:2205:22"]
+    networks: [default, internal]
+  internal:
+    # Reachable only through the bastion (ProxyJump tests).
+    <<: *server
+    networks: [internal]
+
+  knock:
+    # Port knocking: SSH is closed until TCP 7000, UDP 8000, TCP 9000 arrive
+    # from the same address. Tests reach it by its bridge address (from
+    # `docker inspect`), never through a published port: Docker's proxy
+    # would accept every connection and hide the firewall.
+    <<: *server
+    hostname: knock
+    environment: { SSHM_TEST_NAME: knock, SSHM_KNOCK: "1" }
+    build: { context: ., network: host, args: { BASE: "${SSHM_TEST_BASE:-debian:13}", KNOCK: "on" } }
+    cap_add: [NET_ADMIN, NET_RAW]
+
+networks:
+  internal:
+    internal: true

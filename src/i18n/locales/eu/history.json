@@ -1,0 +1,104 @@
+{
+  "tabs": {
+    "label": "Historia",
+    "activity": "Jarduera",
+    "commands": "Aginduak"
+  },
+  "filters": {
+    "search": "Bilatu",
+    "searchPlaceholder": "Zerbitzaria, bide-izena, fitxategi-izena, errore-kodea…",
+    "server": "Zerbitzaria",
+    "allServers": "Zerbitzari guztiak",
+    "outcome": "Emaitza",
+    "allOutcomes": "Edozein emaitza",
+    "from": "Noiztik",
+    "to": "Noiz arte",
+    "categories": "Kategoriak",
+    "reset": "Kendu iragazkiak"
+  },
+  "categories": {
+    "connection": "Konexioa",
+    "authentication": "Autentifikazioa",
+    "host_key": "Zerbitzariaren gakoa",
+    "transfer": "Transferentzia",
+    "file_operation": "Fitxategi-eragiketa",
+    "security": "Segurtasuna",
+    "application": "Aplikazioa",
+    "error": "Errorea",
+    "bulk_operation": "Eragiketa masiboa"
+  },
+  "outcomes": {
+    "success": "Ondo",
+    "failure": "Huts",
+    "cancelled": "Bertan behera"
+  },
+  "severities": {
+    "info": "Informazioa",
+    "warning": "Abisua",
+    "error": "Errorea"
+  },
+  "columns": {
+    "date": "Data",
+    "category": "Kategoria",
+    "action": "Gertaera",
+    "server": "Zerbitzaria",
+    "outcome": "Emaitza",
+    "duration": "Iraupena"
+  },
+  "ms": "{{value}} ms",
+  "total_one": "Gertaera {{count}}",
+  "total_other": "{{count}} gertaera",
+  "loading": "Kargatzen…",
+  "empty": "Oraindik ez da ezer erregistratu.",
+  "emptyFiltered": "Ez dago iragazki hauekin bat datorren ezer.",
+  "detail": {
+    "title": "Gertaeraren xehetasuna",
+    "date": "Data",
+    "severity": "Larritasuna",
+    "session": "Saioa",
+    "transfer": "Transferentzia",
+    "details": "Xehetasunak"
+  },
+  "export": {
+    "button": "Esportatu",
+    "title": "Esportatu historia",
+    "description": "Uneko iragazkiak betetzen dituzten gertaerak aukeratzen duzun fitxategian gordetzen dira.",
+    "format": "Formatua",
+    "csv": "CSV (kalkulu-orriak)",
+    "json": "JSON",
+    "run": "Aukeratu fitxategia eta esportatu",
+    "secrets": "Pasahitzak, gakoak eta beste sekretu batzuk ez dira inoiz historiaren parte, eta esportazioak sekretu bat izan dezakeen edozein eremu baztertzen du.",
+    "includeCommands_one": "Sartu aginduen historia ere (lerro {{count}})",
+    "includeCommands_other": "Sartu aginduen historia ere ({{count}} lerro)",
+    "includeCommandsHint": "Idatzitako aginduek informazio sentikorra agerian utz dezakete. Lauki hau markatzen baduzu soilik esportatzen dira.",
+    "done_one": "Gertaera {{count}} esportatu da",
+    "done_other": "{{count}} gertaera esportatu dira",
+    "doneCommands": "{{path}} ({{count}} agindu-lerrorekin)"
+  },
+  "clear": {
+    "button": "Garbitu",
+    "title": "Garbitu historia",
+    "description": "Ezabatutako gertaerak ezin dira berreskuratu. Historia garbitu zela erregistratzen da.",
+    "older": "Data honen aurreko gertaerak:",
+    "olderDate": "Data",
+    "server": "Zerbitzari honen gertaera guztiak: {{server}}",
+    "serverHint": "Zerbitzari baten gertaera guztiak (aukeratu lehenago Zerbitzaria iragazkian)",
+    "all": "Jardueraren historia osoa",
+    "run": "Ezabatu",
+    "done_one": "Gertaera {{count}} ezabatu da",
+    "done_other": "{{count}} gertaera ezabatu dira"
+  },
+  "commands": {
+    "on": "Aginduen historia aktibatuta dago: terminaletan idazten dituzun lerroak zifratuta gordetzen dira.",
+    "off": "Aginduen historia desaktibatuta dago (lehenetsia), beraz ez da ezer erregistratzen.",
+    "settings": "Aldatu Ezarpenetan",
+    "approximate": "Gutxi gorabeherakoa: idatzitakoa eta erakutsitakoa erabiliz berreraikitzen da, ez shellak exekutatutakoa. Ez da ezer erregistratzen editoreetan edo pantaila osoko programetan, ezta sarrera ezkutatuta dagoenean ere (pasahitzak).",
+    "empty": "Ez dago agindurik erregistratuta.",
+    "clear": "Ezabatu aginduen historia",
+    "clearTitle": "Aginduen historia ezabatu?",
+    "clearDescription_one": "Lerro {{count}} ezabatuko da. Ezin da desegin.",
+    "clearDescription_other": "{{count}} lerro ezabatuko dira. Ezin da desegin.",
+    "cleared_one": "Lerro {{count}} ezabatu da",
+    "cleared_other": "{{count}} lerro ezabatu dira"
+  }
+}

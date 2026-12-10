@@ -1,0 +1,63 @@
+{
+  "every_one": "Segundoro eguneratzen da",
+  "every_other": "{{count}} segundoro eguneratzen da",
+  "paused": "Pausatuta leihoa ezkutatuta dagoen bitartean",
+  "add": "Monitorizatu beste zerbitzari bat",
+  "choose": "Konektatu zerbitzari bat…",
+  "allWatched": "Zerbitzari guztiak konektatuta daude",
+  "connecting": "Konektatzen…",
+  "connectFailed": "Ezin izan da konektatu",
+  "empty": "Konektatu zerbitzari batera haren PUZa, memoria, diskoak eta piztuta daraman denbora ikusteko. Ez da ezer instalatzen zerbitzarian: fitxategi eta agindu estandarrak soilik irakurtzen dira.",
+  "waiting": "Lehen irakurketaren zain…",
+  "updated_one": "Duela segundo {{count}} eguneratua",
+  "updated_other": "Duela {{count}} segundo eguneratua",
+  "old_one": "Duela segundo {{count}}eko datuak",
+  "old_other": "Duela {{count}} segundoko datuak",
+  "ended": "Saioa itxita",
+  "probeFailed": "Azken irakurketak huts egin du; erakutsitako balioak lehenagokoak dira.",
+  "calculating": "Kalkulatzen… (bi irakurketa behar dira)",
+  "unavailable": "Ez dago erabilgarri",
+  "cpu": {
+    "title": "PUZ",
+    "percent": "% {{value}}",
+    "cores_one": "Nukleo {{count}}",
+    "cores_other": "{{count}} nukleo",
+    "chart": "PUZaren erabilera azken 5 minutuetan"
+  },
+  "memory": {
+    "title": "Memoria",
+    "used": "{{used}} erabilita, guztira {{total}}",
+    "available": "{{value}} erabilgarri",
+    "swap": "swap: {{used}} / {{total}}"
+  },
+  "disks": {
+    "title": "Biltegiratzea",
+    "used": "{{used}} / {{total}}",
+    "none": "Ez dago fitxategi-sistema arruntik",
+    "more_one": "eta {{count}} gehiago",
+    "more_other": "eta {{count}} gehiago"
+  },
+  "uptime": {
+    "title": "Piztuta",
+    "dh": "{{d}} e {{h}} o",
+    "hm": "{{h}} o {{m}} min",
+    "m": "{{m}} min"
+  },
+  "load": {
+    "title": "Batez besteko karga",
+    "hint": "1, 5 eta 15 minutu"
+  },
+  "system": {
+    "title": "Sistema"
+  },
+  "problem": {
+    "line": "{{source}}: {{problem}}",
+    "file_missing": "ez dago edo ezin da irakurri",
+    "command_missing": "agindua ez dago instalatuta",
+    "failed": "huts egin du (irteera-kodea: {{code}})",
+    "unexpected_output": "irteera ezezaguna",
+    "no_output": "erantzunik ez",
+    "notLinux": "Zerbitzariak sistema hau erabiltzen du: {{system}}. Monitoreak Linux soilik onartzen du.",
+    "unsupported": "Zerbitzariak ez du zunda exekutatu (ez du POSIX shellik)."
+  }
+}

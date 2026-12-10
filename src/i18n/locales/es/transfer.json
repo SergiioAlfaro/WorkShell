@@ -1,0 +1,149 @@
+{
+  "local": "Local",
+  "remote": "Remoto",
+  "panel": {
+    "back": "Atrás",
+    "forward": "Adelante",
+    "up": "Carpeta superior",
+    "home": "Carpeta personal",
+    "refresh": "Actualizar (F5)",
+    "path": "Ruta",
+    "newFolder": "Nueva carpeta (F7)",
+    "rename": "Renombrar (F2)",
+    "delete": "Eliminar (Supr)",
+    "showHidden": "Mostrar archivos ocultos",
+    "empty": "Esta carpeta está vacía",
+    "loading": "Cargando…",
+    "items_one": "{{count}} elemento",
+    "items_other": "{{count}} elementos",
+    "selected_one": "{{count}} seleccionado",
+    "selected_other": "{{count}} seleccionados",
+    "lossyName": "Este nombre no es UTF-8 válido y no se puede usar aquí"
+  },
+  "columns": {
+    "name": "Nombre",
+    "size": "Tamaño",
+    "modified": "Modificado",
+    "sortedAsc": ", orden ascendente",
+    "sortedDesc": ", orden descendente"
+  },
+  "server": {
+    "choose": "Elegir servidor",
+    "placeholder": "Selecciona un servidor…",
+    "connecting": "Conectando…",
+    "disconnect": "Cerrar panel remoto",
+    "noServer": "Elige un servidor para ver sus archivos.",
+    "sftpUnavailable": "Este servidor no ofrece SFTP: se usa el modo solo SCP, sin exploración.",
+    "lost": "Se perdió la conexión con el servidor.",
+    "reconnect": "Reconectar",
+    "scpMode": "Modo solo SCP",
+    "scpModeBody": "Este servidor no ofrece SFTP o la conexión está configurada con SCP: no se pueden listar carpetas. Sube a una carpeta que indiques o descarga rutas que conozcas.",
+    "destination": "Carpeta de destino para subir",
+    "downloadPaths": "Rutas para descargar (una por línea)",
+    "downloadPathsHint": "Rutas absolutas en el servidor, p. ej. /var/log/syslog"
+  },
+  "actions": {
+    "upload": "Subir",
+    "download": "Descargar",
+    "uploadTo": "Subir a {{server}}",
+    "downloadFrom": "Descargar de {{server}}"
+  },
+  "dialogs": {
+    "newFolder": "Nueva carpeta",
+    "folderName": "Nombre de la carpeta",
+    "rename": "Renombrar",
+    "newName": "Nuevo nombre",
+    "create": "Crear",
+    "save": "Renombrar",
+    "deleteLocal": "¿Mover a la papelera?",
+    "deleteLocalBody_one": "Se moverá {{count}} elemento a la papelera.",
+    "deleteLocalBody_other": "Se moverán {{count}} elementos a la papelera.",
+    "deleteRemote": "¿Eliminar en {{server}}?",
+    "deleteRemoteBody_one": "Se eliminará {{count}} elemento del servidor de forma definitiva, incluido todo el contenido de las carpetas.",
+    "deleteRemoteBody_other": "Se eliminarán {{count}} elementos del servidor de forma definitiva, incluido todo el contenido de las carpetas.",
+    "typeName": "Este servidor pertenece a un grupo sensible. Escribe su nombre ({{name}}) para confirmar:",
+    "delete": "Eliminar",
+    "moveToTrash": "Mover a la papelera",
+    "trashUnavailable": "La papelera no está disponible",
+    "trashUnavailableBody": "Estos elementos no se pueden mover a la papelera. ¿Eliminarlos definitivamente? No se puede deshacer.",
+    "deletePermanently": "Eliminar definitivamente",
+    "andMore": "…y {{count}} más"
+  },
+  "queue": {
+    "title": "Transferencias",
+    "empty": "Aún no hay transferencias. Selecciona archivos y usa Subir o Descargar, o arrástralos al otro panel.",
+    "cancel": "Cancelar",
+    "cancelAll": "Cancelar todas",
+    "retry": "Reintentar fallidos",
+    "details": "Detalles",
+    "dismiss": "Quitar de la lista",
+    "clearFinished": "Limpiar terminadas",
+    "to": "a",
+    "from": "de",
+    "files": "{{done}} / {{total}} archivos",
+    "speed": "{{speed}}/s",
+    "eta": "quedan {{time}}",
+    "more_one": "+{{count}} más",
+    "more_other": "+{{count}} más",
+    "state": {
+      "queued": "En cola",
+      "running": "En curso",
+      "waiting_conflict": "Esperando tu decisión",
+      "completed": "Completada",
+      "partial": "Completada parcialmente",
+      "failed": "Fallida",
+      "cancelled": "Cancelada",
+      "retrying": "Conexión perdida — reintentando",
+      "interrupted": "Interrumpida (se cerró la aplicación)"
+    },
+    "summary": "{{done}} hechos · {{skipped}} omitidos · {{excluded}} excluidos · {{failed}} fallidos",
+    "attempt": "intento {{attempt}} de {{max}}",
+    "retryIn": "siguiente intento en {{s}} s",
+    "resume": "Reanudar",
+    "protocol": {
+      "sftp": "SFTP",
+      "scp": "SCP"
+    },
+    "unknownTotal": "{{done}} transferidos"
+  },
+  "conflict": {
+    "title": "«{{name}}» ya existe",
+    "body": "El destino en {{server}} ya tiene un elemento con este nombre. No se sustituye nada sin tu decisión.",
+    "source": "Lo que se transfiere",
+    "existing": "Lo que ya hay en el destino",
+    "folder": "Carpeta",
+    "overwrite": "Sustituir",
+    "skip": "Omitir",
+    "rename": "Conservar ambos (como «{{name}}»)",
+    "cancelTransfer": "Cancelar transferencia",
+    "applyAll_one": "Aplicar también al siguiente conflicto",
+    "applyAll_other": "Aplicar también a los {{count}} conflictos siguientes",
+    "kindMismatch": "Uno es un archivo y el otro una carpeta: no se puede sustituir."
+  },
+  "results": {
+    "title": "Detalle de la transferencia",
+    "status": {
+      "done": "Hecho",
+      "skipped": "Omitido",
+      "excluded": "No transferido",
+      "failed": "Fallido",
+      "cancelled": "Cancelado"
+    },
+    "reason": {
+      "symlink": "Enlace simbólico (no se sigue)",
+      "special": "Archivo especial",
+      "non_utf8": "El nombre no es UTF-8 válido",
+      "kind_mismatch": "Archivo y carpeta con el mismo nombre",
+      "scp_newline": "Nombre con salto de línea (no es posible con SCP)"
+    },
+    "none": "Nada que mostrar.",
+    "onlyProblems": "Solo problemas",
+    "copyReport": "Copiar informe",
+    "copied": "Informe copiado"
+  },
+  "toast": {
+    "done": "Transferencia completada",
+    "partial": "Transferencia terminada con problemas",
+    "failed": "Transferencia fallida"
+  }
+}

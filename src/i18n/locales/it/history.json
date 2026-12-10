@@ -1,0 +1,104 @@
+{
+  "tabs": {
+    "label": "Cronologia",
+    "activity": "Attività",
+    "commands": "Comandi"
+  },
+  "filters": {
+    "search": "Cerca",
+    "searchPlaceholder": "Server, percorso, nome file, codice di errore…",
+    "server": "Server",
+    "allServers": "Tutti i server",
+    "outcome": "Esito",
+    "allOutcomes": "Tutti gli esiti",
+    "from": "Dal",
+    "to": "Al",
+    "categories": "Categorie",
+    "reset": "Cancella filtri"
+  },
+  "categories": {
+    "connection": "Connessione",
+    "authentication": "Autenticazione",
+    "host_key": "Chiave host",
+    "transfer": "Trasferimento",
+    "file_operation": "Operazione su file",
+    "security": "Sicurezza",
+    "application": "Applicazione",
+    "error": "Errore",
+    "bulk_operation": "Operazione massiva"
+  },
+  "outcomes": {
+    "success": "Riuscito",
+    "failure": "Non riuscito",
+    "cancelled": "Annullato"
+  },
+  "severities": {
+    "info": "Informazione",
+    "warning": "Avviso",
+    "error": "Errore"
+  },
+  "columns": {
+    "date": "Data",
+    "category": "Categoria",
+    "action": "Evento",
+    "server": "Server",
+    "outcome": "Esito",
+    "duration": "Durata"
+  },
+  "ms": "{{value}} ms",
+  "total_one": "{{count}} evento",
+  "total_other": "{{count}} eventi",
+  "loading": "Caricamento…",
+  "empty": "Non è stato ancora registrato nulla.",
+  "emptyFiltered": "Niente corrisponde a questi filtri.",
+  "detail": {
+    "title": "Dettagli dell'evento",
+    "date": "Data",
+    "severity": "Gravità",
+    "session": "Sessione",
+    "transfer": "Trasferimento",
+    "details": "Dettagli"
+  },
+  "export": {
+    "button": "Esporta",
+    "title": "Esporta cronologia",
+    "description": "Gli eventi che corrispondono ai filtri attuali vengono salvati nel file che scegli.",
+    "format": "Formato",
+    "csv": "CSV (fogli di calcolo)",
+    "json": "JSON",
+    "run": "Scegli il file ed esporta",
+    "secrets": "Password, chiavi e altri segreti non fanno mai parte della cronologia, e l'esportazione omette ogni campo che potrebbe contenerne.",
+    "includeCommands_one": "Includi anche la cronologia dei comandi ({{count}} riga)",
+    "includeCommands_other": "Includi anche la cronologia dei comandi ({{count}} righe)",
+    "includeCommandsHint": "I comandi digitati possono rivelare informazioni sensibili. Vengono esportati solo se selezioni questa casella.",
+    "done_one": "{{count}} evento esportato",
+    "done_other": "{{count}} eventi esportati",
+    "doneCommands": "{{path}} (con {{count}} righe di comandi)"
+  },
+  "clear": {
+    "button": "Cancella",
+    "title": "Cancella cronologia",
+    "description": "Gli eventi eliminati non si possono recuperare. Resta traccia della cancellazione.",
+    "older": "Eventi precedenti al",
+    "olderDate": "Data",
+    "server": "Tutti gli eventi di {{server}}",
+    "serverHint": "Tutti gli eventi di un server (sceglilo prima nel filtro Server)",
+    "all": "Tutta la cronologia attività",
+    "run": "Elimina",
+    "done_one": "{{count}} evento eliminato",
+    "done_other": "{{count}} eventi eliminati"
+  },
+  "commands": {
+    "on": "La cronologia dei comandi è attiva: le righe che digiti nei terminali vengono conservate, cifrate.",
+    "off": "La cronologia dei comandi è disattivata (predefinito): non viene salvato nulla.",
+    "settings": "Cambia nelle impostazioni",
+    "approximate": "Approssimativa: ricostruita da ciò che è stato digitato e mostrato, non da ciò che ha eseguito la shell. Non si salva nulla negli editor o nei programmi a schermo intero né quando l'input è nascosto (password).",
+    "empty": "Nessun comando salvato.",
+    "clear": "Elimina cronologia dei comandi",
+    "clearTitle": "Eliminare la cronologia dei comandi?",
+    "clearDescription_one": "Verrà eliminata {{count}} riga. L'operazione non può essere annullata.",
+    "clearDescription_other": "Verranno eliminate {{count}} righe. L'operazione non può essere annullata.",
+    "cleared_one": "{{count}} riga eliminata",
+    "cleared_other": "{{count}} righe eliminate"
+  }
+}

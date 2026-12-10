@@ -1,0 +1,70 @@
+{
+  "empty": {
+    "title": "Nessun terminale aperto",
+    "body": "Apri un terminale da una connessione per iniziare a lavorare su un server.",
+    "goConnections": "Vai a Connessioni"
+  },
+  "tabs": {
+    "label": "Schede del terminale",
+    "new": "Nuovo terminale su questo server",
+    "close": "Chiudi terminale",
+    "rename": "Rinomina scheda",
+    "renameHint": "Vuoto: usa il nome del server"
+  },
+  "status": {
+    "connecting": "connessione",
+    "running": "connesso",
+    "exited": "terminato",
+    "disconnected": "disconnesso",
+    "failed": "non riuscito"
+  },
+  "bar": {
+    "disconnected": "Disconnesso",
+    "exited": "La shell è terminata",
+    "exitedCode": "La shell è terminata (codice di uscita {{code}})",
+    "failed": "Impossibile aprire il terminale",
+    "reconnect": "Riconnetti",
+    "reopen": "Riapri",
+    "close": "Chiudi scheda"
+  },
+  "reconnected": "riconnesso",
+  "sensitive": "Sensibile",
+  "menu": {
+    "label": "Menu del terminale",
+    "copy": "Copia",
+    "paste": "Incolla",
+    "selectAll": "Seleziona tutto",
+    "find": "Cerca",
+    "clear": "Cancella lo scorrimento",
+    "files": "File di questo server"
+  },
+  "search": {
+    "placeholder": "Cerca nel terminale",
+    "next": "Risultato successivo",
+    "previous": "Risultato precedente",
+    "close": "Chiudi ricerca",
+    "none": "Nessun risultato"
+  },
+  "paste": {
+    "title_one": "Incollare {{count}} riga?",
+    "target": "Il testo verrà inviato a:",
+    "warning": "Ogni riga può essere eseguita come comando sul server.",
+    "confirm": "Incolla",
+    "chars_one": "{{count}} carattere",
+    "chars_other": "{{count}} caratteri",
+    "truncated": "Anteprima abbreviata; verrà incollato tutto il testo.",
+    "title_other": "Incollare {{count}} righe?"
+  },
+  "link": {
+    "title": "Aprire il collegamento?",
+    "body": "L'output del terminale contiene questo collegamento. Si aprirà nel tuo browser web.",
+    "confirm": "Apri nel browser",
+    "notAllowed": "Si possono aprire solo collegamenti http e https."
+  },
+  "toast": {
+    "inputBusy": "Il server non sta leggendo l'input",
+    "copyFailed": "Impossibile copiare",
+    "pasteFailed": "Impossibile leggere gli appunti",
+    "openFailed": "Impossibile aprire il terminale"
+  }
+}

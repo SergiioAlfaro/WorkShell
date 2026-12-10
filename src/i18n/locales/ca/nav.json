@@ -1,0 +1,15 @@
+{
+  "dashboard": "Tauler",
+  "connections": "Connexions",
+  "transfer": "Transferència de fitxers",
+  "terminal": "Terminal",
+  "monitor": "Monitor remot",
+  "history": "Historial",
+  "groups": "Grups",
+  "settings": "Configuració",
+  "help": "Ajuda / Quant a",
+  "collapse": "Plega la barra lateral",
+  "expand": "Desplega la barra lateral",
+  "main": "Navegació principal",
+  "bulk": "Operacions massives"
+}

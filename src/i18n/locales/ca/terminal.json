@@ -1,0 +1,70 @@
+{
+  "empty": {
+    "title": "No hi ha cap terminal obert",
+    "body": "Obriu un terminal des d'una connexió per començar a treballar en un servidor.",
+    "goConnections": "Ves a les connexions"
+  },
+  "tabs": {
+    "label": "Pestanyes de terminal",
+    "new": "Terminal nou en aquest servidor",
+    "close": "Tanca el terminal",
+    "rename": "Canvia el nom de la pestanya",
+    "renameHint": "Buit: fes servir el nom del servidor"
+  },
+  "status": {
+    "connecting": "connectant",
+    "running": "connectat",
+    "exited": "acabat",
+    "disconnected": "desconnectat",
+    "failed": "fallit"
+  },
+  "bar": {
+    "disconnected": "Desconnectat",
+    "exited": "L'intèrpret ha acabat",
+    "exitedCode": "L'intèrpret ha acabat (codi de sortida {{code}})",
+    "failed": "No s'ha pogut obrir el terminal",
+    "reconnect": "Torna't a connectar",
+    "reopen": "Torna a obrir",
+    "close": "Tanca la pestanya"
+  },
+  "reconnected": "reconnectat",
+  "sensitive": "Sensible",
+  "menu": {
+    "label": "Menú del terminal",
+    "copy": "Copia",
+    "paste": "Enganxa",
+    "selectAll": "Selecciona-ho tot",
+    "find": "Cerca",
+    "clear": "Esborra l'historial de desplaçament",
+    "files": "Fitxers d'aquest servidor"
+  },
+  "search": {
+    "placeholder": "Cerca al terminal",
+    "next": "Coincidència següent",
+    "previous": "Coincidència anterior",
+    "close": "Tanca la cerca",
+    "none": "Cap coincidència"
+  },
+  "paste": {
+    "title_one": "Voleu enganxar {{count}} línia?",
+    "target": "El text s'enviarà a:",
+    "warning": "Cada línia es pot executar com una ordre al servidor.",
+    "confirm": "Enganxa",
+    "chars_one": "{{count}} caràcter",
+    "chars_other": "{{count}} caràcters",
+    "truncated": "Previsualització escurçada; s'enganxarà tot el text.",
+    "title_other": "Voleu enganxar {{count}} línies?"
+  },
+  "link": {
+    "title": "Voleu obrir l'enllaç?",
+    "body": "La sortida del terminal conté aquest enllaç. S'obrirà al navegador web.",
+    "confirm": "Obre al navegador",
+    "notAllowed": "Només es poden obrir enllaços http i https."
+  },
+  "toast": {
+    "inputBusy": "El servidor no llegeix l'entrada",
+    "copyFailed": "No s'ha pogut copiar",
+    "pasteFailed": "No s'ha pogut llegir el porta-retalls",
+    "openFailed": "No s'ha pogut obrir el terminal"
+  }
+}

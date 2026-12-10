@@ -1,0 +1,15 @@
+{
+  "dashboard": "Pannello",
+  "connections": "Connessioni",
+  "transfer": "Trasferimento file",
+  "terminal": "Terminale",
+  "monitor": "Monitoraggio remoto",
+  "history": "Cronologia",
+  "groups": "Gruppi",
+  "settings": "Impostazioni",
+  "help": "Aiuto / Informazioni",
+  "collapse": "Comprimi barra laterale",
+  "expand": "Espandi barra laterale",
+  "main": "Navigazione principale",
+  "bulk": "Operazioni massive"
+}

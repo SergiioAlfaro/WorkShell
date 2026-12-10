@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-knock-test-cancel"
+description = "Enables the knock_test_cancel command without any pre-configured scope."
+commands.allow = ["knock_test_cancel"]
+
+[[permission]]
+identifier = "deny-knock-test-cancel"
+description = "Denies the knock_test_cancel command without any pre-configured scope."
+commands.deny = ["knock_test_cancel"]

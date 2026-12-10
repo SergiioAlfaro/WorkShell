@@ -1,0 +1,104 @@
+{
+  "tabs": {
+    "label": "History",
+    "activity": "Activity",
+    "commands": "Commands"
+  },
+  "filters": {
+    "search": "Search",
+    "searchPlaceholder": "Server, path, file name, error code…",
+    "server": "Server",
+    "allServers": "All servers",
+    "outcome": "Result",
+    "allOutcomes": "Any result",
+    "from": "From",
+    "to": "To",
+    "categories": "Categories",
+    "reset": "Clear filters"
+  },
+  "categories": {
+    "connection": "Connection",
+    "authentication": "Authentication",
+    "host_key": "Host key",
+    "transfer": "Transfer",
+    "file_operation": "File operation",
+    "security": "Security",
+    "application": "Application",
+    "error": "Error",
+    "bulk_operation": "Bulk operation"
+  },
+  "outcomes": {
+    "success": "Success",
+    "failure": "Failed",
+    "cancelled": "Cancelled"
+  },
+  "severities": {
+    "info": "Information",
+    "warning": "Warning",
+    "error": "Error"
+  },
+  "columns": {
+    "date": "Date",
+    "category": "Category",
+    "action": "Event",
+    "server": "Server",
+    "outcome": "Result",
+    "duration": "Duration"
+  },
+  "ms": "{{value}} ms",
+  "total_one": "{{count}} event",
+  "total_other": "{{count}} events",
+  "loading": "Loading…",
+  "empty": "Nothing has been recorded yet.",
+  "emptyFiltered": "Nothing matches these filters.",
+  "detail": {
+    "title": "Event details",
+    "date": "Date",
+    "severity": "Severity",
+    "session": "Session",
+    "transfer": "Transfer",
+    "details": "Details"
+  },
+  "export": {
+    "button": "Export",
+    "title": "Export history",
+    "description": "The events that match the current filters are saved to a file you choose.",
+    "format": "Format",
+    "csv": "CSV (spreadsheets)",
+    "json": "JSON",
+    "run": "Choose file and export",
+    "secrets": "Passwords, keys and other secrets are never part of the history, and the export leaves out any field that could carry one.",
+    "includeCommands_one": "Also include the command history ({{count}} line)",
+    "includeCommands_other": "Also include the command history ({{count}} lines)",
+    "includeCommandsHint": "Typed commands can reveal sensitive information. They are only exported when you tick this box.",
+    "done_one": "{{count}} event exported",
+    "done_other": "{{count}} events exported",
+    "doneCommands": "{{path}} (with {{count}} command lines)"
+  },
+  "clear": {
+    "button": "Clear",
+    "title": "Clear history",
+    "description": "Deleted events cannot be recovered. A record that the history was cleared is kept.",
+    "older": "Events before",
+    "olderDate": "Date",
+    "server": "Every event of {{server}}",
+    "serverHint": "Every event of one server (choose it in the Server filter first)",
+    "all": "The whole activity history",
+    "run": "Delete",
+    "done_one": "{{count}} event deleted",
+    "done_other": "{{count}} events deleted"
+  },
+  "commands": {
+    "on": "Command history is on: the lines you type in terminals are kept, encrypted.",
+    "off": "Command history is off (the default), so nothing is recorded.",
+    "settings": "Change in Settings",
+    "approximate": "Approximate: reconstructed from what was typed and echoed, not from what the shell ran. Nothing is recorded inside editors or full-screen programs, or while input is hidden (passwords).",
+    "empty": "No commands recorded.",
+    "clear": "Delete command history",
+    "clearTitle": "Delete the command history?",
+    "clearDescription_one": "{{count}} line will be deleted. This cannot be undone.",
+    "clearDescription_other": "{{count}} lines will be deleted. This cannot be undone.",
+    "cleared_one": "{{count}} line deleted",
+    "cleared_other": "{{count}} lines deleted"
+  }
+}

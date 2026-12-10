@@ -1,0 +1,59 @@
+{
+  "start": {
+    "title": "Premiers pas",
+    "connect": "Ajoutez un serveur dans Connexions (ou importez votre ~/.ssh/config) et connectez-vous : la première fois, vérifiez l'empreinte du serveur avant de l'accepter.",
+    "terminal": "Ouvrez un terminal depuis la connexion. L'onglet indique toujours sur quel serveur vous êtes.",
+    "transfer": "Dans Transfert de fichiers, choisissez le serveur et déplacez des fichiers entre les deux panneaux avec les boutons, F5 ou par glisser-déposer.",
+    "monitor": "La supervision à distance affiche le processeur, la mémoire et les disques des serveurs auxquels vous êtes connecté, sans rien y installer.",
+    "lock": "Verrouillez l'application avec Ctrl+L quand vous vous absentez ; vos sessions restent ouvertes."
+  },
+  "shortcuts": {
+    "title": "Raccourcis clavier",
+    "areas": {
+      "global": "Partout",
+      "terminal": "Terminal",
+      "files": "Panneaux de fichiers"
+    },
+    "actions": {
+      "sections": "Aller à une section (dans l'ordre de la barre latérale)",
+      "lock": "Verrouiller",
+      "lockAnywhere": "Verrouiller, même depuis un terminal",
+      "sidebar": "Réduire ou développer la barre latérale",
+      "settings": "Paramètres",
+      "help": "Cette aide",
+      "newTab": "Nouveau terminal sur le même serveur",
+      "closeTab": "Fermer le terminal",
+      "nextTab": "Terminal suivant",
+      "previousTab": "Terminal précédent",
+      "copy": "Copier la sélection",
+      "paste": "Coller (demande d'abord s'il y a plusieurs lignes)",
+      "find": "Rechercher dans le terminal",
+      "move": "Déplacer la sélection",
+      "open": "Ouvrir le dossier",
+      "up": "Dossier parent",
+      "rename": "Renommer",
+      "transfer": "Transférer vers l'autre panneau",
+      "newFolder": "Nouveau dossier",
+      "delete": "Supprimer (demande d'abord)",
+      "selectAll": "Tout sélectionner"
+    },
+    "terminalNote": "Dans un terminal, les raccourcis avec Ctrl seul vont au serveur (Ctrl+C, Ctrl+L…) ; ceux de l'application utilisent Ctrl+Maj."
+  },
+  "about": {
+    "title": "À propos de WorkShell",
+    "version": "Version",
+    "author": "Auteur",
+    "license": "Licence",
+    "licenseName": "Licence publique générale GNU, version 3 ou ultérieure",
+    "data": "Vos données",
+    "dataLink": "Emplacement, sauvegarde et export dans les paramètres"
+  },
+  "components": {
+    "title": "Composants tiers",
+    "summary": "{{rust}} paquets Rust et {{npm}} paquets JavaScript, chacun sous sa propre licence.",
+    "filter": "Filtrer par nom ou licence",
+    "name": "Composant",
+    "version": "Version",
+    "license": "Licence"
+  }
+}

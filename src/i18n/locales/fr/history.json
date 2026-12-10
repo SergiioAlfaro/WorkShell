@@ -1,0 +1,104 @@
+{
+  "tabs": {
+    "label": "Historique",
+    "activity": "Activité",
+    "commands": "Commandes"
+  },
+  "filters": {
+    "search": "Rechercher",
+    "searchPlaceholder": "Serveur, chemin, nom de fichier, code d'erreur…",
+    "server": "Serveur",
+    "allServers": "Tous les serveurs",
+    "outcome": "Résultat",
+    "allOutcomes": "Tous les résultats",
+    "from": "Du",
+    "to": "Au",
+    "categories": "Catégories",
+    "reset": "Effacer les filtres"
+  },
+  "categories": {
+    "connection": "Connexion",
+    "authentication": "Authentification",
+    "host_key": "Clé d'hôte",
+    "transfer": "Transfert",
+    "file_operation": "Opération sur fichiers",
+    "security": "Sécurité",
+    "application": "Application",
+    "error": "Erreur",
+    "bulk_operation": "Opération groupée"
+  },
+  "outcomes": {
+    "success": "Réussi",
+    "failure": "Échec",
+    "cancelled": "Annulé"
+  },
+  "severities": {
+    "info": "Information",
+    "warning": "Avertissement",
+    "error": "Erreur"
+  },
+  "columns": {
+    "date": "Date",
+    "category": "Catégorie",
+    "action": "Événement",
+    "server": "Serveur",
+    "outcome": "Résultat",
+    "duration": "Durée"
+  },
+  "ms": "{{value}} ms",
+  "total_one": "{{count}} événement",
+  "total_other": "{{count}} événements",
+  "loading": "Chargement…",
+  "empty": "Rien n'a encore été enregistré.",
+  "emptyFiltered": "Rien ne correspond à ces filtres.",
+  "detail": {
+    "title": "Détails de l'événement",
+    "date": "Date",
+    "severity": "Gravité",
+    "session": "Session",
+    "transfer": "Transfert",
+    "details": "Détails"
+  },
+  "export": {
+    "button": "Exporter",
+    "title": "Exporter l'historique",
+    "description": "Les événements correspondant aux filtres actuels sont enregistrés dans le fichier de votre choix.",
+    "format": "Format",
+    "csv": "CSV (tableurs)",
+    "json": "JSON",
+    "run": "Choisir le fichier et exporter",
+    "secrets": "Les mots de passe, clés et autres secrets ne font jamais partie de l'historique, et l'export omet tout champ qui pourrait en contenir.",
+    "includeCommands_one": "Inclure aussi l'historique des commandes ({{count}} ligne)",
+    "includeCommands_other": "Inclure aussi l'historique des commandes ({{count}} lignes)",
+    "includeCommandsHint": "Les commandes tapées peuvent révéler des informations sensibles. Elles ne sont exportées que si vous cochez cette case.",
+    "done_one": "{{count}} événement exporté",
+    "done_other": "{{count}} événements exportés",
+    "doneCommands": "{{path}} (avec {{count}} lignes de commandes)"
+  },
+  "clear": {
+    "button": "Effacer",
+    "title": "Effacer l'historique",
+    "description": "Les événements supprimés sont irrécupérables. Une trace de l'effacement est conservée.",
+    "older": "Événements antérieurs au",
+    "olderDate": "Date",
+    "server": "Tous les événements de {{server}}",
+    "serverHint": "Tous les événements d'un serveur (choisissez-le d'abord dans le filtre Serveur)",
+    "all": "Tout l'historique d'activité",
+    "run": "Supprimer",
+    "done_one": "{{count}} événement supprimé",
+    "done_other": "{{count}} événements supprimés"
+  },
+  "commands": {
+    "on": "L'historique des commandes est activé : les lignes que vous tapez dans les terminaux sont conservées, chiffrées.",
+    "off": "L'historique des commandes est désactivé (par défaut) : rien n'est enregistré.",
+    "settings": "Modifier dans les paramètres",
+    "approximate": "Approximatif : reconstitué à partir de ce qui a été tapé et affiché, pas de ce que le shell a exécuté. Rien n'est enregistré dans les éditeurs ou programmes plein écran ni lorsque la saisie est masquée (mots de passe).",
+    "empty": "Aucune commande enregistrée.",
+    "clear": "Supprimer l'historique des commandes",
+    "clearTitle": "Supprimer l'historique des commandes ?",
+    "clearDescription_one": "{{count}} ligne sera supprimée. Cette action est irréversible.",
+    "clearDescription_other": "{{count}} lignes seront supprimées. Cette action est irréversible.",
+    "cleared_one": "{{count}} ligne supprimée",
+    "cleared_other": "{{count}} lignes supprimées"
+  }
+}

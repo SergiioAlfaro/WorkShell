@@ -1,0 +1,59 @@
+{
+  "start": {
+    "title": "Lehen urratsak",
+    "connect": "Gehitu zerbitzari bat Konexioak atalean (edo inportatu zure ~/.ssh/config) eta konektatu: lehen aldian, egiaztatu zerbitzariaren hatz-marka onartu aurretik.",
+    "terminal": "Ireki terminal bat konexiotik. Fitxak beti adierazten du zein zerbitzaritan zauden.",
+    "transfer": "Fitxategi-transferentzian, aukeratu zerbitzaria eta mugitu fitxategiak bi panelen artean botoiekin, F5 teklarekin edo arrastatuz.",
+    "monitor": "Urruneko monitoreak konektatuta zauden zerbitzarien PUZa, memoria eta diskoak erakusten ditu, haietan ezer instalatu gabe.",
+    "lock": "Blokeatu aplikazioa Ctrl+L teklekin urruntzen zarenean; zure saioak irekita jarraitzen dute."
+  },
+  "shortcuts": {
+    "title": "Laster-teklak",
+    "areas": {
+      "global": "Aplikazio osoan",
+      "terminal": "Terminala",
+      "files": "Fitxategi-panelak"
+    },
+    "actions": {
+      "sections": "Joan atal batera (alboko barrako ordenan)",
+      "lock": "Blokeatu",
+      "lockAnywhere": "Blokeatu, terminal batetik ere",
+      "sidebar": "Tolestu edo zabaldu alboko barra",
+      "settings": "Ezarpenak",
+      "help": "Laguntza hau",
+      "newTab": "Terminal berria zerbitzari berean",
+      "closeTab": "Itxi terminala",
+      "nextTab": "Hurrengo terminala",
+      "previousTab": "Aurreko terminala",
+      "copy": "Kopiatu hautapena",
+      "paste": "Itsatsi (galdetu egiten du lerro bat baino gehiago badira)",
+      "find": "Bilatu terminalean",
+      "move": "Mugitu hautapena",
+      "open": "Ireki karpeta",
+      "up": "Goiko karpeta",
+      "rename": "Aldatu izena",
+      "transfer": "Transferitu beste panelera",
+      "newFolder": "Karpeta berria",
+      "delete": "Ezabatu (galdetu egiten du)",
+      "selectAll": "Hautatu dena"
+    },
+    "terminalNote": "Terminal baten barruan, Ctrl tekla soileko lasterbideak zerbitzarira doaz (Ctrl+C, Ctrl+L…); aplikazioarenek Ctrl+Shift erabiltzen dute."
+  },
+  "about": {
+    "title": "WorkShell-i buruz",
+    "version": "Bertsioa",
+    "author": "Egilea",
+    "license": "Lizentzia",
+    "licenseName": "GNU Lizentzia Publiko Orokorra, 3. bertsioa edo berriagoa",
+    "data": "Zure datuak",
+    "dataLink": "Kokapena, babeskopia eta esportazioa Ezarpenetan"
+  },
+  "components": {
+    "title": "Hirugarrenen osagaiak",
+    "summary": "Rust-eko {{rust}} pakete eta JavaScript-eko {{npm}}, bakoitza bere lizentziarekin.",
+    "filter": "Iragazi izenaren edo lizentziaren arabera",
+    "name": "Osagaia",
+    "version": "Bertsioa",
+    "license": "Lizentzia"
+  }
+}

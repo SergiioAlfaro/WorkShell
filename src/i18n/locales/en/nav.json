@@ -1,0 +1,15 @@
+{
+  "dashboard": "Dashboard",
+  "connections": "Connections",
+  "transfer": "File Transfer",
+  "terminal": "Terminal",
+  "monitor": "Remote Monitor",
+  "history": "History",
+  "groups": "Groups",
+  "settings": "Settings",
+  "help": "Help / About",
+  "collapse": "Collapse sidebar",
+  "expand": "Expand sidebar",
+  "main": "Main navigation",
+  "bulk": "Bulk operations"
+}

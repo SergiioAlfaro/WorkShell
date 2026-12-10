@@ -1,0 +1,60 @@
+{
+  "hostKey": {
+    "title": "Zerbitzari ezezaguna",
+    "body": "WorkShell ez da inoiz konektatu ostalari honetara: {{host}}. Ezin du oraindik haren identitatea berretsi.",
+    "hop": "Honen bidez: {{hop}}",
+    "keyType": "Gako mota",
+    "fingerprint": "Hatz-marka",
+    "verify": "Konparatu hatz-marka hau zerbitzariak erakusten duenarekin (adibidez, ssh-keygen -lf /etc/ssh/ssh_host_{{type}}_key.pub komandoarekin). Desberdinak badira, ez jarraitu.",
+    "otherTypes": "Zerbitzari hau beste gako mota batekin ezagutzen da.",
+    "reject": "Baztertu",
+    "acceptOnce": "Onartu behin",
+    "acceptSave": "Onartu eta gogoratu",
+    "alsoUser": "Gehitu ~/.ssh/known_hosts fitxategian ere (sistemako ssh-rentzat)",
+    "copy": "Kopiatu hatz-marka",
+    "copied": "Kopiatuta"
+  },
+  "changed": {
+    "title": "Zerbitzariaren identitatea ALDATU da",
+    "body": "Ostalariak ({{host}}) aurkeztutako gakoa ez dator bat gordetakoarekin. WorkShellek konexioa gelditu du.",
+    "causes": "Zerbitzaria berrinstalatu denean edo haren gakoak berriro sortu direnean gertatzen da, baina norbait konexioa atzematen ari dela ere esan nahi dezake.",
+    "recorded": "Gordetako gakoa",
+    "presented": "Orain aurkeztutako gakoa",
+    "where": "Non gordeta: {{path}}, {{line}}. lerroa",
+    "whatApp": "Aldaketa zilegia dela ziur bazaude, kendu gako zaharra Ezarpenak → Segurtasuna → Ostalari ezagunak atalean eta konektatu berriro.",
+    "whatUser": "Gako zaharra zure ~/.ssh/known_hosts fitxategian dago. Aldaketa zilegia bada, kendu komando honekin: ssh-keygen -R \"{{token}}\"",
+    "openKnownHosts": "Ireki ostalari ezagunak",
+    "close": "Itxi"
+  },
+  "credential": {
+    "passwordTitle": "Pasahitza: {{user}}@{{host}}",
+    "passphraseTitle": "Gakoaren pasaesaldia",
+    "passphraseBody": "Gako hau pasaesaldi batek babesten du: {{path}}",
+    "kbdTitle": "Autentifikazioa: {{user}}@{{host}}",
+    "retry": "Aurreko saiakerak ez du funtzionatu. Saiatu berriro.",
+    "notSaved": "Balio hau ez da gordetzen.",
+    "submit": "Jarraitu",
+    "cancel": "Utzi",
+    "via": "Konexioa: {{name}}",
+    "hop": "Jauzia: {{hop}}",
+    "sensitive": "Talde sentikorra",
+    "passwordField": "Pasahitza",
+    "passphraseField": "Pasaesaldia"
+  },
+  "toast": {
+    "connected": "Konektatuta: {{label}}",
+    "failed": "Ezin izan da konektatu: {{label}}",
+    "dropped": "Konexioa galdu da: {{label}}"
+  },
+  "notify": {
+    "dropped": "Saioa zuk itxi gabe amaitu da. Ireki WorkShell berriro konektatzeko."
+  },
+  "authRetry": {
+    "title": "Saiatu berriro sartzen?",
+    "body_one": "{{label}} zerbitzarian sartzeak huts egin du {{count}} aldiz azken {{minutes}} minutuetan.",
+    "body_other": "{{label}} zerbitzarian sartzeak huts egin du {{count}} aldiz azken {{minutes}} minutuetan.",
+    "why": "Zerbitzari askok helbide bat blokeatzen dute denbora batez hainbat saiakera huts egin ondoren (fail2ban). Egiaztatu erabiltzailea, pasahitza edo gakoa berriro saiatu aurretik.",
+    "cancel": "Utzi",
+    "confirm": "Saiatu berriro"
+  }
+}

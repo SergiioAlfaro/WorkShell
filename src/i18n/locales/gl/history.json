@@ -1,0 +1,104 @@
+{
+  "tabs": {
+    "label": "Historial",
+    "activity": "Actividade",
+    "commands": "Ordes"
+  },
+  "filters": {
+    "search": "Buscar",
+    "searchPlaceholder": "Servidor, ruta, nome de ficheiro, código de erro…",
+    "server": "Servidor",
+    "allServers": "Todos os servidores",
+    "outcome": "Resultado",
+    "allOutcomes": "Calquera resultado",
+    "from": "Desde",
+    "to": "Ata",
+    "categories": "Categorías",
+    "reset": "Quitar os filtros"
+  },
+  "categories": {
+    "connection": "Conexión",
+    "authentication": "Autenticación",
+    "host_key": "Chave de servidor",
+    "transfer": "Transferencia",
+    "file_operation": "Operación de ficheiros",
+    "security": "Seguridade",
+    "application": "Aplicación",
+    "error": "Erro",
+    "bulk_operation": "Operación masiva"
+  },
+  "outcomes": {
+    "success": "Correcto",
+    "failure": "Fallido",
+    "cancelled": "Cancelado"
+  },
+  "severities": {
+    "info": "Información",
+    "warning": "Aviso",
+    "error": "Erro"
+  },
+  "columns": {
+    "date": "Data",
+    "category": "Categoría",
+    "action": "Evento",
+    "server": "Servidor",
+    "outcome": "Resultado",
+    "duration": "Duración"
+  },
+  "ms": "{{value}} ms",
+  "total_one": "{{count}} evento",
+  "total_other": "{{count}} eventos",
+  "loading": "Cargando…",
+  "empty": "Aínda non se rexistrou nada.",
+  "emptyFiltered": "Nada coincide con estes filtros.",
+  "detail": {
+    "title": "Detalle do evento",
+    "date": "Data",
+    "severity": "Gravidade",
+    "session": "Sesión",
+    "transfer": "Transferencia",
+    "details": "Detalles"
+  },
+  "export": {
+    "button": "Exportar",
+    "title": "Exportar o historial",
+    "description": "Os eventos que cumpren os filtros actuais gárdanse no ficheiro que escollas.",
+    "format": "Formato",
+    "csv": "CSV (follas de cálculo)",
+    "json": "JSON",
+    "run": "Escoller ficheiro e exportar",
+    "secrets": "Os contrasinais, as chaves e outros segredos nunca forman parte do historial, e a exportación omite calquera campo que puidese conter un.",
+    "includeCommands_one": "Incluír tamén o historial de ordes ({{count}} liña)",
+    "includeCommands_other": "Incluír tamén o historial de ordes ({{count}} liñas)",
+    "includeCommandsHint": "As ordes escritas poden revelar información sensible. Só se exportan se marcas esta caixa.",
+    "done_one": "Exportouse {{count}} evento",
+    "done_other": "Exportáronse {{count}} eventos",
+    "doneCommands": "{{path}} (con {{count}} liñas de ordes)"
+  },
+  "clear": {
+    "button": "Limpar",
+    "title": "Limpar o historial",
+    "description": "Os eventos borrados non se poden recuperar. Consérvase un rexistro de que se limpou o historial.",
+    "older": "Eventos anteriores ao",
+    "olderDate": "Data",
+    "server": "Todos os eventos de {{server}}",
+    "serverHint": "Todos os eventos dun servidor (escóllao antes no filtro Servidor)",
+    "all": "Todo o historial de actividade",
+    "run": "Borrar",
+    "done_one": "Borrouse {{count}} evento",
+    "done_other": "Borráronse {{count}} eventos"
+  },
+  "commands": {
+    "on": "O historial de ordes está activado: gárdanse, cifradas, as liñas que escribes nos terminais.",
+    "off": "O historial de ordes está desactivado (é o predeterminado), así que non se rexistra nada.",
+    "settings": "Cambiar en Axustes",
+    "approximate": "Aproximado: reconstrúese a partir do tecleado e mostrado, non do que executou a shell. Non se rexistra nada dentro de editores ou programas a pantalla completa nin mentres a entrada está oculta (contrasinais).",
+    "empty": "Non hai ordes rexistradas.",
+    "clear": "Borrar o historial de ordes",
+    "clearTitle": "Borrar o historial de ordes?",
+    "clearDescription_one": "Borrarase {{count}} liña. Non se pode desfacer.",
+    "clearDescription_other": "Borraranse {{count}} liñas. Non se pode desfacer.",
+    "cleared_one": "Borrouse {{count}} liña",
+    "cleared_other": "Borráronse {{count}} liñas"
+  }
+}

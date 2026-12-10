@@ -1,0 +1,63 @@
+{
+  "every_one": "Updated every second",
+  "every_other": "Updated every {{count}} seconds",
+  "paused": "Paused while the window is hidden",
+  "add": "Monitor another server",
+  "choose": "Connect a server…",
+  "allWatched": "Every server is connected",
+  "connecting": "Connecting…",
+  "connectFailed": "Could not connect",
+  "empty": "Connect to a server to see its CPU, memory, disks and uptime. Nothing is installed on the server: only standard files and commands are read.",
+  "waiting": "Waiting for the first sample…",
+  "updated_one": "Updated {{count}} second ago",
+  "updated_other": "Updated {{count}} seconds ago",
+  "old_one": "Data from {{count}} second ago",
+  "old_other": "Data from {{count}} seconds ago",
+  "ended": "Session closed",
+  "probeFailed": "The latest reading failed; the values shown are older.",
+  "calculating": "Calculating… (needs two readings)",
+  "unavailable": "Not available",
+  "cpu": {
+    "title": "CPU",
+    "percent": "{{value}} %",
+    "cores_one": "{{count}} core",
+    "cores_other": "{{count}} cores",
+    "chart": "CPU usage over the last 5 minutes"
+  },
+  "memory": {
+    "title": "Memory",
+    "used": "{{used}} used of {{total}}",
+    "available": "{{value}} available",
+    "swap": "swap {{used}} of {{total}}"
+  },
+  "disks": {
+    "title": "Storage",
+    "used": "{{used}} of {{total}}",
+    "none": "No regular file systems found",
+    "more_one": "and {{count}} more",
+    "more_other": "and {{count}} more"
+  },
+  "uptime": {
+    "title": "Uptime",
+    "dh": "{{d}} d {{h}} h",
+    "hm": "{{h}} h {{m}} min",
+    "m": "{{m}} min"
+  },
+  "load": {
+    "title": "Load average",
+    "hint": "1, 5 and 15 minutes"
+  },
+  "system": {
+    "title": "System"
+  },
+  "problem": {
+    "line": "{{source}}: {{problem}}",
+    "file_missing": "does not exist or cannot be read",
+    "command_missing": "command not installed",
+    "failed": "failed (exit code {{code}})",
+    "unexpected_output": "unrecognised output",
+    "no_output": "no answer",
+    "notLinux": "The server runs {{system}}; the monitor only supports Linux.",
+    "unsupported": "The server did not run the probe (no POSIX shell)."
+  }
+}

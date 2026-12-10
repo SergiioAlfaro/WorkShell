@@ -1,0 +1,19 @@
+Port 22
+HostKey /etc/ssh/ssh_host_ed25519_key
+HostKey /etc/ssh/ssh_host_ecdsa_key
+HostKey /etc/ssh/ssh_host_rsa_key
+PermitRootLogin no
+PasswordAuthentication yes
+KbdInteractiveAuthentication yes
+PubkeyAuthentication yes
+AuthorizedKeysFile .ssh/authorized_keys
+UsePAM yes
+AllowTcpForwarding yes
+X11Forwarding no
+PrintMotd no
+Subsystem sftp internal-sftp
+# Locale from the client (like Debian's default sshd_config).
+AcceptEnv LANG LC_*
+# DEBUG1 logs one line per channel request: the monitor tests count the
+# "exec" requests to check that sampling pauses (TESTING_STRATEGY, Phase 6).
+LogLevel DEBUG1

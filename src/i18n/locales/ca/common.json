@@ -1,0 +1,42 @@
+{
+  "appName": "WorkShell",
+  "actions": {
+    "continue": "Continua",
+    "back": "Enrere",
+    "cancel": "Cancel·la",
+    "save": "Desa",
+    "saved": "Desat",
+    "close": "Tanca",
+    "lock": "Bloqueja",
+    "unlock": "Desbloqueja",
+    "retry": "Torna-ho a provar"
+  },
+  "states": {
+    "loading": "S'està carregant…",
+    "working": "S'està treballant…",
+    "empty": "Encara no hi ha res"
+  },
+  "theme": {
+    "light": "Clar",
+    "dark": "Fosc",
+    "system": "Sistema",
+    "toggle": "Canvia el tema"
+  },
+  "time": {
+    "seconds_one": "{{count}} segon",
+    "seconds_other": "{{count}} segons"
+  },
+  "statusBar": {
+    "sessions_one": "{{count}} sessió",
+    "sessions_other": "{{count}} sessions",
+    "transfers_one": "{{count}} transferència",
+    "transfers_other": "{{count}} transferències",
+    "lockedIn": "Bloqueig automàtic després de {{minutes}} min d'inactivitat",
+    "autoLockOff": "Bloqueig automàtic desactivat"
+  },
+  "comingSoon": {
+    "title": "{{module}}",
+    "body": "Aquest mòdul està previst i arribarà en una versió propera.",
+    "badge": "Aviat"
+  }
+}

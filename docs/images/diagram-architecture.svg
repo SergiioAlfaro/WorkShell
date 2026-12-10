@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" font-family="DejaVu Sans, sans-serif">
+  <rect width="900" height="520" fill="#ffffff"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b21b6"/></marker></defs>
+  <rect x="30" y="25" width="840" height="110" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="50" y="52" font-size="17" font-weight="bold" fill="#4c1d95">Interfaz (WebView · React + TypeScript)</text>
+  <g font-size="13" fill="#1f1235">
+    <rect x="50" y="68" width="120" height="48" rx="8" fill="#fff" stroke="#c4b5fd"/><text x="110" y="97" text-anchor="middle">Conexiones</text>
+    <rect x="180" y="68" width="110" height="48" rx="8" fill="#fff" stroke="#c4b5fd"/><text x="235" y="97" text-anchor="middle">Terminal</text>
+    <rect x="300" y="68" width="130" height="48" rx="8" fill="#fff" stroke="#c4b5fd"/><text x="365" y="97" text-anchor="middle">Transferencias</text>
+    <rect x="440" y="68" width="110" height="48" rx="8" fill="#fff" stroke="#c4b5fd"/><text x="495" y="97" text-anchor="middle">Monitor</text>
+    <rect x="560" y="68" width="110" height="48" rx="8" fill="#fff" stroke="#c4b5fd"/><text x="615" y="97" text-anchor="middle">Historial</text>
+    <rect x="680" y="68" width="170" height="48" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/><text x="765" y="90" text-anchor="middle" font-weight="bold">Operaciones</text><text x="765" y="107" text-anchor="middle" font-weight="bold">masivas (F9)</text>
+  </g>
+  <line x1="450" y1="138" x2="450" y2="178" stroke="#5b21b6" stroke-width="2" marker-end="url(#a)"/>
+  <text x="462" y="163" font-size="12" fill="#5b21b6">IPC Tauri: comandos con permisos + eventos</text>
+  <rect x="30" y="182" width="840" height="200" rx="12" fill="#faf5ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="50" y="208" font-size="17" font-weight="bold" fill="#4c1d95">Backend (Rust · AppState)</text>
+  <g font-size="13" fill="#1f1235">
+    <rect x="50" y="222" width="150" height="46" rx="8" fill="#fff" stroke="#c4b5fd"/><text x="125" y="250" text-anchor="middle">Sesiones SSH</text>
+    <rect x="210" y="222" width="150" height="46" rx="8" fill="#fff" stroke="#c4b5fd"/><text x="285" y="250" text-anchor="middle">Cola de transfer.</text>
+    <rect x="370" y="222" width="150" height="46" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/><text x="445" y="250" text-anchor="middle" font-weight="bold">Bulk (F9)</text>
+    <rect x="530" y="222" width="150" height="46" rx="8" fill="#fff" stroke="#c4b5fd"/><text x="605" y="250" text-anchor="middle">Monitor</text>
+    <rect x="690" y="222" width="160" height="46" rx="8" fill="#fff" stroke="#c4b5fd"/><text x="770" y="250" text-anchor="middle">Historial/actividad</text>
+    <rect x="50" y="300" width="150" height="62" rx="8" fill="#fff" stroke="#c4b5fd"/><text x="125" y="326" text-anchor="middle">sshm-ssh (russh)</text><text x="125" y="346" text-anchor="middle" font-weight="bold" fill="#6d28d9">+ knock.rs (F9)</text>
+    <rect x="210" y="300" width="150" height="62" rx="8" fill="#fff" stroke="#c4b5fd"/><text x="285" y="336" text-anchor="middle">sshm-transfer</text>
+    <rect x="370" y="300" width="150" height="62" rx="8" fill="#fff" stroke="#c4b5fd"/><text x="445" y="336" text-anchor="middle">sshm-vault</text>
+    <rect x="530" y="300" width="320" height="62" rx="8" fill="#fff" stroke="#c4b5fd"/><text x="690" y="326" text-anchor="middle">sshm-storage (SQLCipher)</text><text x="690" y="346" text-anchor="middle">migración v6: port_knocking</text>
+  </g>
+  <line x1="125" y1="384" x2="125" y2="430" stroke="#5b21b6" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="30" y="434" width="400" height="66" rx="12" fill="#fff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="50" y="460" font-size="15" font-weight="bold" fill="#4c1d95">Servidores remotos</text>
+  <text x="50" y="483" font-size="12" fill="#1f1235">SSH · SFTP · SCP · llamadas TCP/UDP del port knocking</text>
+  <rect x="470" y="434" width="400" height="66" rx="12" fill="#fff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="490" y="460" font-size="15" font-weight="bold" fill="#4c1d95">Datos locales (~/.local/share)</text>
+  <text x="490" y="483" font-size="12" fill="#1f1235">vault.json · base cifrada · known_hosts propio</text>
+  <line x1="690" y1="384" x2="690" y2="430" stroke="#5b21b6" stroke-width="2" marker-end="url(#a)"/>
+</svg>

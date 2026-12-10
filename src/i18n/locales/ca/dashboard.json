@@ -1,0 +1,79 @@
+{
+  "title": "Tauler",
+  "summary": {
+    "title": "Resum",
+    "servers": "Servidors registrats",
+    "favorites": "Preferits",
+    "sessions": "Connexions actives",
+    "transfers": "Transferències en curs"
+  },
+  "favorites": {
+    "title": "Preferits",
+    "empty": "Marqueu servidors com a preferits per arribar-hi amb un clic.",
+    "connect": "Terminal"
+  },
+  "recentConnections": {
+    "title": "Darreres connexions",
+    "empty": "Aquí apareixeran les vostres connexions.",
+    "never": "mai"
+  },
+  "transfers": {
+    "title": "Transferències",
+    "empty": "Encara no hi ha transferències.",
+    "progress": "{{pct}} % · {{done}} de {{total}}"
+  },
+  "errors": {
+    "title": "Avisos i errors recents",
+    "empty": "Cap avís ni error. Tot correcte."
+  },
+  "activity": {
+    "title": "Activitat recent",
+    "empty": "Encara no hi ha activitat."
+  },
+  "status": {
+    "title": "Estat dels servidors",
+    "empty": "L'estat apareix quan us connecteu a servidors.",
+    "cpu": "CPU {{value}} %",
+    "memory": "memòria {{value}} %",
+    "age_one": "llegit fa {{count}} minut",
+    "age_other": "llegit fa {{count}} minuts",
+    "noMetrics": "Encara no hi ha lectures del monitor",
+    "openMonitor": "Obre el monitor remot"
+  },
+  "quick": {
+    "title": "Accions ràpides",
+    "newConnection": "Connexió nova",
+    "importConfig": "Importa ~/.ssh/config",
+    "openTransfers": "Obre la transferència de fitxers",
+    "soon": "Disponible aviat",
+    "terminal": "Terminal",
+    "monitor": "Monitor remot",
+    "history": "Historial"
+  },
+  "firstRun": {
+    "title": "Creeu la primera connexió",
+    "body": "Afegiu un servidor o importeu els hosts que ja teniu a ~/.ssh/config."
+  },
+  "cards": {
+    "status": "Estat dels servidors",
+    "quick_actions": "Accions ràpides",
+    "stats": "Resum",
+    "active_sessions": "Connexions actives",
+    "favorites": "Preferits",
+    "recent_connections": "Darreres connexions",
+    "transfers": "Transferències",
+    "recent_errors": "Avisos i errors recents",
+    "recent_activity": "Activitat recent"
+  },
+  "customize": {
+    "start": "Personalitza",
+    "done": "Fet",
+    "reset": "Restaura la disposició predeterminada",
+    "up": "Puja",
+    "down": "Baixa",
+    "hide": "Amaga la targeta",
+    "hidden": "Targetes amagades",
+    "cardActions": "Ordena «{{card}}»",
+    "allHidden": "Totes les targetes estan amagades. Feu servir Personalitza per tornar-les a mostrar."
+  }
+}

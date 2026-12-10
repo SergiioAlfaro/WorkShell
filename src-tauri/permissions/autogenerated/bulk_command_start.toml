@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-bulk-command-start"
+description = "Enables the bulk_command_start command without any pre-configured scope."
+commands.allow = ["bulk_command_start"]
+
+[[permission]]
+identifier = "deny-bulk-command-start"
+description = "Denies the bulk_command_start command without any pre-configured scope."
+commands.deny = ["bulk_command_start"]

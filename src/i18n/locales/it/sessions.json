@@ -1,0 +1,60 @@
+{
+  "hostKey": {
+    "title": "Server sconosciuto",
+    "body": "WorkShell non si è mai connesso a {{host}} e non può ancora confermarne l'identità.",
+    "hop": "Tramite: {{hop}}",
+    "keyType": "Tipo di chiave",
+    "fingerprint": "Impronta",
+    "verify": "Confronta questa impronta con quella mostrata sul server (per esempio con ssh-keygen -lf /etc/ssh/ssh_host_{{type}}_key.pub). Se non coincidono, non continuare.",
+    "otherTypes": "Questo server è conosciuto con un altro tipo di chiave.",
+    "reject": "Rifiuta",
+    "acceptOnce": "Accetta una volta",
+    "acceptSave": "Accetta e ricorda",
+    "alsoUser": "Aggiungi anche a ~/.ssh/known_hosts (per l'ssh di sistema)",
+    "copy": "Copia impronta",
+    "copied": "Copiata"
+  },
+  "changed": {
+    "title": "L'identità del server è CAMBIATA",
+    "body": "La chiave presentata da {{host}} non corrisponde a quella salvata. WorkShell ha interrotto la connessione.",
+    "causes": "Succede quando il server è stato reinstallato o le sue chiavi rigenerate, ma può anche significare che qualcuno sta intercettando la connessione.",
+    "recorded": "Chiave salvata",
+    "presented": "Chiave presentata ora",
+    "where": "Salvata in {{path}}, riga {{line}}",
+    "whatApp": "Se sei sicuro che il cambiamento sia legittimo, rimuovi la vecchia chiave in Impostazioni → Sicurezza → Host conosciuti e riconnettiti.",
+    "whatUser": "La vecchia chiave è nel tuo ~/.ssh/known_hosts. Se il cambiamento è legittimo, rimuovila con: ssh-keygen -R \"{{token}}\"",
+    "openKnownHosts": "Apri host conosciuti",
+    "close": "Chiudi"
+  },
+  "credential": {
+    "passwordTitle": "Password di {{user}}@{{host}}",
+    "passphraseTitle": "Passphrase della chiave",
+    "passphraseBody": "La chiave {{path}} è protetta da una passphrase.",
+    "kbdTitle": "Autenticazione per {{user}}@{{host}}",
+    "retry": "Il tentativo precedente non ha funzionato. Riprova.",
+    "notSaved": "Questo valore non viene salvato.",
+    "submit": "Continua",
+    "cancel": "Annulla",
+    "via": "Connessione: {{name}}",
+    "hop": "Salto: {{hop}}",
+    "sensitive": "Gruppo sensibile",
+    "passwordField": "Password",
+    "passphraseField": "Passphrase"
+  },
+  "toast": {
+    "connected": "Connesso a {{label}}",
+    "failed": "Impossibile connettersi a {{label}}",
+    "dropped": "Connessione a {{label}} persa"
+  },
+  "notify": {
+    "dropped": "La sessione è terminata senza che tu l'abbia chiusa. Apri WorkShell per riconnetterti."
+  },
+  "authRetry": {
+    "title": "Riprovare l'accesso?",
+    "body_one": "L'accesso a {{label}} non è riuscito {{count}} volta negli ultimi {{minutes}} minuti.",
+    "body_other": "L'accesso a {{label}} non è riuscito {{count}} volte negli ultimi {{minutes}} minuti.",
+    "why": "Molti server bloccano un indirizzo per un po' dopo alcuni accessi non riusciti (fail2ban). Controlla utente, password o chiave prima di riprovare.",
+    "cancel": "Annulla",
+    "confirm": "Riprova"
+  }
+}

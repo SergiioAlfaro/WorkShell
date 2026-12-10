@@ -1,0 +1,149 @@
+{
+  "local": "Local",
+  "remote": "Remote",
+  "panel": {
+    "back": "Back",
+    "forward": "Forward",
+    "up": "Parent folder",
+    "home": "Home folder",
+    "refresh": "Refresh (F5)",
+    "path": "Path",
+    "newFolder": "New folder (F7)",
+    "rename": "Rename (F2)",
+    "delete": "Delete (Del)",
+    "showHidden": "Show hidden files",
+    "empty": "This folder is empty",
+    "loading": "Loading…",
+    "items_one": "{{count}} item",
+    "items_other": "{{count}} items",
+    "selected_one": "{{count}} selected",
+    "selected_other": "{{count}} selected",
+    "lossyName": "This name is not valid UTF-8 and cannot be used here"
+  },
+  "columns": {
+    "name": "Name",
+    "size": "Size",
+    "modified": "Modified",
+    "sortedAsc": ", sorted ascending",
+    "sortedDesc": ", sorted descending"
+  },
+  "server": {
+    "choose": "Choose a server",
+    "placeholder": "Select a server…",
+    "connecting": "Connecting…",
+    "disconnect": "Close remote panel",
+    "noServer": "Choose a server to browse its files.",
+    "sftpUnavailable": "This server does not offer SFTP: SCP-only mode is used, without browsing.",
+    "lost": "The connection to the server was lost.",
+    "reconnect": "Reconnect",
+    "scpMode": "SCP-only mode",
+    "scpModeBody": "This server has no SFTP, or the connection is set to SCP: folders cannot be listed. Upload into a folder you name, or download paths you know.",
+    "destination": "Upload destination folder",
+    "downloadPaths": "Paths to download (one per line)",
+    "downloadPathsHint": "Absolute paths on the server, e.g. /var/log/syslog"
+  },
+  "actions": {
+    "upload": "Upload",
+    "download": "Download",
+    "uploadTo": "Upload to {{server}}",
+    "downloadFrom": "Download from {{server}}"
+  },
+  "dialogs": {
+    "newFolder": "New folder",
+    "folderName": "Folder name",
+    "rename": "Rename",
+    "newName": "New name",
+    "create": "Create",
+    "save": "Rename",
+    "deleteLocal": "Move to the trash?",
+    "deleteLocalBody_one": "{{count}} item will be moved to the trash.",
+    "deleteLocalBody_other": "{{count}} items will be moved to the trash.",
+    "deleteRemote": "Delete on {{server}}?",
+    "deleteRemoteBody_one": "{{count}} item will be deleted permanently on the server, including everything inside folders.",
+    "deleteRemoteBody_other": "{{count}} items will be deleted permanently on the server, including everything inside folders.",
+    "typeName": "This server belongs to a sensitive group. Type its name ({{name}}) to confirm:",
+    "delete": "Delete",
+    "moveToTrash": "Move to trash",
+    "trashUnavailable": "The trash is not available",
+    "trashUnavailableBody": "These items cannot be moved to the trash. Delete them permanently? This cannot be undone.",
+    "deletePermanently": "Delete permanently",
+    "andMore": "…and {{count}} more"
+  },
+  "queue": {
+    "title": "Transfers",
+    "empty": "No transfers yet. Select files and use Upload or Download, or drag them to the other panel.",
+    "cancel": "Cancel",
+    "cancelAll": "Cancel all",
+    "retry": "Retry failed",
+    "details": "Details",
+    "dismiss": "Remove from list",
+    "clearFinished": "Clear finished",
+    "to": "to",
+    "from": "from",
+    "files": "{{done}} / {{total}} files",
+    "speed": "{{speed}}/s",
+    "eta": "{{time}} left",
+    "more_one": "+{{count}} more",
+    "more_other": "+{{count}} more",
+    "state": {
+      "queued": "Queued",
+      "running": "In progress",
+      "waiting_conflict": "Waiting for your decision",
+      "completed": "Completed",
+      "partial": "Partially completed",
+      "failed": "Failed",
+      "cancelled": "Cancelled",
+      "retrying": "Connection lost — retrying",
+      "interrupted": "Interrupted (the application was closed)"
+    },
+    "summary": "{{done}} done · {{skipped}} skipped · {{excluded}} excluded · {{failed}} failed",
+    "attempt": "attempt {{attempt}} of {{max}}",
+    "retryIn": "next try in {{s}} s",
+    "resume": "Resume",
+    "protocol": {
+      "sftp": "SFTP",
+      "scp": "SCP"
+    },
+    "unknownTotal": "{{done}} transferred"
+  },
+  "conflict": {
+    "title": "“{{name}}” already exists",
+    "body": "The destination on {{server}} already has an item with this name. Nothing is replaced without your decision.",
+    "source": "Being transferred",
+    "existing": "Already at the destination",
+    "folder": "Folder",
+    "overwrite": "Replace",
+    "skip": "Skip",
+    "rename": "Keep both (as “{{name}}”)",
+    "cancelTransfer": "Cancel transfer",
+    "applyAll_one": "Apply to the next conflict as well",
+    "applyAll_other": "Apply to the next {{count}} conflicts as well",
+    "kindMismatch": "One is a file and the other a folder: it cannot be replaced."
+  },
+  "results": {
+    "title": "Transfer details",
+    "status": {
+      "done": "Done",
+      "skipped": "Skipped",
+      "excluded": "Not transferred",
+      "failed": "Failed",
+      "cancelled": "Cancelled"
+    },
+    "reason": {
+      "symlink": "Symbolic link (not followed)",
+      "special": "Special file",
+      "non_utf8": "Name is not valid UTF-8",
+      "kind_mismatch": "File and folder with the same name",
+      "scp_newline": "Name with a line break (not possible with SCP)"
+    },
+    "none": "Nothing to show.",
+    "onlyProblems": "Only problems",
+    "copyReport": "Copy report",
+    "copied": "Report copied"
+  },
+  "toast": {
+    "done": "Transfer completed",
+    "partial": "Transfer finished with problems",
+    "failed": "Transfer failed"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "empty": {
+    "title": "Non hai terminais abertos",
+    "body": "Abre un terminal desde unha conexión para comezar a traballar nun servidor.",
+    "goConnections": "Ir ás conexións"
+  },
+  "tabs": {
+    "label": "Lapelas de terminal",
+    "new": "Novo terminal neste servidor",
+    "close": "Pechar o terminal",
+    "rename": "Renomear a lapela",
+    "renameHint": "Baleiro: usar o nome do servidor"
+  },
+  "status": {
+    "connecting": "conectando",
+    "running": "conectado",
+    "exited": "rematado",
+    "disconnected": "desconectado",
+    "failed": "fallou"
+  },
+  "bar": {
+    "disconnected": "Desconectado",
+    "exited": "A shell rematou",
+    "exitedCode": "A shell rematou (código de saída {{code}})",
+    "failed": "Non se puido abrir o terminal",
+    "reconnect": "Conectar de novo",
+    "reopen": "Abrir de novo",
+    "close": "Pechar a lapela"
+  },
+  "reconnected": "reconectado",
+  "sensitive": "Sensible",
+  "menu": {
+    "label": "Menú do terminal",
+    "copy": "Copiar",
+    "paste": "Pegar",
+    "selectAll": "Seleccionar todo",
+    "find": "Buscar",
+    "clear": "Borrar o historial de desprazamento",
+    "files": "Ficheiros deste servidor"
+  },
+  "search": {
+    "placeholder": "Buscar no terminal",
+    "next": "Seguinte coincidencia",
+    "previous": "Coincidencia anterior",
+    "close": "Pechar a busca",
+    "none": "Sen coincidencias"
+  },
+  "paste": {
+    "title_one": "Pegar {{count}} liña?",
+    "target": "O texto enviarase a:",
+    "warning": "Cada liña pode executarse como unha orde no servidor.",
+    "confirm": "Pegar",
+    "chars_one": "{{count}} carácter",
+    "chars_other": "{{count}} caracteres",
+    "truncated": "Vista previa acurtada; pegarase todo o texto.",
+    "title_other": "Pegar {{count}} liñas?"
+  },
+  "link": {
+    "title": "Abrir a ligazón?",
+    "body": "A saída do terminal contén esta ligazón. Abrirase no navegador web.",
+    "confirm": "Abrir no navegador",
+    "notAllowed": "Só se poden abrir ligazóns http e https."
+  },
+  "toast": {
+    "inputBusy": "O servidor non está a ler a entrada",
+    "copyFailed": "Non se puido copiar",
+    "pasteFailed": "Non se puido ler o portapapeis",
+    "openFailed": "Non se puido abrir o terminal"
+  }
+}

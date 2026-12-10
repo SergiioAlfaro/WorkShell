@@ -1,0 +1,79 @@
+{
+  "title": "Pannello",
+  "summary": {
+    "title": "Riepilogo",
+    "servers": "Server salvati",
+    "favorites": "Preferiti",
+    "sessions": "Connessioni attive",
+    "transfers": "Trasferimenti in corso"
+  },
+  "favorites": {
+    "title": "Preferiti",
+    "empty": "Segna i server come preferiti per raggiungerli con un clic.",
+    "connect": "Terminale"
+  },
+  "recentConnections": {
+    "title": "Connessioni recenti",
+    "empty": "Le tue connessioni appariranno qui.",
+    "never": "mai"
+  },
+  "transfers": {
+    "title": "Trasferimenti",
+    "empty": "Ancora nessun trasferimento.",
+    "progress": "{{pct}}% · {{done}} di {{total}}"
+  },
+  "errors": {
+    "title": "Avvisi ed errori recenti",
+    "empty": "Nessun avviso né errore. Tutto a posto."
+  },
+  "activity": {
+    "title": "Attività recente",
+    "empty": "Ancora nessuna attività."
+  },
+  "status": {
+    "title": "Stato dei server",
+    "empty": "Lo stato appare quando ti connetti ai server.",
+    "cpu": "CPU {{value}}%",
+    "memory": "memoria {{value}}%",
+    "age_one": "letto {{count}} minuto fa",
+    "age_other": "letto {{count}} minuti fa",
+    "noMetrics": "Ancora nessuna lettura del monitoraggio",
+    "openMonitor": "Apri monitoraggio"
+  },
+  "quick": {
+    "title": "Azioni rapide",
+    "newConnection": "Nuova connessione",
+    "importConfig": "Importa ~/.ssh/config",
+    "openTransfers": "Apri trasferimento file",
+    "soon": "Disponibile presto",
+    "terminal": "Terminale",
+    "monitor": "Monitoraggio remoto",
+    "history": "Cronologia"
+  },
+  "firstRun": {
+    "title": "Crea la tua prima connessione",
+    "body": "Aggiungi un server o importa gli host già presenti in ~/.ssh/config."
+  },
+  "cards": {
+    "status": "Stato dei server",
+    "quick_actions": "Azioni rapide",
+    "stats": "Riepilogo",
+    "active_sessions": "Connessioni attive",
+    "favorites": "Preferiti",
+    "recent_connections": "Connessioni recenti",
+    "transfers": "Trasferimenti",
+    "recent_errors": "Avvisi ed errori recenti",
+    "recent_activity": "Attività recente"
+  },
+  "customize": {
+    "start": "Personalizza",
+    "done": "Fatto",
+    "reset": "Ripristina disposizione predefinita",
+    "up": "Sposta su",
+    "down": "Sposta giù",
+    "hide": "Nascondi scheda",
+    "hidden": "Schede nascoste",
+    "cardActions": "Organizza «{{card}}»",
+    "allHidden": "Tutte le schede sono nascoste. Usa Personalizza per mostrarle di nuovo."
+  }
+}

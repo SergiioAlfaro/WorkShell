@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" font-family="DejaVu Sans, sans-serif">
+  <rect width="900" height="470" fill="#fff"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b21b6"/></marker></defs>
+  <g font-size="13" fill="#1f1235">
+    <rect x="20" y="30" width="190" height="70" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/><text x="115" y="58" text-anchor="middle" font-weight="bold">1. Selección</text><text x="115" y="80" text-anchor="middle">grupos + servidores</text>
+    <rect x="240" y="30" width="190" height="70" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/><text x="335" y="58" text-anchor="middle" font-weight="bold">2. Preparación</text><text x="335" y="80" text-anchor="middle">comando / archivos</text>
+    <rect x="460" y="30" width="190" height="70" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/><text x="555" y="58" text-anchor="middle" font-weight="bold">3. Confirmación</text><text x="555" y="80" text-anchor="middle">texto exacto + avisos</text>
+    <rect x="680" y="30" width="200" height="70" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/><text x="780" y="58" text-anchor="middle" font-weight="bold">4. Ejecución</text><text x="780" y="80" text-anchor="middle">nada antes de este paso</text>
+    <rect x="300" y="150" width="300" height="50" rx="10" fill="#fff" stroke="#7c3aed"/><text x="450" y="172" text-anchor="middle">Semáforo: como máximo N servidores</text><text x="450" y="190" text-anchor="middle">a la vez (1–16, por defecto 4)</text>
+    <rect x="20" y="250" width="200" height="120" rx="10" fill="#fff" stroke="#c4b5fd"/><text x="120" y="275" text-anchor="middle" font-weight="bold">Servidor A</text><text x="120" y="298" text-anchor="middle">sesión propia</text><text x="120" y="318" text-anchor="middle">clave de host + auth</text><text x="120" y="338" text-anchor="middle">stdout · stderr</text><text x="120" y="358" text-anchor="middle" fill="#0e6680">Completado (código 0)</text>
+    <rect x="240" y="250" width="200" height="120" rx="10" fill="#fff" stroke="#c4b5fd"/><text x="340" y="275" text-anchor="middle" font-weight="bold">Servidor B</text><text x="340" y="298" text-anchor="middle">sesión propia</text><text x="340" y="318" text-anchor="middle">clave de host + auth</text><text x="340" y="338" text-anchor="middle">stdout · stderr</text><text x="340" y="358" text-anchor="middle" fill="#dc2626">Error (código 7)</text>
+    <rect x="460" y="250" width="200" height="120" rx="10" fill="#fff" stroke="#c4b5fd"/><text x="560" y="275" text-anchor="middle" font-weight="bold">Servidor C</text><text x="560" y="298" text-anchor="middle">no responde</text><text x="560" y="318" text-anchor="middle">error de conexión</text><text x="560" y="358" text-anchor="middle" fill="#dc2626">Error (sin código)</text>
+    <rect x="680" y="250" width="200" height="120" rx="10" fill="#fff" stroke="#c4b5fd"/><text x="780" y="275" text-anchor="middle" font-weight="bold">Servidor D</text><text x="780" y="298" text-anchor="middle">en espera</text><text x="780" y="318" text-anchor="middle">el usuario cancela</text><text x="780" y="358" text-anchor="middle" fill="#b45309">Cancelado</text>
+    <rect x="160" y="405" width="580" height="44" rx="10" fill="#f5f3ff" stroke="#7c3aed"/><text x="450" y="432" text-anchor="middle">Resumen por estado: 1 completado · 2 error · 1 cancelado (nunca un «éxito» global)</text>
+  </g>
+  <g stroke="#5b21b6" stroke-width="2" fill="none">
+    <line x1="210" y1="65" x2="238" y2="65" marker-end="url(#a)"/><line x1="430" y1="65" x2="458" y2="65" marker-end="url(#a)"/><line x1="650" y1="65" x2="678" y2="65" marker-end="url(#a)"/>
+    <path d="M780,100 L780,125 L450,125 L450,148" marker-end="url(#a)"/>
+    <path d="M450,200 L450,225 L120,225 L120,248" marker-end="url(#a)"/><line x1="340" y1="225" x2="340" y2="248" marker-end="url(#a)"/><line x1="560" y1="225" x2="560" y2="248" marker-end="url(#a)"/><path d="M450,225 L780,225 L780,248" marker-end="url(#a)"/>
+    <line x1="450" y1="370" x2="450" y2="403" marker-end="url(#a)"/>
+  </g>
+</svg>

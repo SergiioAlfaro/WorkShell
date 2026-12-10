@@ -1,0 +1,63 @@
+{
+  "every_one": "Se actualiza cada segundo",
+  "every_other": "Se actualiza cada {{count}} segundos",
+  "paused": "En pausa mientras la ventana está oculta",
+  "add": "Monitorizar otro servidor",
+  "choose": "Conectar un servidor…",
+  "allWatched": "Todos los servidores están conectados",
+  "connecting": "Conectando…",
+  "connectFailed": "No se pudo conectar",
+  "empty": "Conéctate a un servidor para ver su CPU, memoria, discos y tiempo encendido. No se instala nada en el servidor: solo se leen archivos y comandos estándar.",
+  "waiting": "Esperando la primera lectura…",
+  "updated_one": "Actualizado hace {{count}} segundo",
+  "updated_other": "Actualizado hace {{count}} segundos",
+  "old_one": "Datos de hace {{count}} segundo",
+  "old_other": "Datos de hace {{count}} segundos",
+  "ended": "Sesión cerrada",
+  "probeFailed": "La última lectura falló; los valores mostrados son anteriores.",
+  "calculating": "Calculando… (hacen falta dos lecturas)",
+  "unavailable": "No disponible",
+  "cpu": {
+    "title": "Procesador",
+    "percent": "{{value}} %",
+    "cores_one": "{{count}} núcleo",
+    "cores_other": "{{count}} núcleos",
+    "chart": "Uso de CPU en los últimos 5 minutos"
+  },
+  "memory": {
+    "title": "Memoria",
+    "used": "{{used}} usados de {{total}}",
+    "available": "{{value}} disponibles",
+    "swap": "intercambio {{used}} de {{total}}"
+  },
+  "disks": {
+    "title": "Almacenamiento",
+    "used": "{{used}} de {{total}}",
+    "none": "No hay sistemas de archivos normales",
+    "more_one": "y {{count}} más",
+    "more_other": "y {{count}} más"
+  },
+  "uptime": {
+    "title": "Tiempo encendido",
+    "dh": "{{d}} d {{h}} h",
+    "hm": "{{h}} h {{m}} min",
+    "m": "{{m}} min"
+  },
+  "load": {
+    "title": "Carga media",
+    "hint": "1, 5 y 15 minutos"
+  },
+  "system": {
+    "title": "Sistema"
+  },
+  "problem": {
+    "line": "{{source}}: {{problem}}",
+    "file_missing": "no existe o no se puede leer",
+    "command_missing": "comando no instalado",
+    "failed": "falló (código de salida {{code}})",
+    "unexpected_output": "salida no reconocida",
+    "no_output": "sin respuesta",
+    "notLinux": "El servidor usa {{system}}; el monitor solo admite Linux.",
+    "unsupported": "El servidor no ejecutó la sonda (no tiene shell POSIX)."
+  }
+}

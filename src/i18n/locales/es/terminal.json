@@ -1,0 +1,70 @@
+{
+  "empty": {
+    "title": "No hay terminales abiertas",
+    "body": "Abre una terminal desde una conexión para empezar a trabajar en un servidor.",
+    "goConnections": "Ir a conexiones"
+  },
+  "tabs": {
+    "label": "Pestañas de terminal",
+    "new": "Nueva terminal en este servidor",
+    "close": "Cerrar terminal",
+    "rename": "Renombrar pestaña",
+    "renameHint": "Vacío: usar el nombre del servidor"
+  },
+  "status": {
+    "connecting": "conectando",
+    "running": "conectada",
+    "exited": "finalizada",
+    "disconnected": "desconectada",
+    "failed": "error"
+  },
+  "bar": {
+    "disconnected": "Desconectado",
+    "exited": "La shell terminó",
+    "exitedCode": "La shell terminó (código de salida {{code}})",
+    "failed": "No se pudo abrir la terminal",
+    "reconnect": "Reconectar",
+    "reopen": "Abrir de nuevo",
+    "close": "Cerrar pestaña"
+  },
+  "reconnected": "reconectado",
+  "sensitive": "Sensible",
+  "menu": {
+    "label": "Menú de la terminal",
+    "copy": "Copiar",
+    "paste": "Pegar",
+    "selectAll": "Seleccionar todo",
+    "find": "Buscar",
+    "clear": "Limpiar historial",
+    "files": "Archivos de este servidor"
+  },
+  "search": {
+    "placeholder": "Buscar en la terminal",
+    "next": "Siguiente coincidencia",
+    "previous": "Coincidencia anterior",
+    "close": "Cerrar búsqueda",
+    "none": "Sin coincidencias"
+  },
+  "paste": {
+    "title_one": "¿Pegar {{count}} línea?",
+    "target": "El texto se enviará a:",
+    "warning": "Cada línea puede ejecutarse como un comando en el servidor.",
+    "confirm": "Pegar",
+    "chars_one": "{{count}} carácter",
+    "chars_other": "{{count}} caracteres",
+    "truncated": "Vista previa recortada; se pegará el texto completo.",
+    "title_other": "¿Pegar {{count}} líneas?"
+  },
+  "link": {
+    "title": "¿Abrir enlace?",
+    "body": "La salida de la terminal contiene este enlace. Se abrirá en tu navegador web.",
+    "confirm": "Abrir en el navegador",
+    "notAllowed": "Solo se pueden abrir enlaces http y https."
+  },
+  "toast": {
+    "inputBusy": "El servidor no está leyendo la entrada",
+    "copyFailed": "No se pudo copiar",
+    "pasteFailed": "No se pudo leer el portapapeles",
+    "openFailed": "No se pudo abrir la terminal"
+  }
+}

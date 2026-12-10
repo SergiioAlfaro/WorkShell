@@ -1,0 +1,31 @@
+# cargo-deny configuration (RNF-52). Licences allowed for a distributed
+# desktop application; adjust once the project licence is chosen (Q-07).
+[graph]
+all-features = false
+
+[advisories]
+yanked = "deny"
+
+[licenses]
+confidence-threshold = 0.9
+allow = [
+  "MIT", "Apache-2.0", "Apache-2.0 WITH LLVM-exception", "BSD-2-Clause", "BSD-3-Clause",
+  "ISC", "Zlib", "Unicode-3.0", "Unicode-DFS-2016", "MPL-2.0", "CC0-1.0", "BSL-1.0",
+  "CDLA-Permissive-2.0", "0BSD",
+]
+# SQLCipher source bundles SQLite (public domain "blessing") and libtomcrypt (WTFPL).
+exceptions = [{ crate = "sqlcipher-src", allow = ["blessing", "WTFPL"] }]
+unused-allowed-license = "allow"
+
+# Our own crates (GPL-3.0-or-later) are not published to crates.io.
+[licenses.private]
+ignore = true
+
+[bans]
+multiple-versions = "allow"
+wildcards = "deny"
+allow-wildcard-paths = true
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"

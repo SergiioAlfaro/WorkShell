@@ -1,0 +1,63 @@
+{
+  "every_one": "Actualisé toutes les secondes",
+  "every_other": "Actualisé toutes les {{count}} secondes",
+  "paused": "En pause tant que la fenêtre est masquée",
+  "add": "Superviser un autre serveur",
+  "choose": "Connecter un serveur…",
+  "allWatched": "Tous les serveurs sont connectés",
+  "connecting": "Connexion…",
+  "connectFailed": "Connexion impossible",
+  "empty": "Connectez-vous à un serveur pour voir son processeur, sa mémoire, ses disques et sa durée de fonctionnement. Rien n'est installé sur le serveur : seuls des fichiers et commandes standard sont lus.",
+  "waiting": "En attente de la première mesure…",
+  "updated_one": "Actualisé il y a {{count}} seconde",
+  "updated_other": "Actualisé il y a {{count}} secondes",
+  "old_one": "Données d'il y a {{count}} seconde",
+  "old_other": "Données d'il y a {{count}} secondes",
+  "ended": "Session fermée",
+  "probeFailed": "La dernière mesure a échoué ; les valeurs affichées sont plus anciennes.",
+  "calculating": "Calcul… (deux mesures sont nécessaires)",
+  "unavailable": "Non disponible",
+  "cpu": {
+    "title": "Processeur",
+    "percent": "{{value}} %",
+    "cores_one": "{{count}} cœur",
+    "cores_other": "{{count}} cœurs",
+    "chart": "Utilisation du processeur sur les 5 dernières minutes"
+  },
+  "memory": {
+    "title": "Mémoire",
+    "used": "{{used}} utilisés sur {{total}}",
+    "available": "{{value}} disponibles",
+    "swap": "swap {{used}} sur {{total}}"
+  },
+  "disks": {
+    "title": "Stockage",
+    "used": "{{used}} sur {{total}}",
+    "none": "Aucun système de fichiers ordinaire",
+    "more_one": "et {{count}} autre",
+    "more_other": "et {{count}} autres"
+  },
+  "uptime": {
+    "title": "Durée de fonctionnement",
+    "dh": "{{d}} j {{h}} h",
+    "hm": "{{h}} h {{m}} min",
+    "m": "{{m}} min"
+  },
+  "load": {
+    "title": "Charge moyenne",
+    "hint": "1, 5 et 15 minutes"
+  },
+  "system": {
+    "title": "Système"
+  },
+  "problem": {
+    "line": "{{source}} : {{problem}}",
+    "file_missing": "n'existe pas ou est illisible",
+    "command_missing": "commande non installée",
+    "failed": "échec (code de sortie {{code}})",
+    "unexpected_output": "sortie non reconnue",
+    "no_output": "pas de réponse",
+    "notLinux": "Le serveur utilise {{system}} ; la supervision ne prend en charge que Linux.",
+    "unsupported": "Le serveur n'a pas exécuté la sonde (pas de shell POSIX)."
+  }
+}

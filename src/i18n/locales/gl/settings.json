@@ -1,0 +1,132 @@
+{
+  "title": "Axustes",
+  "sections": {
+    "general": "Xeral",
+    "security": "Seguridade",
+    "about": "Acerca de",
+    "terminal": "Terminal",
+    "transfers": "Transferencia de ficheiros",
+    "monitorHistory": "Monitor e historial",
+    "notifications": "Notificacións",
+    "data": "Datos neste ordenador",
+    "knownHosts": "Hosts coñecidos"
+  },
+  "general": {
+    "language": "Idioma",
+    "languageHint": "O idioma da interface. As ordes e o que mostran os servidores non se traducen.",
+    "languageSoon": "{{name}} (en breve)",
+    "theme": "Tema"
+  },
+  "security": {
+    "autoLock": "Bloquear automaticamente tras a inactividade",
+    "autoLockNever": "Nunca",
+    "autoLockMinutes_one": "{{count}} minuto",
+    "autoLockMinutes_other": "{{count}} minutos",
+    "keepSessions": "Manter abertas as sesións SSH mentres está bloqueado",
+    "keepSessionsHint": "O contido queda oculto ata que desbloquees. As transferencias continúan igualmente.",
+    "retention": "Conservar o historial de actividade durante",
+    "retentionDays_other": "{{count}} días",
+    "retentionForever": "Sempre",
+    "changePassword": "Cambiar o contrasinal mestre",
+    "current": "Contrasinal mestre actual",
+    "new": "Novo contrasinal mestre",
+    "confirmNew": "Repite o novo contrasinal mestre",
+    "changeSubmit": "Cambiar o contrasinal",
+    "changed": "Cambiouse o contrasinal mestre.",
+    "danger": "Zona perigosa",
+    "resetTitle": "Restablecer WorkShell",
+    "resetBody": "Elimina todos os datos que WorkShell gardou neste ordenador.",
+    "resetButton": "Restablecer…"
+  },
+  "about": {
+    "version": "Versión {{version}}",
+    "description": "Xestor gráfico de conexións SSH, terminais e transferencia de ficheiros para Debian e Ubuntu.",
+    "data": "Os teus datos cífranse co contrasinal mestre e nunca saen deste ordenador.",
+    "more": "Atallos, licenzas e máis en Axuda"
+  },
+  "knownHosts": {
+    "title": "Hosts coñecidos",
+    "hint": "Identidades de servidor nas que confía WorkShell. As entradas do sistema e do teu ~/.ssh/known_hosts móstranse só para lectura.",
+    "source": {
+      "app": "WorkShell",
+      "user": "~/.ssh/known_hosts",
+      "system": "Sistema"
+    },
+    "host": "Host",
+    "type": "Tipo",
+    "fingerprint": "Pegada",
+    "hashed": "(nome con resumo)",
+    "marker": "Entrada especial",
+    "remove": "Eliminar",
+    "removeConfirm": "Eliminar a chave gardada de {{host}}? A próxima conexión volverá pedir que verifiques o servidor.",
+    "empty": "Aínda non hai hosts coñecidos.",
+    "filter": "Filtrar"
+  },
+  "transfers": {
+    "parallel": "Transferencias simultáneas",
+    "autoRetry": "Reintentar automaticamente",
+    "autoRetryHint": "Tras perder a conexión, ata 3 veces (aos 2, 4 e 8 segundos), só os ficheiros que non remataran."
+  },
+  "monitor": {
+    "interval": "Intervalo de actualización do monitor",
+    "seconds_one": "Cada segundo",
+    "seconds_other": "Cada {{count}} segundos"
+  },
+  "commands": {
+    "enabled": "Gardar o historial de ordes (desactivado por defecto)",
+    "hint": "Garda, cifradas, as liñas que escribes nos terminais para poder buscalas no historial. É aproximado: segue o que teclas, non o que executa a shell; non se rexistra nada mentres hai un editor ou un programa a pantalla completa aberto nin cando a entrada non se mostra (contrasinais). Ao desactivalo deixa de rexistrar ao instante.",
+    "retention": "Conservar o historial de ordes durante"
+  },
+  "index": "Seccións dos axustes",
+  "terminal": {
+    "font": "Tipo de letra",
+    "fonts": {
+      "jetbrains_mono": "JetBrains Mono (incluída)",
+      "system_monospace": "Monoespazada do sistema"
+    },
+    "size": "Tamaño da letra",
+    "points_one": "{{count}} píxel",
+    "points_other": "{{count}} píxeles",
+    "scrollback": "Liñas que se conservan para desprazarse",
+    "lines_other": "{{formatted}} liñas",
+    "cursor": "Cursor",
+    "cursors": {
+      "block": "Bloque",
+      "bar": "Barra",
+      "underline": "Subliñado"
+    },
+    "blink": "Cursor intermitente",
+    "theme": "Cores",
+    "themes": {
+      "auto": "Como a aplicación",
+      "dark": "Escuro",
+      "light": "Claro"
+    },
+    "preview": "Vista previa",
+    "sample": "alice@web-01:~$ ls -la /var/log",
+    "applies": "Os cambios aplícanse ao instante nos terminais abertos."
+  },
+  "notifications": {
+    "hint": "Móstraas o escritorio só cando WorkShell non é a xanela activa.",
+    "transfers": "Cando unha transferencia remata ou falla",
+    "disconnects": "Cando unha conexión cae sen pechala",
+    "denied": "O escritorio non permite notificacións de WorkShell. Podes permitilas nos axustes do sistema."
+  },
+  "data": {
+    "database": "Base de datos",
+    "logs": "Rexistros",
+    "cache": "Caché",
+    "backup": "Copia de seguranza cifrada",
+    "backupHint": "Copia a base de datos, o almacén de chaves e os hosts coñecidos nun cartafol novo. Só o teu contrasinal mestre a abre.",
+    "backupRun": "Escoller cartafol e copiar",
+    "backupDone": "Creouse a copia de seguranza",
+    "export": "Exportar as conexións",
+    "exportHint": "Garda as túas conexións e grupos en JSON, sen contrasinais, frases de paso nin chaves.",
+    "exportRun": "Exportar…",
+    "exportDone_one": "Exportouse {{count}} conexión",
+    "exportDone_other": "Exportáronse {{count}} conexións",
+    "migrated": "Datos herdados de SSH Manager neste arranque: os nomes de cartafol antigos apuntan agora a estes cartafoles.",
+    "legacy": "Datos de SSH Manager sen tocar",
+    "legacyHint": "WorkShell non os usa nin os borra (había datos das dúas versións ou non se puideron mover). Consulta a guía de migración antes de borralos a man."
+  }
+}

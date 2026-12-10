@@ -1,0 +1,104 @@
+{
+  "tabs": {
+    "label": "Historial",
+    "activity": "Actividad",
+    "commands": "Comandos"
+  },
+  "filters": {
+    "search": "Buscar",
+    "searchPlaceholder": "Servidor, ruta, nombre de archivo, código de error…",
+    "server": "Servidor",
+    "allServers": "Todos los servidores",
+    "outcome": "Resultado",
+    "allOutcomes": "Cualquier resultado",
+    "from": "Desde",
+    "to": "Hasta",
+    "categories": "Categorías",
+    "reset": "Quitar filtros"
+  },
+  "categories": {
+    "connection": "Conexión",
+    "authentication": "Autenticación",
+    "host_key": "Clave de servidor",
+    "transfer": "Transferencia",
+    "file_operation": "Operación de archivos",
+    "security": "Seguridad",
+    "application": "Aplicación",
+    "error": "Error",
+    "bulk_operation": "Operación masiva"
+  },
+  "outcomes": {
+    "success": "Correcto",
+    "failure": "Fallido",
+    "cancelled": "Cancelado"
+  },
+  "severities": {
+    "info": "Información",
+    "warning": "Aviso",
+    "error": "Error"
+  },
+  "columns": {
+    "date": "Fecha",
+    "category": "Categoría",
+    "action": "Evento",
+    "server": "Servidor",
+    "outcome": "Resultado",
+    "duration": "Duración"
+  },
+  "ms": "{{value}} ms",
+  "total_one": "{{count}} evento",
+  "total_other": "{{count}} eventos",
+  "loading": "Cargando…",
+  "empty": "Todavía no se ha registrado nada.",
+  "emptyFiltered": "Nada coincide con estos filtros.",
+  "detail": {
+    "title": "Detalle del evento",
+    "date": "Fecha",
+    "severity": "Gravedad",
+    "session": "Sesión",
+    "transfer": "Transferencia",
+    "details": "Detalles"
+  },
+  "export": {
+    "button": "Exportar",
+    "title": "Exportar el historial",
+    "description": "Los eventos que cumplen los filtros actuales se guardan en el archivo que elijas.",
+    "format": "Formato",
+    "csv": "CSV (hojas de cálculo)",
+    "json": "JSON",
+    "run": "Elegir archivo y exportar",
+    "secrets": "Las contraseñas, claves y demás secretos nunca forman parte del historial, y la exportación omite cualquier campo que pudiera contener uno.",
+    "includeCommands_one": "Incluir también el historial de comandos ({{count}} línea)",
+    "includeCommands_other": "Incluir también el historial de comandos ({{count}} líneas)",
+    "includeCommandsHint": "Los comandos escritos pueden revelar información sensible. Solo se exportan si marcas esta casilla.",
+    "done_one": "{{count}} evento exportado",
+    "done_other": "{{count}} eventos exportados",
+    "doneCommands": "{{path}} (con {{count}} líneas de comandos)"
+  },
+  "clear": {
+    "button": "Limpiar",
+    "title": "Limpiar el historial",
+    "description": "Los eventos borrados no se pueden recuperar. Se conserva un registro de que se limpió el historial.",
+    "older": "Eventos anteriores al",
+    "olderDate": "Fecha",
+    "server": "Todos los eventos de {{server}}",
+    "serverHint": "Todos los eventos de un servidor (elígelo antes en el filtro Servidor)",
+    "all": "Todo el historial de actividad",
+    "run": "Borrar",
+    "done_one": "{{count}} evento borrado",
+    "done_other": "{{count}} eventos borrados"
+  },
+  "commands": {
+    "on": "El historial de comandos está activado: se guardan, cifradas, las líneas que escribes en las terminales.",
+    "off": "El historial de comandos está desactivado (es lo predeterminado), así que no se registra nada.",
+    "settings": "Cambiar en Ajustes",
+    "approximate": "Aproximado: se reconstruye a partir de lo tecleado y mostrado, no de lo que ejecutó la shell. No se registra nada dentro de editores o programas a pantalla completa ni mientras la entrada está oculta (contraseñas).",
+    "empty": "No hay comandos registrados.",
+    "clear": "Borrar el historial de comandos",
+    "clearTitle": "¿Borrar el historial de comandos?",
+    "clearDescription_one": "Se borrará {{count}} línea. No se puede deshacer.",
+    "clearDescription_other": "Se borrarán {{count}} líneas. No se puede deshacer.",
+    "cleared_one": "{{count}} línea borrada",
+    "cleared_other": "{{count}} líneas borradas"
+  }
+}

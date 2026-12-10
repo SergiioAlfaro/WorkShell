@@ -1,0 +1,60 @@
+{
+  "hostKey": {
+    "title": "Servidor desconhecido",
+    "body": "O WorkShell nunca se ligou a {{host}} e ainda não consegue confirmar a sua identidade.",
+    "hop": "Através de: {{hop}}",
+    "keyType": "Tipo de chave",
+    "fingerprint": "Impressão digital",
+    "verify": "Compare esta impressão digital com a mostrada no servidor (por exemplo, com ssh-keygen -lf /etc/ssh/ssh_host_{{type}}_key.pub). Se forem diferentes, não continue.",
+    "otherTypes": "Este servidor é conhecido com outro tipo de chave.",
+    "reject": "Rejeitar",
+    "acceptOnce": "Aceitar uma vez",
+    "acceptSave": "Aceitar e lembrar",
+    "alsoUser": "Adicionar também a ~/.ssh/known_hosts (para o ssh do sistema)",
+    "copy": "Copiar impressão digital",
+    "copied": "Copiada"
+  },
+  "changed": {
+    "title": "A identidade do servidor MUDOU",
+    "body": "A chave apresentada por {{host}} não corresponde à guardada. O WorkShell interrompeu a ligação.",
+    "causes": "Acontece quando o servidor foi reinstalado ou as suas chaves foram regeneradas, mas também pode significar que alguém está a intercetar a ligação.",
+    "recorded": "Chave guardada",
+    "presented": "Chave apresentada agora",
+    "where": "Guardada em {{path}}, linha {{line}}",
+    "whatApp": "Se tiver a certeza de que a mudança é legítima, remova a chave antiga em Definições → Segurança → Anfitriões conhecidos e volte a ligar-se.",
+    "whatUser": "A chave antiga está no seu ~/.ssh/known_hosts. Se a mudança for legítima, remova-a com: ssh-keygen -R \"{{token}}\"",
+    "openKnownHosts": "Abrir anfitriões conhecidos",
+    "close": "Fechar"
+  },
+  "credential": {
+    "passwordTitle": "Palavra-passe de {{user}}@{{host}}",
+    "passphraseTitle": "Frase-passe da chave",
+    "passphraseBody": "A chave {{path}} está protegida por uma frase-passe.",
+    "kbdTitle": "Autenticação para {{user}}@{{host}}",
+    "retry": "A tentativa anterior não funcionou. Tente novamente.",
+    "notSaved": "Este valor não é guardado.",
+    "submit": "Continuar",
+    "cancel": "Cancelar",
+    "via": "Ligação: {{name}}",
+    "hop": "Salto: {{hop}}",
+    "sensitive": "Grupo sensível",
+    "passwordField": "Palavra-passe",
+    "passphraseField": "Frase-passe"
+  },
+  "toast": {
+    "connected": "Ligado a {{label}}",
+    "failed": "Não foi possível ligar a {{label}}",
+    "dropped": "Ligação a {{label}} perdida"
+  },
+  "notify": {
+    "dropped": "A sessão terminou sem que a fechasse. Abra o WorkShell para voltar a ligar-se."
+  },
+  "authRetry": {
+    "title": "Tentar entrar novamente?",
+    "body_one": "A entrada em {{label}} falhou {{count}} vez nos últimos {{minutes}} minutos.",
+    "body_other": "A entrada em {{label}} falhou {{count}} vezes nos últimos {{minutes}} minutos.",
+    "why": "Muitos servidores bloqueiam um endereço durante algum tempo após várias tentativas falhadas (fail2ban). Verifique o utilizador, a palavra-passe ou a chave antes de tentar novamente.",
+    "cancel": "Cancelar",
+    "confirm": "Tentar novamente"
+  }
+}

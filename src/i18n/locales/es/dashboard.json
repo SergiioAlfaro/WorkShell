@@ -1,0 +1,79 @@
+{
+  "title": "Panel",
+  "summary": {
+    "title": "Resumen",
+    "servers": "Servidores registrados",
+    "favorites": "Favoritos",
+    "sessions": "Conexiones activas",
+    "transfers": "Transferencias en curso"
+  },
+  "favorites": {
+    "title": "Favoritos",
+    "empty": "Marca servidores como favoritos para llegar a ellos con un clic.",
+    "connect": "Terminal"
+  },
+  "recentConnections": {
+    "title": "Últimas conexiones",
+    "empty": "Tus conexiones aparecerán aquí.",
+    "never": "nunca"
+  },
+  "transfers": {
+    "title": "Transferencias",
+    "empty": "Todavía no hay transferencias.",
+    "progress": "{{pct}} % · {{done}} de {{total}}"
+  },
+  "errors": {
+    "title": "Avisos y errores recientes",
+    "empty": "Ningún aviso ni error. Todo en orden."
+  },
+  "activity": {
+    "title": "Actividad reciente",
+    "empty": "Todavía no hay actividad."
+  },
+  "status": {
+    "title": "Estado de los servidores",
+    "empty": "El estado aparecerá cuando te conectes a servidores.",
+    "cpu": "CPU {{value}} %",
+    "memory": "memoria {{value}} %",
+    "age_one": "leído hace {{count}} minuto",
+    "age_other": "leído hace {{count}} minutos",
+    "noMetrics": "Todavía sin lecturas del monitor",
+    "openMonitor": "Abrir el monitor"
+  },
+  "quick": {
+    "title": "Accesos rápidos",
+    "newConnection": "Nueva conexión",
+    "importConfig": "Importar ~/.ssh/config",
+    "openTransfers": "Abrir transferencias",
+    "soon": "Disponible próximamente",
+    "terminal": "Terminal",
+    "monitor": "Monitor remoto",
+    "history": "Historial"
+  },
+  "firstRun": {
+    "title": "Crea tu primera conexión",
+    "body": "Añade un servidor o importa los que ya tienes en ~/.ssh/config."
+  },
+  "cards": {
+    "status": "Estado de los servidores",
+    "quick_actions": "Accesos rápidos",
+    "stats": "Resumen",
+    "active_sessions": "Conexiones activas",
+    "favorites": "Favoritos",
+    "recent_connections": "Últimas conexiones",
+    "transfers": "Transferencias",
+    "recent_errors": "Avisos y errores recientes",
+    "recent_activity": "Actividad reciente"
+  },
+  "customize": {
+    "start": "Personalizar",
+    "done": "Listo",
+    "reset": "Restablecer la disposición",
+    "up": "Subir",
+    "down": "Bajar",
+    "hide": "Ocultar tarjeta",
+    "hidden": "Tarjetas ocultas",
+    "cardActions": "Ordenar «{{card}}»",
+    "allHidden": "Todas las tarjetas están ocultas. Usa Personalizar para volver a mostrarlas."
+  }
+}

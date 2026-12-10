@@ -1,0 +1,54 @@
+[package]
+name = "workshell"
+description = "Graphical SSH connection, terminal and file transfer manager"
+version.workspace = true
+license.workspace = true
+# The Debian Maintainer field comes from here. The e-mail address is a
+# placeholder (RFC 2606 .invalid) until the real one is published.
+authors = ["Sergio Alfaro Lorite <pending@invalid>"]
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lib]
+name = "workshell_lib"
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+bytes = "1"
+directories = "6.0.0"
+libc = "0.2.191"
+secrecy = "0.10.3"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+sshm-core = { path = "../crates/sshm-core" }
+sshm-monitor = { path = "../crates/sshm-monitor" }
+sshm-ssh = { path = "../crates/sshm-ssh" }
+tokio-util = "0.7.20"
+sshm-storage = { path = "../crates/sshm-storage" }
+sshm-transfer = { path = "../crates/sshm-transfer" }
+sshm-vault = { path = "../crates/sshm-vault" }
+tauri = { version = "2", features = [] }
+tauri-plugin-clipboard-manager = "2"
+tauri-plugin-dialog = "2"
+tauri-plugin-notification = "2"
+tauri-plugin-opener = "2"
+tokio = { version = "1.54.1", features = ["rt", "sync", "time", "macros"] }
+tracing = "0.1.44"
+tracing-appender = "0.2.5"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter", "fmt"] }
+ts-rs = "12.0.1"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+# Same version as wry's: WebKit settings applied at start-up (ADR-43).
+webkit2gtk = "=3.1.0"
+
+[dev-dependencies]
+tauri = { version = "2", features = ["test"] }
+tempfile = "3.27.0"
+
+[lints]
+workspace = true

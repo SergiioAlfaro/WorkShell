@@ -1,0 +1,79 @@
+{
+  "title": "Painel",
+  "summary": {
+    "title": "Resumo",
+    "servers": "Servidores guardados",
+    "favorites": "Favoritos",
+    "sessions": "Ligações ativas",
+    "transfers": "Transferências em curso"
+  },
+  "favorites": {
+    "title": "Favoritos",
+    "empty": "Marque servidores como favoritos para os ter a um clique.",
+    "connect": "Terminal"
+  },
+  "recentConnections": {
+    "title": "Ligações recentes",
+    "empty": "As suas ligações aparecerão aqui.",
+    "never": "nunca"
+  },
+  "transfers": {
+    "title": "Transferências",
+    "empty": "Ainda não há transferências.",
+    "progress": "{{pct}}% · {{done}} de {{total}}"
+  },
+  "errors": {
+    "title": "Avisos e erros recentes",
+    "empty": "Sem avisos nem erros. Está tudo bem."
+  },
+  "activity": {
+    "title": "Atividade recente",
+    "empty": "Ainda não há atividade."
+  },
+  "status": {
+    "title": "Estado dos servidores",
+    "empty": "O estado aparece quando se liga a servidores.",
+    "cpu": "CPU {{value}}%",
+    "memory": "memória {{value}}%",
+    "age_one": "lido há {{count}} minuto",
+    "age_other": "lido há {{count}} minutos",
+    "noMetrics": "Ainda sem leituras de monitorização",
+    "openMonitor": "Abrir monitorização"
+  },
+  "quick": {
+    "title": "Ações rápidas",
+    "newConnection": "Nova ligação",
+    "importConfig": "Importar ~/.ssh/config",
+    "openTransfers": "Abrir transferência de ficheiros",
+    "soon": "Disponível em breve",
+    "terminal": "Terminal",
+    "monitor": "Monitorização remota",
+    "history": "Histórico"
+  },
+  "firstRun": {
+    "title": "Crie a sua primeira ligação",
+    "body": "Adicione um servidor ou importe os anfitriões que já tem em ~/.ssh/config."
+  },
+  "cards": {
+    "status": "Estado dos servidores",
+    "quick_actions": "Ações rápidas",
+    "stats": "Resumo",
+    "active_sessions": "Ligações ativas",
+    "favorites": "Favoritos",
+    "recent_connections": "Ligações recentes",
+    "transfers": "Transferências",
+    "recent_errors": "Avisos e erros recentes",
+    "recent_activity": "Atividade recente"
+  },
+  "customize": {
+    "start": "Personalizar",
+    "done": "Concluído",
+    "reset": "Repor disposição predefinida",
+    "up": "Mover para cima",
+    "down": "Mover para baixo",
+    "hide": "Ocultar cartão",
+    "hidden": "Cartões ocultos",
+    "cardActions": "Organizar «{{card}}»",
+    "allHidden": "Todos os cartões estão ocultos. Use Personalizar para os mostrar novamente."
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "title": "Configuració",
+  "sections": {
+    "general": "General",
+    "security": "Seguretat",
+    "about": "Quant a",
+    "terminal": "Terminal",
+    "transfers": "Transferència de fitxers",
+    "monitorHistory": "Monitor i historial",
+    "notifications": "Notificacions",
+    "data": "Dades en aquest ordinador",
+    "knownHosts": "Hosts coneguts"
+  },
+  "general": {
+    "language": "Llengua",
+    "languageHint": "La llengua de la interfície. Les ordres i el que mostren els servidors no es tradueixen.",
+    "languageSoon": "{{name}} (aviat)",
+    "theme": "Tema"
+  },
+  "security": {
+    "autoLock": "Bloqueja automàticament després d'inactivitat",
+    "autoLockNever": "Mai",
+    "autoLockMinutes_one": "{{count}} minut",
+    "autoLockMinutes_other": "{{count}} minuts",
+    "keepSessions": "Mantén obertes les sessions SSH mentre està bloquejat",
+    "keepSessionsHint": "El contingut queda ocult fins que desbloquegeu. Les transferències continuen igualment.",
+    "retention": "Conserva l'historial d'activitat durant",
+    "retentionDays_other": "{{count}} dies",
+    "retentionForever": "Sempre",
+    "changePassword": "Canvia la contrasenya mestra",
+    "current": "Contrasenya mestra actual",
+    "new": "Contrasenya mestra nova",
+    "confirmNew": "Repetiu la contrasenya mestra nova",
+    "changeSubmit": "Canvia la contrasenya",
+    "changed": "S'ha canviat la contrasenya mestra.",
+    "danger": "Zona perillosa",
+    "resetTitle": "Restableix WorkShell",
+    "resetBody": "Elimina totes les dades que WorkShell ha desat en aquest ordinador.",
+    "resetButton": "Restableix…"
+  },
+  "about": {
+    "version": "Versió {{version}}",
+    "description": "Gestor gràfic de connexions SSH, terminals i transferència de fitxers per a Debian i Ubuntu.",
+    "data": "Les vostres dades es xifren amb la contrasenya mestra i no surten mai d'aquest ordinador.",
+    "more": "Dreceres, llicències i més a Ajuda"
+  },
+  "knownHosts": {
+    "title": "Hosts coneguts",
+    "hint": "Identitats de servidor en què WorkShell confia. Les entrades del sistema i del vostre ~/.ssh/known_hosts es mostren només de lectura.",
+    "source": {
+      "app": "WorkShell",
+      "user": "~/.ssh/known_hosts",
+      "system": "Sistema"
+    },
+    "host": "Host",
+    "type": "Tipus",
+    "fingerprint": "Empremta",
+    "hashed": "(nom amb resum)",
+    "marker": "Entrada especial",
+    "remove": "Elimina",
+    "removeConfirm": "Voleu eliminar la clau desada de {{host}}? La propera connexió tornarà a demanar que verifiqueu el servidor.",
+    "empty": "Encara no hi ha hosts coneguts.",
+    "filter": "Filtra"
+  },
+  "transfers": {
+    "parallel": "Transferències simultànies",
+    "autoRetry": "Reintenta automàticament",
+    "autoRetryHint": "Després de perdre la connexió, fins a 3 vegades (al cap de 2, 4 i 8 segons), només els fitxers que no s'havien acabat."
+  },
+  "monitor": {
+    "interval": "Interval d'actualització del monitor",
+    "seconds_one": "Cada segon",
+    "seconds_other": "Cada {{count}} segons"
+  },
+  "commands": {
+    "enabled": "Desa l'historial d'ordres (desactivat per defecte)",
+    "hint": "Desa, xifrades, les línies que escriviu als terminals perquè les pugueu cercar a l'historial. És aproximat: segueix el que teclegeu, no el que executa l'intèrpret; no es registra res mentre hi ha un editor o un programa a pantalla completa obert ni quan l'entrada no es mostra (contrasenyes). En desactivar-lo deixa de registrar a l'instant.",
+    "retention": "Conserva l'historial d'ordres durant"
+  },
+  "index": "Seccions de la configuració",
+  "terminal": {
+    "font": "Tipus de lletra",
+    "fonts": {
+      "jetbrains_mono": "JetBrains Mono (inclosa)",
+      "system_monospace": "Monoespaiada del sistema"
+    },
+    "size": "Mida de la lletra",
+    "points_one": "{{count}} píxel",
+    "points_other": "{{count}} píxels",
+    "scrollback": "Línies que es conserven per desplaçar-se",
+    "lines_other": "{{formatted}} línies",
+    "cursor": "Cursor",
+    "cursors": {
+      "block": "Bloc",
+      "bar": "Barra",
+      "underline": "Subratllat"
+    },
+    "blink": "Cursor intermitent",
+    "theme": "Colors",
+    "themes": {
+      "auto": "Com l'aplicació",
+      "dark": "Fosc",
+      "light": "Clar"
+    },
+    "preview": "Previsualització",
+    "sample": "alice@web-01:~$ ls -la /var/log",
+    "applies": "Els canvis s'apliquen a l'instant als terminals oberts."
+  },
+  "notifications": {
+    "hint": "Les mostra l'escriptori només quan WorkShell no és la finestra activa.",
+    "transfers": "Quan una transferència acaba o falla",
+    "disconnects": "Quan una connexió cau sense haver-la tancat",
+    "denied": "L'escriptori no permet notificacions d'WorkShell. Podeu permetre-les a la configuració del sistema."
+  },
+  "data": {
+    "database": "Base de dades",
+    "logs": "Registres",
+    "cache": "Memòria cau",
+    "backup": "Còpia de seguretat xifrada",
+    "backupHint": "Copia la base de dades, el magatzem de claus i els hosts coneguts en una carpeta nova. Només la contrasenya mestra l'obre.",
+    "backupRun": "Tria una carpeta i fes la còpia",
+    "backupDone": "S'ha creat la còpia de seguretat",
+    "export": "Exporta les connexions",
+    "exportHint": "Desa les connexions i els grups en JSON, sense contrasenyes, frases de pas ni claus.",
+    "exportRun": "Exporta…",
+    "exportDone_one": "S'ha exportat {{count}} connexió",
+    "exportDone_other": "S'han exportat {{count}} connexions",
+    "migrated": "Dades heretades de SSH Manager en aquest inici: els noms de carpeta antics apunten ara a aquestes carpetes.",
+    "legacy": "Dades de SSH Manager sense tocar",
+    "legacyHint": "WorkShell no les fa servir ni les esborra (hi havia dades de les dues versions o no s'han pogut moure). Consulta la guia de migració abans d'esborrar-les a mà."
+  }
+}

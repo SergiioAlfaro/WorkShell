@@ -1,0 +1,60 @@
+{
+  "hostKey": {
+    "title": "Unknown server",
+    "body": "WorkShell has never connected to {{host}} before and cannot confirm its identity yet.",
+    "hop": "Through: {{hop}}",
+    "keyType": "Key type",
+    "fingerprint": "Fingerprint",
+    "verify": "Compare this fingerprint with the one shown on the server (for example with ssh-keygen -lf /etc/ssh/ssh_host_{{type}}_key.pub). If they differ, do not continue.",
+    "otherTypes": "This server is known with a different key type.",
+    "reject": "Reject",
+    "acceptOnce": "Accept once",
+    "acceptSave": "Accept and remember",
+    "alsoUser": "Also add to ~/.ssh/known_hosts (for the system's ssh)",
+    "copy": "Copy fingerprint",
+    "copied": "Copied"
+  },
+  "changed": {
+    "title": "The server's identity has CHANGED",
+    "body": "The key presented by {{host}} does not match the one recorded. WorkShell has stopped the connection.",
+    "causes": "This happens when the server was reinstalled or its keys regenerated, but it can also mean someone is intercepting the connection.",
+    "recorded": "Recorded key",
+    "presented": "Key presented now",
+    "where": "Recorded in {{path}}, line {{line}}",
+    "whatApp": "If you are sure the change is legitimate, remove the old key in Settings → Security → Known hosts and connect again.",
+    "whatUser": "The old key is in your own ~/.ssh/known_hosts. If the change is legitimate, remove it with: ssh-keygen -R \"{{token}}\"",
+    "openKnownHosts": "Open known hosts",
+    "close": "Close"
+  },
+  "credential": {
+    "passwordTitle": "Password for {{user}}@{{host}}",
+    "passphraseTitle": "Key passphrase",
+    "passphraseBody": "The key {{path}} is protected by a passphrase.",
+    "kbdTitle": "Authentication for {{user}}@{{host}}",
+    "retry": "The previous attempt did not work. Try again.",
+    "notSaved": "This value is not saved.",
+    "submit": "Continue",
+    "cancel": "Cancel",
+    "via": "Connection: {{name}}",
+    "hop": "Hop: {{hop}}",
+    "sensitive": "Sensitive group",
+    "passwordField": "Password",
+    "passphraseField": "Passphrase"
+  },
+  "toast": {
+    "connected": "Connected to {{label}}",
+    "failed": "Could not connect to {{label}}",
+    "dropped": "Connection to {{label}} lost"
+  },
+  "notify": {
+    "dropped": "The session ended without you closing it. Open WorkShell to reconnect."
+  },
+  "authRetry": {
+    "title": "Try to log in again?",
+    "body_one": "Logging in to {{label}} has failed {{count}} time in the last {{minutes}} minutes.",
+    "body_other": "Logging in to {{label}} has failed {{count}} times in the last {{minutes}} minutes.",
+    "why": "Many servers block an address for a while after a few failed logins (fail2ban). Check the user, password or key before trying again.",
+    "cancel": "Cancel",
+    "confirm": "Try again"
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "axe": {
+    "welcome": [],
+    "explain": [],
+    "create-password": [],
+    "dashboard-customize": [],
+    "dashboard-light": [],
+    "connections-light": [],
+    "transfer-light": [],
+    "terminal-light": [],
+    "monitor-light": [],
+    "history-light": [],
+    "settings-light": [],
+    "help-light": [],
+    "connection-form-light": [],
+    "history-commands-light": [],
+    "dashboard-dark": [],
+    "connections-dark": [],
+    "transfer-dark": [],
+    "terminal-dark": [],
+    "monitor-dark": [],
+    "history-dark": [],
+    "settings-dark": [],
+    "help-dark": [],
+    "connection-form-dark": [],
+    "history-commands-dark": [],
+    "unlock": []
+  },
+  "focus": {
+    "dashboard": {
+      "stops": 25,
+      "bad": []
+    },
+    "connections": {
+      "stops": 25,
+      "bad": []
+    },
+    "transfer": {
+      "stops": 25,
+      "bad": []
+    },
+    "terminal": {
+      "stops": 15,
+      "bad": []
+    },
+    "monitor": {
+      "stops": 25,
+      "bad": []
+    },
+    "history": {
+      "stops": 25,
+      "bad": []
+    },
+    "settings": {
+      "stops": 25,
+      "bad": []
+    },
+    "help": {
+      "stops": 25,
+      "bad": []
+    }
+  },
+  "cuts": {
+    "eu-dashboard": {
+      "clipped": [
+        {
+          "kind": "ellipsis-no-title",
+          "text": "app-ubuntu (alice@127.0.0.1:2202)"
+        },
+        {
+          "kind": "ellipsis-no-title",
+          "text": "26/12/10 (10:33)"
+        },
+        {
+          "kind": "ellipsis-no-title",
+          "text": "web-debian"
+        },
+        {
+          "kind": "ellipsis-no-title",
+          "text": "26/12/10 (10:33)"
+        },
+        {
+          "kind": "ellipsis-no-title",
+          "text": "Zerbitzariaren identitatea onartu da"
+        }
+      ],
+      "ellipsis": 5,
+      "pageOverflow": false
+    },
+    "eu-connections": {
+      "clipped": [],
+      "ellipsis": 0,
+      "pageOverflow": false
+    },
+    "eu-transfer": {
+      "clipped": [],
+      "ellipsis": 1,
+      "pageOverflow": false
+    },
+    "eu-terminal": {
+      "clipped": [],
+      "ellipsis": 0,
+      "pageOverflow": false
+    },
+    "eu-monitor": {
+      "clipped": [
+        {
+          "kind": "ellipsis-no-title",
+          "text": "Ubuntu 24.04 LTS · Linux 6.18.44-fc-v1478 · x86_64 · ubuntu2"
+        }
+      ],
+      "ellipsis": 1,
+      "pageOverflow": false
+    },
+    "eu-history": {
+      "clipped": [],
+      "ellipsis": 0,
+      "pageOverflow": false
+    },
+    "eu-settings": {
+      "clipped": [],
+      "ellipsis": 0,
+      "pageOverflow": false
+    },
+    "eu-help": {
+      "clipped": [],
+      "ellipsis": 0,
+      "pageOverflow": false
+    },
+    "fr-dashboard": {
+      "clipped": [
+        {
+          "kind": "ellipsis-no-title",
+          "text": "app-ubuntu (alice@127.0.0.1:2202)"
+        },
+        {
+          "kind": "ellipsis-no-title",
+          "text": "app-ubuntu"
+        },
+        {
+          "kind": "ellipsis-no-title",
+          "text": "alice@127.0.0.1"
+        },
+        {
+          "kind": "ellipsis-no-title",
+          "text": "10/12/2026 10:33"
+        },
+        {
+          "kind": "ellipsis-no-title",
+          "text": "web-debian"
+        },
+        {
+          "kind": "ellipsis-no-title",
+          "text": "10/12/2026 10:33"
+        },
+        {
+          "kind": "ellipsis-no-title",
+          "text": "Identité du serveur acceptée"
+        }
+      ],
+      "ellipsis": 7,
+      "pageOverflow": false
+    },
+    "fr-connections": {
+      "clipped": [],
+      "ellipsis": 2,
+      "pageOverflow": false
+    },
+    "fr-transfer": {
+      "clipped": [],
+      "ellipsis": 1,
+      "pageOverflow": false
+    },
+    "fr-terminal": {
+      "clipped": [],
+      "ellipsis": 0,
+      "pageOverflow": false
+    },
+    "fr-monitor": {
+      "clipped": [
+        {
+          "kind": "ellipsis-no-title",
+          "text": "Ubuntu 24.04 LTS · Linux 6.18.44-fc-v1478 · x86_64 · ubuntu2"
+        }
+      ],
+      "ellipsis": 1,
+      "pageOverflow": false
+    },
+    "fr-history": {
+      "clipped": [],
+      "ellipsis": 0,
+      "pageOverflow": false
+    },
+    "fr-settings": {
+      "clipped": [],
+      "ellipsis": 0,
+      "pageOverflow": false
+    },
+    "fr-help": {
+      "clipped": [],
+      "ellipsis": 0,
+      "pageOverflow": false
+    }
+  }
+}

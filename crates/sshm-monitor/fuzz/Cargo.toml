@@ -1,0 +1,23 @@
+[package]
+name = "sshm-monitor-fuzz"
+version = "0.0.0"
+publish = false
+license = "GPL-3.0-or-later"
+edition = "2024"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+sshm-monitor = { path = ".." }
+
+# Not part of the main workspace.
+[workspace]
+
+[[bin]]
+name = "probe_output"
+path = "fuzz_targets/probe_output.rs"
+test = false
+doc = false
+bench = false

@@ -1,0 +1,124 @@
+@import "tailwindcss" source("..");
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/jetbrains-mono";
+
+/* Dark mode follows the data-theme attribute set by the app (UI_UX §1.1). */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* Design tokens — light theme (UI_UX_DESIGN.md §1.1). No green anywhere. */
+:root {
+  --c-primary: #7c3aed;
+  --c-primary-strong: #6d28d9;
+  --c-primary-subtle: #f3eeff;
+  --c-on-primary: #ffffff;
+  --c-bg: #fafafc;
+  --c-surface: #ffffff;
+  --c-surface-raised: #ffffff;
+  --c-border: #e4e1ec;
+  /* Form-control outlines: 3:1 against every surface (WCAG 1.4.11). */
+  --c-control-border: #878198;
+  --c-text: #1a1625;
+  --c-text-muted: #5e5870;
+  --c-info: #1d4ed8;
+  --c-success: #0e6680;
+  --c-warning: #9a4a07;
+  --c-danger: #b91c1c;
+  --c-focus: #7c3aed;
+  --c-term-bg: #ffffff;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --c-primary: #a78bfa;
+  --c-primary-strong: #c4b5fd;
+  --c-primary-subtle: #2a1f45;
+  --c-on-primary: #1a1033;
+  --c-bg: #0f0d16;
+  --c-surface: #17141f;
+  --c-surface-raised: #1f1b2b;
+  --c-border: #2c2738;
+  --c-control-border: #736d89;
+  --c-text: #eceaf2;
+  --c-text-muted: #a09ab2;
+  --c-info: #60a5fa;
+  --c-success: #22d3ee;
+  --c-warning: #fbbf24;
+  --c-danger: #f87171;
+  --c-focus: #c4b5fd;
+  --c-term-bg: #0f0d16;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-primary: var(--c-primary);
+  --color-primary-strong: var(--c-primary-strong);
+  --color-primary-subtle: var(--c-primary-subtle);
+  --color-on-primary: var(--c-on-primary);
+  --color-bg: var(--c-bg);
+  --color-surface: var(--c-surface);
+  --color-surface-raised: var(--c-surface-raised);
+  --color-border: var(--c-border);
+  --color-control: var(--c-control-border);
+  --color-text: var(--c-text);
+  --color-muted: var(--c-text-muted);
+  --color-info: var(--c-info);
+  --color-success: var(--c-success);
+  --color-warning: var(--c-warning);
+  --color-danger: var(--c-danger);
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--c-bg);
+  color: var(--c-text);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-feature-settings: "tnum" 1, "cv11" 1;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+input,
+textarea,
+[data-selectable] {
+  user-select: text;
+}
+
+:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 2px;
+}
+
+/* WebKit moves the focus into the day/month/year fields of a date input, so
+   the input itself never matches :focus-visible. */
+input[type="date"]:focus-within {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Terminal: the grid fills its pane; the scrollbar follows the theme. */
+.xterm {
+  height: 100%;
+}
+.xterm .xterm-viewport {
+  scrollbar-color: var(--c-border) transparent;
+  /* The space below the last full row takes the pane colour, not black. */
+  background-color: var(--c-term-bg) !important;
+}

@@ -1,0 +1,70 @@
+{
+  "empty": {
+    "title": "No terminals open",
+    "body": "Open a terminal from a connection to start working on a server.",
+    "goConnections": "Go to connections"
+  },
+  "tabs": {
+    "label": "Terminal tabs",
+    "new": "New terminal on this server",
+    "close": "Close terminal",
+    "rename": "Rename tab",
+    "renameHint": "Empty: use the server name"
+  },
+  "status": {
+    "connecting": "connecting",
+    "running": "connected",
+    "exited": "ended",
+    "disconnected": "disconnected",
+    "failed": "failed"
+  },
+  "bar": {
+    "disconnected": "Disconnected",
+    "exited": "The shell ended",
+    "exitedCode": "The shell ended (exit code {{code}})",
+    "failed": "Could not open the terminal",
+    "reconnect": "Reconnect",
+    "reopen": "Open again",
+    "close": "Close tab"
+  },
+  "reconnected": "reconnected",
+  "sensitive": "Sensitive",
+  "menu": {
+    "label": "Terminal menu",
+    "copy": "Copy",
+    "paste": "Paste",
+    "selectAll": "Select all",
+    "find": "Find",
+    "clear": "Clear scrollback",
+    "files": "Files of this server"
+  },
+  "search": {
+    "placeholder": "Find in terminal",
+    "next": "Next match",
+    "previous": "Previous match",
+    "close": "Close search",
+    "none": "No matches"
+  },
+  "paste": {
+    "title_one": "Paste {{count}} line?",
+    "target": "The text will be sent to:",
+    "warning": "Each line may run as a command on the server.",
+    "confirm": "Paste",
+    "chars_one": "{{count}} character",
+    "chars_other": "{{count}} characters",
+    "truncated": "Preview shortened; the whole text will be pasted.",
+    "title_other": "Paste {{count}} lines?"
+  },
+  "link": {
+    "title": "Open link?",
+    "body": "The terminal output contains this link. It will open in your web browser.",
+    "confirm": "Open in browser",
+    "notAllowed": "Only http and https links can be opened."
+  },
+  "toast": {
+    "inputBusy": "The server is not reading input",
+    "copyFailed": "Could not copy",
+    "pasteFailed": "Could not read the clipboard",
+    "openFailed": "Could not open the terminal"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "title": "Panel",
+  "summary": {
+    "title": "Resumo",
+    "servers": "Servidores rexistrados",
+    "favorites": "Favoritos",
+    "sessions": "Conexións activas",
+    "transfers": "Transferencias en curso"
+  },
+  "favorites": {
+    "title": "Favoritos",
+    "empty": "Marca servidores como favoritos para chegar a eles cun clic.",
+    "connect": "Terminal"
+  },
+  "recentConnections": {
+    "title": "Últimas conexións",
+    "empty": "Aquí aparecerán as túas conexións.",
+    "never": "nunca"
+  },
+  "transfers": {
+    "title": "Transferencias",
+    "empty": "Aínda non hai transferencias.",
+    "progress": "{{pct}} % · {{done}} de {{total}}"
+  },
+  "errors": {
+    "title": "Avisos e erros recentes",
+    "empty": "Sen avisos nin erros. Todo ben."
+  },
+  "activity": {
+    "title": "Actividade recente",
+    "empty": "Aínda non hai actividade."
+  },
+  "status": {
+    "title": "Estado dos servidores",
+    "empty": "O estado aparece cando te conectas a servidores.",
+    "cpu": "CPU {{value}} %",
+    "memory": "memoria {{value}} %",
+    "age_one": "lido hai {{count}} minuto",
+    "age_other": "lido hai {{count}} minutos",
+    "noMetrics": "Aínda sen lecturas do monitor",
+    "openMonitor": "Abrir o monitor remoto"
+  },
+  "quick": {
+    "title": "Accesos rápidos",
+    "newConnection": "Nova conexión",
+    "importConfig": "Importar ~/.ssh/config",
+    "openTransfers": "Abrir a transferencia de ficheiros",
+    "soon": "Dispoñible en breve",
+    "terminal": "Terminal",
+    "monitor": "Monitor remoto",
+    "history": "Historial"
+  },
+  "firstRun": {
+    "title": "Crea a túa primeira conexión",
+    "body": "Engade un servidor ou importa os hosts que xa tes en ~/.ssh/config."
+  },
+  "cards": {
+    "status": "Estado dos servidores",
+    "quick_actions": "Accesos rápidos",
+    "stats": "Resumo",
+    "active_sessions": "Conexións activas",
+    "favorites": "Favoritos",
+    "recent_connections": "Últimas conexións",
+    "transfers": "Transferencias",
+    "recent_errors": "Avisos e erros recentes",
+    "recent_activity": "Actividade recente"
+  },
+  "customize": {
+    "start": "Personalizar",
+    "done": "Feito",
+    "reset": "Restablecer a disposición predeterminada",
+    "up": "Subir",
+    "down": "Baixar",
+    "hide": "Agochar a tarxeta",
+    "hidden": "Tarxetas agochadas",
+    "cardActions": "Ordenar «{{card}}»",
+    "allHidden": "Todas as tarxetas están agochadas. Usa Personalizar para mostralas de novo."
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "title": "Paramètres",
+  "sections": {
+    "general": "Général",
+    "security": "Sécurité",
+    "about": "À propos",
+    "terminal": "Terminal",
+    "transfers": "Transfert de fichiers",
+    "monitorHistory": "Supervision et historique",
+    "notifications": "Notifications",
+    "data": "Données sur cet ordinateur",
+    "knownHosts": "Hôtes connus"
+  },
+  "general": {
+    "language": "Langue",
+    "languageHint": "La langue de l'interface. Les commandes et ce qu'affichent les serveurs ne sont pas traduits.",
+    "languageSoon": "{{name}} (bientôt)",
+    "theme": "Thème"
+  },
+  "security": {
+    "autoLock": "Verrouiller automatiquement après inactivité",
+    "autoLockNever": "Jamais",
+    "autoLockMinutes_one": "{{count}} minute",
+    "autoLockMinutes_other": "{{count}} minutes",
+    "keepSessions": "Garder les sessions SSH ouvertes pendant le verrouillage",
+    "keepSessionsHint": "Le contenu reste masqué jusqu'au déverrouillage. Les transferts continuent dans tous les cas.",
+    "retention": "Conserver l'historique d'activité pendant",
+    "retentionDays_other": "{{count}} jours",
+    "retentionForever": "Toujours",
+    "changePassword": "Changer le mot de passe principal",
+    "current": "Mot de passe principal actuel",
+    "new": "Nouveau mot de passe principal",
+    "confirmNew": "Répétez le nouveau mot de passe principal",
+    "changeSubmit": "Changer le mot de passe",
+    "changed": "Mot de passe principal changé.",
+    "danger": "Zone dangereuse",
+    "resetTitle": "Réinitialiser WorkShell",
+    "resetBody": "Supprime toutes les données enregistrées par WorkShell sur cet ordinateur.",
+    "resetButton": "Réinitialiser…"
+  },
+  "about": {
+    "version": "Version {{version}}",
+    "description": "Gestionnaire graphique de connexions SSH, de terminaux et de transferts de fichiers pour Debian et Ubuntu.",
+    "data": "Vos données sont chiffrées avec votre mot de passe principal et ne quittent jamais cet ordinateur.",
+    "more": "Raccourcis, licences et plus dans l'aide"
+  },
+  "knownHosts": {
+    "title": "Hôtes connus",
+    "hint": "Identités de serveurs approuvées par WorkShell. Les entrées du système et de votre ~/.ssh/known_hosts sont affichées en lecture seule.",
+    "source": {
+      "app": "WorkShell",
+      "user": "~/.ssh/known_hosts",
+      "system": "Système"
+    },
+    "host": "Hôte",
+    "type": "Type",
+    "fingerprint": "Empreinte",
+    "hashed": "(nom haché)",
+    "marker": "Entrée spéciale",
+    "remove": "Supprimer",
+    "removeConfirm": "Supprimer la clé enregistrée de {{host}} ? La prochaine connexion demandera de nouveau de vérifier le serveur.",
+    "empty": "Aucun hôte connu pour l'instant.",
+    "filter": "Filtrer"
+  },
+  "transfers": {
+    "parallel": "Transferts simultanés",
+    "autoRetry": "Réessayer automatiquement",
+    "autoRetryHint": "Après une perte de connexion, jusqu'à 3 fois (2, 4 et 8 secondes plus tard), uniquement pour les fichiers non terminés."
+  },
+  "monitor": {
+    "interval": "Intervalle d'actualisation de la supervision",
+    "seconds_one": "Toutes les secondes",
+    "seconds_other": "Toutes les {{count}} secondes"
+  },
+  "commands": {
+    "enabled": "Enregistrer l'historique des commandes (désactivé par défaut)",
+    "hint": "Conserve, chiffrées, les lignes que vous tapez dans les terminaux pour pouvoir les rechercher dans l'historique. C'est approximatif : il suit ce que vous tapez, pas ce que le shell exécute ; rien n'est enregistré tant qu'un éditeur ou un programme plein écran est ouvert ni quand la saisie n'est pas affichée (mots de passe). Le désactiver arrête l'enregistrement immédiatement.",
+    "retention": "Conserver l'historique des commandes pendant"
+  },
+  "index": "Sections des paramètres",
+  "terminal": {
+    "font": "Police",
+    "fonts": {
+      "jetbrains_mono": "JetBrains Mono (incluse)",
+      "system_monospace": "Police à chasse fixe du système"
+    },
+    "size": "Taille de la police",
+    "points_one": "{{count}} pixel",
+    "points_other": "{{count}} pixels",
+    "scrollback": "Lignes conservées pour le défilement",
+    "lines_other": "{{formatted}} lignes",
+    "cursor": "Curseur",
+    "cursors": {
+      "block": "Bloc",
+      "bar": "Barre",
+      "underline": "Souligné"
+    },
+    "blink": "Curseur clignotant",
+    "theme": "Couleurs",
+    "themes": {
+      "auto": "Comme l'application",
+      "dark": "Sombre",
+      "light": "Clair"
+    },
+    "preview": "Aperçu",
+    "sample": "alice@web-01:~$ ls -la /var/log",
+    "applies": "Les changements s'appliquent immédiatement aux terminaux ouverts."
+  },
+  "notifications": {
+    "hint": "Affichées par votre bureau uniquement lorsque WorkShell n'est pas la fenêtre active.",
+    "transfers": "Lorsqu'un transfert se termine ou échoue",
+    "disconnects": "Lorsqu'une connexion est coupée sans que vous l'ayez fermée",
+    "denied": "Votre bureau n'autorise pas les notifications de WorkShell. Vous pouvez les autoriser dans les paramètres du système."
+  },
+  "data": {
+    "database": "Base de données",
+    "logs": "Journaux",
+    "cache": "Cache",
+    "backup": "Sauvegarde chiffrée",
+    "backupHint": "Copie la base de données, le coffre de clés et les hôtes connus dans un nouveau dossier. Seul votre mot de passe principal l'ouvre.",
+    "backupRun": "Choisir un dossier et sauvegarder",
+    "backupDone": "Sauvegarde créée",
+    "export": "Exporter les connexions",
+    "exportHint": "Enregistre vos connexions et groupes en JSON, sans mots de passe, phrases de passe ni clés.",
+    "exportRun": "Exporter…",
+    "exportDone_one": "{{count}} connexion exportée",
+    "exportDone_other": "{{count}} connexions exportées",
+    "migrated": "Données reprises de SSH Manager à ce démarrage : les anciens noms de dossier pointent désormais vers ces dossiers.",
+    "legacy": "Données de SSH Manager laissées intactes",
+    "legacyHint": "WorkShell ne les utilise ni ne les supprime (les deux versions avaient des données, ou le déplacement était impossible). Consultez le guide de migration avant de les supprimer à la main."
+  }
+}

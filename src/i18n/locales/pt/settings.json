@@ -1,0 +1,132 @@
+{
+  "title": "Definições",
+  "sections": {
+    "general": "Geral",
+    "security": "Segurança",
+    "about": "Acerca de",
+    "terminal": "Terminal",
+    "transfers": "Transferência de ficheiros",
+    "monitorHistory": "Monitorização e histórico",
+    "notifications": "Notificações",
+    "data": "Dados neste computador",
+    "knownHosts": "Anfitriões conhecidos"
+  },
+  "general": {
+    "language": "Idioma",
+    "languageHint": "O idioma da interface. Os comandos e o que os servidores mostram não são traduzidos.",
+    "languageSoon": "{{name}} (em breve)",
+    "theme": "Tema"
+  },
+  "security": {
+    "autoLock": "Bloquear automaticamente após inatividade",
+    "autoLockNever": "Nunca",
+    "autoLockMinutes_one": "{{count}} minuto",
+    "autoLockMinutes_other": "{{count}} minutos",
+    "keepSessions": "Manter as sessões SSH abertas durante o bloqueio",
+    "keepSessionsHint": "O conteúdo fica oculto até desbloquear. As transferências continuam em qualquer caso.",
+    "retention": "Manter o histórico de atividade durante",
+    "retentionDays_other": "{{count}} dias",
+    "retentionForever": "Sempre",
+    "changePassword": "Alterar palavra-passe mestra",
+    "current": "Palavra-passe mestra atual",
+    "new": "Nova palavra-passe mestra",
+    "confirmNew": "Repita a nova palavra-passe mestra",
+    "changeSubmit": "Alterar palavra-passe",
+    "changed": "Palavra-passe mestra alterada.",
+    "danger": "Zona de perigo",
+    "resetTitle": "Repor o WorkShell",
+    "resetBody": "Elimina todos os dados guardados pelo WorkShell neste computador.",
+    "resetButton": "Repor…"
+  },
+  "about": {
+    "version": "Versão {{version}}",
+    "description": "Gestor gráfico de ligações SSH, terminais e transferências de ficheiros para Debian e Ubuntu.",
+    "data": "Os seus dados são cifrados com a palavra-passe mestra e nunca saem deste computador.",
+    "more": "Atalhos, licenças e mais na ajuda"
+  },
+  "knownHosts": {
+    "title": "Anfitriões conhecidos",
+    "hint": "Identidades de servidores em que o WorkShell confia. As entradas do sistema e do seu ~/.ssh/known_hosts são mostradas apenas para leitura.",
+    "source": {
+      "app": "WorkShell",
+      "user": "~/.ssh/known_hosts",
+      "system": "Sistema"
+    },
+    "host": "Anfitrião",
+    "type": "Tipo",
+    "fingerprint": "Impressão digital",
+    "hashed": "(nome com hash)",
+    "marker": "Entrada especial",
+    "remove": "Remover",
+    "removeConfirm": "Remover a chave guardada de {{host}}? Na próxima ligação será pedido novamente que verifique o servidor.",
+    "empty": "Ainda não há anfitriões conhecidos.",
+    "filter": "Filtrar"
+  },
+  "transfers": {
+    "parallel": "Transferências em simultâneo",
+    "autoRetry": "Tentar novamente de forma automática",
+    "autoRetryHint": "Após uma perda de ligação, até 3 vezes (passados 2, 4 e 8 segundos), apenas para ficheiros não concluídos."
+  },
+  "monitor": {
+    "interval": "Intervalo de atualização da monitorização",
+    "seconds_one": "A cada segundo",
+    "seconds_other": "A cada {{count}} segundos"
+  },
+  "commands": {
+    "enabled": "Guardar o histórico de comandos (desativado por predefinição)",
+    "hint": "Guarda, cifradas, as linhas que escreve nos terminais para as poder procurar no histórico. É aproximado: acompanha o que escreve, não o que a shell executa; não guarda nada enquanto estiver aberto um editor ou programa em ecrã inteiro nem quando a entrada não é mostrada (palavras-passe). Desativá-lo para a gravação imediatamente.",
+    "retention": "Manter o histórico de comandos durante"
+  },
+  "index": "Secções das definições",
+  "terminal": {
+    "font": "Tipo de letra",
+    "fonts": {
+      "jetbrains_mono": "JetBrains Mono (incluído)",
+      "system_monospace": "Tipo de letra monoespaçado do sistema"
+    },
+    "size": "Tamanho do tipo de letra",
+    "points_one": "{{count}} píxel",
+    "points_other": "{{count}} píxeis",
+    "scrollback": "Linhas guardadas para deslocamento",
+    "lines_other": "{{formatted}} linhas",
+    "cursor": "Cursor",
+    "cursors": {
+      "block": "Bloco",
+      "bar": "Barra",
+      "underline": "Sublinhado"
+    },
+    "blink": "Cursor intermitente",
+    "theme": "Cores",
+    "themes": {
+      "auto": "Como a aplicação",
+      "dark": "Escuro",
+      "light": "Claro"
+    },
+    "preview": "Pré-visualização",
+    "sample": "alice@web-01:~$ ls -la /var/log",
+    "applies": "As alterações aplicam-se de imediato aos terminais abertos."
+  },
+  "notifications": {
+    "hint": "Mostradas pelo ambiente de trabalho apenas quando o WorkShell não é a janela ativa.",
+    "transfers": "Quando uma transferência termina ou falha",
+    "disconnects": "Quando uma ligação cai sem que a tenha fechado",
+    "denied": "O ambiente de trabalho não permite notificações do WorkShell. Pode permiti-las nas definições do sistema."
+  },
+  "data": {
+    "database": "Base de dados",
+    "logs": "Registos",
+    "cache": "Cache",
+    "backup": "Cópia de segurança cifrada",
+    "backupHint": "Copia a base de dados, o cofre de chaves e os anfitriões conhecidos para uma nova pasta. Só a sua palavra-passe mestra a abre.",
+    "backupRun": "Escolher pasta e criar cópia",
+    "backupDone": "Cópia de segurança criada",
+    "export": "Exportar ligações",
+    "exportHint": "Guarda as ligações e grupos em JSON, sem palavras-passe, frases-passe nem chaves.",
+    "exportRun": "Exportar…",
+    "exportDone_one": "{{count}} ligação exportada",
+    "exportDone_other": "{{count}} ligações exportadas",
+    "migrated": "Dados herdados do SSH Manager neste arranque: os nomes de pasta antigos apontam agora para estas pastas.",
+    "legacy": "Dados do SSH Manager não alterados",
+    "legacyHint": "O WorkShell não os usa nem os apaga (havia dados das duas versões ou não foi possível movê-los). Consulte o guia de migração antes de os apagar manualmente."
+  }
+}

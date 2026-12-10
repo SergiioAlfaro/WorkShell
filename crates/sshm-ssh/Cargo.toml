@@ -1,0 +1,36 @@
+[package]
+name = "sshm-ssh"
+version.workspace = true
+license.workspace = true
+authors.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+base64 = "0.23.1"
+bytes = "1"
+getrandom = "0.4.4"
+hmac = "0.13.0"
+russh = { version = "0.66", default-features = false, features = ["ring", "flate2", "cipher-aes-ctr", "cipher-aes-gcm", "kex-dh", "kex-ecdh", "kex-mlkem", "key-ecdsa", "key-rsa", "key-encryption", "hash-sha1"] }
+russh-sftp = "4"
+secrecy = "0.10.3"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+sha1 = "0.11.0"
+sshm-core = { path = "../sshm-core" }
+# Already in the workspace (sshm-transfer): cancellation of port knocking.
+tokio-util = "0.7.20"
+thiserror = "2.0.21"
+tokio = { version = "1.54.1", features = ["net", "time", "sync", "rt", "macros", "io-util", "fs"] }
+tracing = "0.1.44"
+zeroize = "1.9.2"
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+proptest = "1.12.0"
+tempfile = "3.27.0"
+tokio = { version = "1.54.1", features = ["rt-multi-thread"] }
+

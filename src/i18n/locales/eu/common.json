@@ -1,0 +1,42 @@
+{
+  "appName": "WorkShell",
+  "actions": {
+    "continue": "Jarraitu",
+    "back": "Atzera",
+    "cancel": "Utzi",
+    "save": "Gorde",
+    "saved": "Gordeta",
+    "close": "Itxi",
+    "lock": "Blokeatu",
+    "unlock": "Desblokeatu",
+    "retry": "Saiatu berriro"
+  },
+  "states": {
+    "loading": "Kargatzen…",
+    "working": "Lanean…",
+    "empty": "Oraindik ez dago ezer"
+  },
+  "theme": {
+    "light": "Argia",
+    "dark": "Iluna",
+    "system": "Sistema",
+    "toggle": "Aldatu gaia"
+  },
+  "time": {
+    "seconds_one": "segundo {{count}}",
+    "seconds_other": "{{count}} segundo"
+  },
+  "statusBar": {
+    "sessions_one": "saio {{count}}",
+    "sessions_other": "{{count}} saio",
+    "transfers_one": "transferentzia {{count}}",
+    "transfers_other": "{{count}} transferentzia",
+    "lockedIn": "Blokeatze automatikoa {{minutes}} min jarduerarik gabe egon ondoren",
+    "autoLockOff": "Blokeatze automatikoa desaktibatuta"
+  },
+  "comingSoon": {
+    "title": "{{module}}",
+    "body": "Modulu hau aurreikusita dago eta hurrengo bertsio batean iritsiko da.",
+    "badge": "Laster"
+  }
+}

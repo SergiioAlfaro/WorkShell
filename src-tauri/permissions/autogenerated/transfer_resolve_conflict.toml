@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-transfer-resolve-conflict"
+description = "Enables the transfer_resolve_conflict command without any pre-configured scope."
+commands.allow = ["transfer_resolve_conflict"]
+
+[[permission]]
+identifier = "deny-transfer-resolve-conflict"
+description = "Denies the transfer_resolve_conflict command without any pre-configured scope."
+commands.deny = ["transfer_resolve_conflict"]

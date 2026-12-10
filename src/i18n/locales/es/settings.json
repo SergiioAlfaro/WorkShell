@@ -1,0 +1,132 @@
+{
+  "title": "Ajustes",
+  "sections": {
+    "general": "General",
+    "security": "Seguridad",
+    "about": "Acerca de",
+    "terminal": "Terminal",
+    "transfers": "Transferencia de archivos",
+    "monitorHistory": "Monitor e historial",
+    "notifications": "Notificaciones",
+    "data": "Datos en este equipo",
+    "knownHosts": "Hosts conocidos"
+  },
+  "general": {
+    "language": "Idioma",
+    "languageHint": "El idioma de la interfaz. Los comandos y lo que muestran los servidores no se traducen.",
+    "languageSoon": "{{name}} (próximamente)",
+    "theme": "Tema"
+  },
+  "security": {
+    "autoLock": "Bloquear automáticamente tras inactividad",
+    "autoLockNever": "Nunca",
+    "autoLockMinutes_one": "{{count}} minuto",
+    "autoLockMinutes_other": "{{count}} minutos",
+    "keepSessions": "Mantener las sesiones SSH abiertas al bloquear",
+    "keepSessionsHint": "El contenido permanece oculto hasta desbloquear. Las transferencias continúan en ambos casos.",
+    "retention": "Conservar el historial de actividad durante",
+    "retentionDays_other": "{{count}} días",
+    "retentionForever": "Siempre",
+    "changePassword": "Cambiar la contraseña maestra",
+    "current": "Contraseña maestra actual",
+    "new": "Nueva contraseña maestra",
+    "confirmNew": "Repite la nueva contraseña maestra",
+    "changeSubmit": "Cambiar contraseña",
+    "changed": "Contraseña maestra cambiada.",
+    "danger": "Zona peligrosa",
+    "resetTitle": "Restablecer WorkShell",
+    "resetBody": "Borra todos los datos que WorkShell guarda en este equipo.",
+    "resetButton": "Restablecer…"
+  },
+  "about": {
+    "version": "Versión {{version}}",
+    "description": "Gestor gráfico de conexiones SSH, terminales y transferencias de archivos para Debian y Ubuntu.",
+    "data": "Tus datos se cifran con tu contraseña maestra y nunca salen de este equipo.",
+    "more": "Atajos, licencias y más en Ayuda"
+  },
+  "knownHosts": {
+    "title": "Hosts conocidos",
+    "hint": "Identidades de servidores en las que WorkShell confía. Las entradas del sistema y de tu ~/.ssh/known_hosts se muestran en solo lectura.",
+    "source": {
+      "app": "WorkShell",
+      "user": "~/.ssh/known_hosts",
+      "system": "Sistema"
+    },
+    "host": "Servidor",
+    "type": "Tipo",
+    "fingerprint": "Huella",
+    "hashed": "(nombre cifrado)",
+    "marker": "Entrada especial",
+    "remove": "Eliminar",
+    "removeConfirm": "¿Eliminar la clave registrada de {{host}}? La próxima conexión volverá a pedir que verifiques el servidor.",
+    "empty": "Todavía no hay hosts conocidos.",
+    "filter": "Filtrar"
+  },
+  "transfers": {
+    "parallel": "Transferencias simultáneas",
+    "autoRetry": "Reintentar automáticamente",
+    "autoRetryHint": "Tras perder la conexión, hasta 3 veces (a los 2, 4 y 8 segundos), solo con los archivos que no terminaron."
+  },
+  "monitor": {
+    "interval": "Intervalo de actualización del monitor",
+    "seconds_one": "Cada segundo",
+    "seconds_other": "Cada {{count}} segundos"
+  },
+  "commands": {
+    "enabled": "Guardar el historial de comandos (desactivado por defecto)",
+    "hint": "Guarda, cifradas, las líneas que escribes en las terminales para poder buscarlas en el historial. Es aproximado: sigue lo que tecleas, no lo que ejecuta la shell; no se registra nada mientras hay un editor o un programa a pantalla completa abierto ni cuando la entrada no se muestra (contraseñas). Al desactivarlo deja de registrar al instante.",
+    "retention": "Conservar el historial de comandos durante"
+  },
+  "index": "Secciones de ajustes",
+  "terminal": {
+    "font": "Tipo de letra",
+    "fonts": {
+      "jetbrains_mono": "JetBrains Mono (incluida)",
+      "system_monospace": "Monoespaciada del sistema"
+    },
+    "size": "Tamaño de letra",
+    "points_one": "{{count}} píxel",
+    "points_other": "{{count}} píxeles",
+    "scrollback": "Líneas que se conservan para desplazarse",
+    "lines_other": "{{formatted}} líneas",
+    "cursor": "Cursor",
+    "cursors": {
+      "block": "Bloque",
+      "bar": "Barra",
+      "underline": "Subrayado"
+    },
+    "blink": "Cursor intermitente",
+    "theme": "Colores",
+    "themes": {
+      "auto": "Como la aplicación",
+      "dark": "Oscuro",
+      "light": "Claro"
+    },
+    "preview": "Vista previa",
+    "sample": "alice@web-01:~$ ls -la /var/log",
+    "applies": "Los cambios se aplican al instante en las terminales abiertas."
+  },
+  "notifications": {
+    "hint": "Las muestra el escritorio solo cuando WorkShell no es la ventana activa.",
+    "transfers": "Cuando una transferencia termina o falla",
+    "disconnects": "Cuando una conexión se cae sin haberla cerrado",
+    "denied": "El escritorio no permite notificaciones de WorkShell. Puedes permitirlas en los ajustes del sistema."
+  },
+  "data": {
+    "database": "Base de datos",
+    "logs": "Registros",
+    "cache": "Caché",
+    "backup": "Copia de seguridad cifrada",
+    "backupHint": "Copia la base de datos, el almacén de claves y los hosts conocidos en una carpeta nueva. Solo tu contraseña maestra la abre.",
+    "backupRun": "Elegir carpeta y copiar",
+    "backupDone": "Copia de seguridad creada",
+    "export": "Exportar conexiones",
+    "exportHint": "Guarda tus conexiones y grupos en JSON, sin contraseñas, frases de paso ni claves.",
+    "exportRun": "Exportar…",
+    "exportDone_one": "{{count}} conexión exportada",
+    "exportDone_other": "{{count}} conexiones exportadas",
+    "migrated": "Datos heredados de SSH Manager en este arranque: los nombres de carpeta antiguos apuntan ahora a estas carpetas.",
+    "legacy": "Datos de SSH Manager sin tocar",
+    "legacyHint": "WorkShell no los usa ni los borra (había datos de las dos versiones o no se pudieron mover). Consulta la guía de migración antes de borrarlos a mano."
+  }
+}

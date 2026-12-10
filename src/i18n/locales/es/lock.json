@@ -1,0 +1,52 @@
+{
+  "welcome": {
+    "title": "Te damos la bienvenida a WorkShell",
+    "body": "Gestiona tus servidores SSH, abre terminales y transfiere archivos desde un único lugar seguro.",
+    "language": "Idioma",
+    "steps": "Paso {{current}} de {{total}}"
+  },
+  "explain": {
+    "title": "Cómo protegemos tus datos",
+    "p1": "Todo lo que WorkShell guarda en este equipo —servidores, ajustes, historial y contraseñas— se almacena en una base de datos cifrada.",
+    "p2": "La clave que la abre se obtiene de una contraseña maestra que solo conoces tú. Nunca se guarda y nadie puede recuperarla por ti.",
+    "warningTitle": "No hay recuperación",
+    "warning": "Si olvidas la contraseña maestra, los datos guardados no se pueden recuperar. Tendrías que restablecer la aplicación y empezar de nuevo.",
+    "tip": "Consejo: una frase de cuatro o más palabras sin relación entre sí es larga, robusta y fácil de recordar."
+  },
+  "create": {
+    "title": "Crea tu contraseña maestra",
+    "password": "Contraseña maestra",
+    "confirm": "Repite la contraseña maestra",
+    "ack": "Entiendo que esta contraseña no se puede recuperar.",
+    "submit": "Crear y continuar",
+    "creating": "Cifrando tus datos… tardará un momento",
+    "mismatch": "Las contraseñas no coinciden.",
+    "requirements": "Al menos 12 caracteres; ni palabras comunes ni secuencias."
+  },
+  "strength": {
+    "label": "Fortaleza",
+    "0": "Muy débil",
+    "1": "Débil",
+    "2": "Aceptable",
+    "3": "Robusta",
+    "4": "Muy robusta"
+  },
+  "unlock": {
+    "title": "WorkShell está bloqueado",
+    "subtitle": "Introduce tu contraseña maestra para continuar.",
+    "password": "Contraseña maestra",
+    "submit": "Desbloquear",
+    "unlocking": "Desbloqueando…",
+    "forgot": "¿Has olvidado la contraseña maestra?",
+    "throttled": "Demasiados intentos. Vuelve a intentarlo en {{seconds}} s.",
+    "lockedReasonInactivity": "Bloqueado tras un periodo de inactividad.",
+    "lockedReasonManual": "Bloqueado."
+  },
+  "reset": {
+    "title": "Restablecer WorkShell",
+    "body": "Sin la contraseña maestra los datos cifrados no se pueden abrir. Restablecer borra definitivamente todos los servidores, ajustes, contraseñas guardadas e historial de WorkShell. Tus claves SSH y los archivos de ~/.ssh no se tocan.",
+    "instruction": "Escribe RESET para confirmar.",
+    "placeholder": "RESET",
+    "confirm": "Borrar todo y empezar de nuevo"
+  }
+}

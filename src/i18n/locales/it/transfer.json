@@ -1,0 +1,149 @@
+{
+  "local": "Locale",
+  "remote": "Remoto",
+  "panel": {
+    "back": "Indietro",
+    "forward": "Avanti",
+    "up": "Cartella superiore",
+    "home": "Cartella home",
+    "refresh": "Aggiorna (F5)",
+    "path": "Percorso",
+    "newFolder": "Nuova cartella (F7)",
+    "rename": "Rinomina (F2)",
+    "delete": "Elimina (Canc)",
+    "showHidden": "Mostra file nascosti",
+    "empty": "Questa cartella è vuota",
+    "loading": "Caricamento…",
+    "items_one": "{{count}} elemento",
+    "items_other": "{{count}} elementi",
+    "selected_one": "{{count}} selezionato",
+    "selected_other": "{{count}} selezionati",
+    "lossyName": "Questo nome non è UTF-8 valido e non può essere usato qui"
+  },
+  "columns": {
+    "name": "Nome",
+    "size": "Dimensione",
+    "modified": "Modificato",
+    "sortedAsc": ", ordine crescente",
+    "sortedDesc": ", ordine decrescente"
+  },
+  "server": {
+    "choose": "Scegli un server",
+    "placeholder": "Seleziona un server…",
+    "connecting": "Connessione…",
+    "disconnect": "Chiudi pannello remoto",
+    "noServer": "Scegli un server per sfogliarne i file.",
+    "sftpUnavailable": "Questo server non offre SFTP: si usa la modalità solo SCP, senza navigazione.",
+    "lost": "La connessione al server è stata persa.",
+    "reconnect": "Riconnetti",
+    "scpMode": "Modalità solo SCP",
+    "scpModeBody": "Questo server non ha SFTP, oppure la connessione è impostata su SCP: le cartelle non possono essere elencate. Carica in una cartella che indichi tu, o scarica percorsi che conosci.",
+    "destination": "Cartella di destinazione del caricamento",
+    "downloadPaths": "Percorsi da scaricare (uno per riga)",
+    "downloadPathsHint": "Percorsi assoluti sul server, ad es. /var/log/syslog"
+  },
+  "actions": {
+    "upload": "Carica",
+    "download": "Scarica",
+    "uploadTo": "Carica su {{server}}",
+    "downloadFrom": "Scarica da {{server}}"
+  },
+  "dialogs": {
+    "newFolder": "Nuova cartella",
+    "folderName": "Nome della cartella",
+    "rename": "Rinomina",
+    "newName": "Nuovo nome",
+    "create": "Crea",
+    "save": "Rinomina",
+    "deleteLocal": "Spostare nel cestino?",
+    "deleteLocalBody_one": "{{count}} elemento verrà spostato nel cestino.",
+    "deleteLocalBody_other": "{{count}} elementi verranno spostati nel cestino.",
+    "deleteRemote": "Eliminare su {{server}}?",
+    "deleteRemoteBody_one": "{{count}} elemento verrà eliminato definitivamente dal server, compreso tutto il contenuto delle cartelle.",
+    "deleteRemoteBody_other": "{{count}} elementi verranno eliminati definitivamente dal server, compreso tutto il contenuto delle cartelle.",
+    "typeName": "Questo server appartiene a un gruppo sensibile. Digita il suo nome ({{name}}) per confermare:",
+    "delete": "Elimina",
+    "moveToTrash": "Sposta nel cestino",
+    "trashUnavailable": "Il cestino non è disponibile",
+    "trashUnavailableBody": "Questi elementi non possono essere spostati nel cestino. Eliminarli definitivamente? L'operazione non può essere annullata.",
+    "deletePermanently": "Elimina definitivamente",
+    "andMore": "…e altri {{count}}"
+  },
+  "queue": {
+    "title": "Trasferimenti",
+    "empty": "Ancora nessun trasferimento. Seleziona dei file e usa Carica o Scarica, oppure trascinali nell'altro pannello.",
+    "cancel": "Annulla",
+    "cancelAll": "Annulla tutto",
+    "retry": "Riprova quelli non riusciti",
+    "details": "Dettagli",
+    "dismiss": "Rimuovi dall'elenco",
+    "clearFinished": "Rimuovi i completati",
+    "to": "verso",
+    "from": "da",
+    "files": "{{done}} / {{total}} file",
+    "speed": "{{speed}}/s",
+    "eta": "{{time}} rimanenti",
+    "more_one": "+{{count}} altro",
+    "more_other": "+{{count}} altri",
+    "state": {
+      "queued": "In coda",
+      "running": "In corso",
+      "waiting_conflict": "In attesa della tua decisione",
+      "completed": "Completato",
+      "partial": "Completato in parte",
+      "failed": "Non riuscito",
+      "cancelled": "Annullato",
+      "retrying": "Connessione persa — nuovo tentativo",
+      "interrupted": "Interrotto (l'applicazione è stata chiusa)"
+    },
+    "summary": "{{done}} fatti · {{skipped}} saltati · {{excluded}} esclusi · {{failed}} non riusciti",
+    "attempt": "tentativo {{attempt}} di {{max}}",
+    "retryIn": "prossimo tentativo tra {{s}} s",
+    "resume": "Riprendi",
+    "protocol": {
+      "sftp": "SFTP",
+      "scp": "SCP"
+    },
+    "unknownTotal": "{{done}} trasferiti"
+  },
+  "conflict": {
+    "title": "«{{name}}» esiste già",
+    "body": "La destinazione su {{server}} ha già un elemento con questo nome. Nulla viene sostituito senza la tua decisione.",
+    "source": "In trasferimento",
+    "existing": "Già nella destinazione",
+    "folder": "Cartella",
+    "overwrite": "Sostituisci",
+    "skip": "Salta",
+    "rename": "Mantieni entrambi (come «{{name}}»)",
+    "cancelTransfer": "Annulla trasferimento",
+    "applyAll_one": "Applica anche al conflitto successivo",
+    "applyAll_other": "Applica anche ai {{count}} conflitti successivi",
+    "kindMismatch": "Uno è un file e l'altro una cartella: non si può sostituire."
+  },
+  "results": {
+    "title": "Dettagli del trasferimento",
+    "status": {
+      "done": "Fatto",
+      "skipped": "Saltato",
+      "excluded": "Non trasferito",
+      "failed": "Non riuscito",
+      "cancelled": "Annullato"
+    },
+    "reason": {
+      "symlink": "Collegamento simbolico (non seguito)",
+      "special": "File speciale",
+      "non_utf8": "Nome non valido in UTF-8",
+      "kind_mismatch": "File e cartella con lo stesso nome",
+      "scp_newline": "Nome con un a capo (non possibile con SCP)"
+    },
+    "none": "Niente da mostrare.",
+    "onlyProblems": "Solo problemi",
+    "copyReport": "Copia rapporto",
+    "copied": "Rapporto copiato"
+  },
+  "toast": {
+    "done": "Trasferimento completato",
+    "partial": "Trasferimento completato con problemi",
+    "failed": "Trasferimento non riuscito"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "workshell",
+  "mainBinaryName": "workshell",
+  "version": "0.11.0",
+  "identifier": "com.sergioalfaro.workshell",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "withGlobalTauri": false,
+    "windows": [
+      {
+        "label": "main",
+        "title": "WorkShell",
+        "width": 1280,
+        "height": 800,
+        "minWidth": 1024,
+        "minHeight": 640,
+        "dragDropEnabled": false,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": {
+        "default-src": "'self'",
+        "script-src": "'self'",
+        "style-src": "'self' 'unsafe-inline'",
+        "img-src": "'self' data:",
+        "font-src": "'self'",
+        "connect-src": "ipc: http://ipc.localhost",
+        "object-src": "'none'",
+        "base-uri": "'none'",
+        "form-action": "'none'",
+        "frame-ancestors": "'none'"
+      },
+      "freezePrototype": false,
+      "capabilities": [
+        "default"
+      ]
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "deb"
+    ],
+    "category": "Utility",
+    "shortDescription": "Advanced SSH Server Management Platform",
+    "longDescription": "WorkShell is a desktop application for Debian and Ubuntu that keeps\nyour SSH servers in one place, opens real terminals and transfers files\nwith SFTP and SCP. It verifies host keys, monitors servers without\ninstalling anything on them, runs commands and transfers on several\nservers at once and keeps every stored password and secret encrypted\nwith a master password. It was called SSH Manager up to version 0.10.0;\nits data is taken over automatically.",
+    "icon": [
+      "icons/16x16.png",
+      "icons/24x24.png",
+      "icons/32x32.png",
+      "icons/48x48.png",
+      "icons/64x64.png",
+      "icons/128x128.png",
+      "icons/256x256.png",
+      "icons/icon.png"
+    ],
+    "linux": {
+      "deb": {
+        "section": "net",
+        "priority": "optional",
+        "depends": [],
+        "desktopTemplate": "linux/workshell.desktop.hbs",
+        "conflicts": [
+          "ssh-manager"
+        ],
+        "replaces": [
+          "ssh-manager"
+        ]
+      }
+    },
+    "publisher": "Sergio Alfaro Lorite <pending@invalid>",
+    "copyright": "Copyright © 2026 Sergio Alfaro Lorite",
+    "license": "GPL-3.0-or-later",
+    "licenseFile": "../LICENSE"
+  }
+}

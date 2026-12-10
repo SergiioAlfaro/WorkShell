@@ -1,0 +1,132 @@
+{
+  "title": "Ezarpenak",
+  "sections": {
+    "general": "Orokorra",
+    "security": "Segurtasuna",
+    "about": "Honi buruz",
+    "terminal": "Terminala",
+    "transfers": "Fitxategi-transferentzia",
+    "monitorHistory": "Monitorea eta historia",
+    "notifications": "Jakinarazpenak",
+    "data": "Ordenagailu honetako datuak",
+    "knownHosts": "Ostalari ezagunak"
+  },
+  "general": {
+    "language": "Hizkuntza",
+    "languageHint": "Interfazearen hizkuntza. Aginduak eta zerbitzariek erakusten dutena ez dira itzultzen.",
+    "languageSoon": "{{name}} (laster)",
+    "theme": "Gaia"
+  },
+  "security": {
+    "autoLock": "Blokeatu automatikoki jarduerarik gabe egon ondoren",
+    "autoLockNever": "Inoiz ez",
+    "autoLockMinutes_one": "minutu {{count}}",
+    "autoLockMinutes_other": "{{count}} minutu",
+    "keepSessions": "Mantendu SSH saioak irekita blokeatuta dagoen bitartean",
+    "keepSessionsHint": "Edukia ezkutatuta geratzen da desblokeatu arte. Transferentziek jarraitu egiten dute edonola ere.",
+    "retention": "Gorde jardueraren historia denbora honetan:",
+    "retentionDays_other": "{{count}} egun",
+    "retentionForever": "Betiko",
+    "changePassword": "Aldatu pasahitz nagusia",
+    "current": "Uneko pasahitz nagusia",
+    "new": "Pasahitz nagusi berria",
+    "confirmNew": "Errepikatu pasahitz nagusi berria",
+    "changeSubmit": "Aldatu pasahitza",
+    "changed": "Pasahitz nagusia aldatu da.",
+    "danger": "Arrisku-eremua",
+    "resetTitle": "Berrezarri WorkShell",
+    "resetBody": "WorkShellek ordenagailu honetan gordetako datu guztiak ezabatzen ditu.",
+    "resetButton": "Berrezarri…"
+  },
+  "about": {
+    "version": "{{version}} bertsioa",
+    "description": "SSH konexioen, terminalen eta fitxategi-transferentziaren kudeatzaile grafikoa, Debian eta Ubunturako.",
+    "data": "Zure datuak pasahitz nagusiarekin zifratzen dira eta ez dira inoiz ordenagailu honetatik ateratzen.",
+    "more": "Lasterbideak, lizentziak eta gehiago Laguntzan"
+  },
+  "knownHosts": {
+    "title": "Ostalari ezagunak",
+    "hint": "WorkShellek fidagarritzat dituen zerbitzari-identitateak. Sistemako eta zure ~/.ssh/known_hosts fitxategiko sarrerak irakurtzeko soilik erakusten dira.",
+    "source": {
+      "app": "WorkShell",
+      "user": "~/.ssh/known_hosts",
+      "system": "Sistema"
+    },
+    "host": "Ostalaria",
+    "type": "Mota",
+    "fingerprint": "Hatz-marka",
+    "hashed": "(izen laburtua)",
+    "marker": "Sarrera berezia",
+    "remove": "Kendu",
+    "removeConfirm": "Gordetako gakoa kendu nahi duzu? Ostalaria: {{host}}. Hurrengo konexioan zerbitzaria berriro egiaztatzeko eskatuko da.",
+    "empty": "Oraindik ez dago ostalari ezagunik.",
+    "filter": "Iragazi"
+  },
+  "transfers": {
+    "parallel": "Aldi bereko transferentziak",
+    "autoRetry": "Saiatu berriro automatikoki",
+    "autoRetryHint": "Konexioa galdu ondoren, 3 aldiz arte (2, 4 eta 8 segundora), amaitu gabeko fitxategiak soilik."
+  },
+  "monitor": {
+    "interval": "Monitorearen eguneratze-tartea",
+    "seconds_one": "Segundoro",
+    "seconds_other": "{{count}} segundoro"
+  },
+  "commands": {
+    "enabled": "Gorde aginduen historia (lehenespenez desaktibatuta)",
+    "hint": "Terminaletan idazten dituzun lerroak zifratuta gordetzen ditu, historian bilatu ahal izateko. Gutxi gorabeherakoa da: idazten duzuna jarraitzen du, ez shellak exekutatzen duena; ez da ezer erregistratzen editore bat edo pantaila osoko programa bat irekita dagoen bitartean, ezta sarrera erakusten ez denean ere (pasahitzak). Desaktibatzean berehala uzten dio erregistratzeari.",
+    "retention": "Gorde aginduen historia denbora honetan:"
+  },
+  "index": "Ezarpenen atalak",
+  "terminal": {
+    "font": "Letra-tipoa",
+    "fonts": {
+      "jetbrains_mono": "JetBrains Mono (barnean)",
+      "system_monospace": "Sistemako tarte bakarreko letra-tipoa"
+    },
+    "size": "Letra-tamaina",
+    "points_one": "pixel {{count}}",
+    "points_other": "{{count}} pixel",
+    "scrollback": "Atzera korritzeko gordetzen diren lerroak",
+    "lines_other": "{{formatted}} lerro",
+    "cursor": "Kurtsorea",
+    "cursors": {
+      "block": "Blokea",
+      "bar": "Barra",
+      "underline": "Azpimarra"
+    },
+    "blink": "Kurtsore keinukaria",
+    "theme": "Koloreak",
+    "themes": {
+      "auto": "Aplikazioaren berdina",
+      "dark": "Iluna",
+      "light": "Argia"
+    },
+    "preview": "Aurrebista",
+    "sample": "alice@web-01:~$ ls -la /var/log",
+    "applies": "Aldaketak berehala aplikatzen dira irekitako terminaletan."
+  },
+  "notifications": {
+    "hint": "Mahaigainak erakusten ditu, WorkShell leiho aktiboa ez denean soilik.",
+    "transfers": "Transferentzia bat amaitzen denean edo huts egiten duenean",
+    "disconnects": "Konexio bat zuk itxi gabe eteten denean",
+    "denied": "Mahaigainak ez ditu WorkShellen jakinarazpenak onartzen. Sistemaren ezarpenetan onar ditzakezu."
+  },
+  "data": {
+    "database": "Datu-basea",
+    "logs": "Erregistroak",
+    "cache": "Cachea",
+    "backup": "Babeskopia zifratua",
+    "backupHint": "Datu-basea, gako-biltegia eta ostalari ezagunak karpeta berri batean kopiatzen ditu. Zure pasahitz nagusiak soilik irekitzen du.",
+    "backupRun": "Aukeratu karpeta eta egin kopia",
+    "backupDone": "Babeskopia sortu da",
+    "export": "Esportatu konexioak",
+    "exportHint": "Zure konexioak eta taldeak JSON formatuan gordetzen ditu, pasahitzik, pasaesaldirik eta gakorik gabe.",
+    "exportRun": "Esportatu…",
+    "exportDone_one": "Konexio {{count}} esportatu da",
+    "exportDone_other": "{{count}} konexio esportatu dira",
+    "migrated": "SSH Managerretik hartutako datuak abiaraztean: karpeta-izen zaharrek karpeta hauetara seinalatzen dute orain.",
+    "legacy": "SSH Managerren datuak ukitu gabe",
+    "legacyHint": "WorkShellek ez ditu erabiltzen ezta ezabatzen ere (bi bertsioen datuak zeuden edo ezin izan dira mugitu). Kontsultatu migrazio-gida eskuz ezabatu aurretik."
+  }
+}

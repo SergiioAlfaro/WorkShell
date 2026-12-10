@@ -1,0 +1,52 @@
+{
+  "welcome": {
+    "title": "Benvida a WorkShell",
+    "body": "Xestiona os teus servidores SSH, abre terminais e transfire ficheiros desde un lugar seguro.",
+    "language": "Idioma",
+    "steps": "Paso {{current}} de {{total}}"
+  },
+  "explain": {
+    "title": "Como se protexen os teus datos",
+    "p1": "Todo o que WorkShell garda neste ordenador —servidores, axustes, historial e contrasinais— almacénase nunha base de datos cifrada.",
+    "p2": "A chave que a abre deriva dun contrasinal mestre que só ti coñeces. Non se garda en ningures e ninguén cho pode recuperar.",
+    "warningTitle": "Non hai recuperación",
+    "warning": "Se esqueces o contrasinal mestre, os datos gardados non se poden recuperar. Terías que restablecer a aplicación e comezar de novo.",
+    "tip": "Consello: unha frase de catro ou máis palabras sen relación é longa, forte e doada de lembrar."
+  },
+  "create": {
+    "title": "Crea o teu contrasinal mestre",
+    "password": "Contrasinal mestre",
+    "confirm": "Repite o contrasinal mestre",
+    "ack": "Entendo que este contrasinal non se pode recuperar.",
+    "submit": "Crear e continuar",
+    "creating": "Cifrando os teus datos… leva un momento",
+    "mismatch": "Os contrasinais non coinciden.",
+    "requirements": "Polo menos 12 caracteres, que non sexa unha palabra ou secuencia habitual."
+  },
+  "strength": {
+    "label": "Fortaleza",
+    "0": "Moi feble",
+    "1": "Feble",
+    "2": "Aceptable",
+    "3": "Forte",
+    "4": "Moi forte"
+  },
+  "unlock": {
+    "title": "WorkShell está bloqueado",
+    "subtitle": "Introduce o contrasinal mestre para continuar.",
+    "password": "Contrasinal mestre",
+    "submit": "Desbloquear",
+    "unlocking": "Desbloqueando…",
+    "forgot": "Esqueciches o contrasinal mestre?",
+    "throttled": "Demasiados intentos. Téntao de novo en {{seconds}} s.",
+    "lockedReasonInactivity": "Bloqueado tras un período de inactividade.",
+    "lockedReasonManual": "Bloqueado."
+  },
+  "reset": {
+    "title": "Restablecer WorkShell",
+    "body": "Sen o contrasinal mestre non se poden abrir os datos cifrados. Restablecer elimina definitivamente todos os servidores, axustes, contrasinais gardados e historial de WorkShell. As túas chaves SSH e os ficheiros de ~/.ssh non se tocan.",
+    "instruction": "Escribe RESET para confirmar.",
+    "placeholder": "RESET",
+    "confirm": "Eliminar todo e comezar de novo"
+  }
+}

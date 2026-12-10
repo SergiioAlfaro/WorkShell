@@ -1,0 +1,60 @@
+{
+  "hostKey": {
+    "title": "Servidor desconocido",
+    "body": "WorkShell nunca se ha conectado a {{host}} y todavía no puede confirmar su identidad.",
+    "hop": "A través de: {{hop}}",
+    "keyType": "Tipo de clave",
+    "fingerprint": "Huella",
+    "verify": "Compara esta huella con la que muestra el servidor (por ejemplo con ssh-keygen -lf /etc/ssh/ssh_host_{{type}}_key.pub). Si no coinciden, no continúes.",
+    "otherTypes": "Este servidor ya es conocido con otro tipo de clave.",
+    "reject": "Rechazar",
+    "acceptOnce": "Aceptar solo esta vez",
+    "acceptSave": "Aceptar y recordar",
+    "alsoUser": "Añadir también a ~/.ssh/known_hosts (para el ssh del sistema)",
+    "copy": "Copiar huella",
+    "copied": "Copiada"
+  },
+  "changed": {
+    "title": "La identidad del servidor HA CAMBIADO",
+    "body": "La clave que presenta {{host}} no coincide con la registrada. WorkShell ha detenido la conexión.",
+    "causes": "Ocurre cuando el servidor se ha reinstalado o se han regenerado sus claves, pero también puede significar que alguien está interceptando la conexión.",
+    "recorded": "Clave registrada",
+    "presented": "Clave presentada ahora",
+    "where": "Registrada en {{path}}, línea {{line}}",
+    "whatApp": "Si estás seguro de que el cambio es legítimo, elimina la clave antigua en Ajustes → Seguridad → Hosts conocidos y vuelve a conectar.",
+    "whatUser": "La clave antigua está en tu propio ~/.ssh/known_hosts. Si el cambio es legítimo, elimínala con: ssh-keygen -R \"{{token}}\"",
+    "openKnownHosts": "Abrir hosts conocidos",
+    "close": "Cerrar"
+  },
+  "credential": {
+    "passwordTitle": "Contraseña de {{user}}@{{host}}",
+    "passphraseTitle": "Frase de paso de la clave",
+    "passphraseBody": "La clave {{path}} está protegida con una frase de paso.",
+    "kbdTitle": "Autenticación de {{user}}@{{host}}",
+    "retry": "El intento anterior no ha funcionado. Vuelve a intentarlo.",
+    "notSaved": "Este valor no se guarda.",
+    "submit": "Continuar",
+    "cancel": "Cancelar",
+    "via": "Conexión: {{name}}",
+    "hop": "Salto: {{hop}}",
+    "sensitive": "Grupo sensible",
+    "passwordField": "Contraseña",
+    "passphraseField": "Frase de paso"
+  },
+  "toast": {
+    "connected": "Conectado a {{label}}",
+    "failed": "No se pudo conectar a {{label}}",
+    "dropped": "Se ha perdido la conexión con {{label}}"
+  },
+  "notify": {
+    "dropped": "La sesión terminó sin que la cerraras. Abre WorkShell para reconectar."
+  },
+  "authRetry": {
+    "title": "¿Volver a intentar el acceso?",
+    "body_one": "El acceso a {{label}} ha fallado {{count}} vez en los últimos {{minutes}} minutos.",
+    "body_other": "El acceso a {{label}} ha fallado {{count}} veces en los últimos {{minutes}} minutos.",
+    "why": "Muchos servidores bloquean una dirección durante un rato tras varios accesos fallidos (fail2ban). Revisa el usuario, la contraseña o la clave antes de reintentar.",
+    "cancel": "Cancelar",
+    "confirm": "Reintentar"
+  }
+}

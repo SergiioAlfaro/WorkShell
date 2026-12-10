@@ -1,0 +1,149 @@
+{
+  "local": "Local",
+  "remote": "Remoto",
+  "panel": {
+    "back": "Anterior",
+    "forward": "Seguinte",
+    "up": "Pasta superior",
+    "home": "Pasta pessoal",
+    "refresh": "Atualizar (F5)",
+    "path": "Caminho",
+    "newFolder": "Nova pasta (F7)",
+    "rename": "Mudar o nome (F2)",
+    "delete": "Eliminar (Delete)",
+    "showHidden": "Mostrar ficheiros ocultos",
+    "empty": "Esta pasta está vazia",
+    "loading": "A carregar…",
+    "items_one": "{{count}} elemento",
+    "items_other": "{{count}} elementos",
+    "selected_one": "{{count}} selecionado",
+    "selected_other": "{{count}} selecionados",
+    "lossyName": "Este nome não é UTF-8 válido e não pode ser usado aqui"
+  },
+  "columns": {
+    "name": "Nome",
+    "size": "Tamanho",
+    "modified": "Modificado",
+    "sortedAsc": ", ordem ascendente",
+    "sortedDesc": ", ordem descendente"
+  },
+  "server": {
+    "choose": "Escolher servidor",
+    "placeholder": "Selecione um servidor…",
+    "connecting": "A ligar…",
+    "disconnect": "Fechar painel remoto",
+    "noServer": "Escolha um servidor para navegar nos seus ficheiros.",
+    "sftpUnavailable": "Este servidor não oferece SFTP: usa-se o modo só SCP, sem navegação.",
+    "lost": "A ligação ao servidor perdeu-se.",
+    "reconnect": "Voltar a ligar",
+    "scpMode": "Modo só SCP",
+    "scpModeBody": "Este servidor não tem SFTP, ou a ligação está definida para SCP: não é possível listar pastas. Envie para uma pasta que indicar, ou transfira caminhos que conheça.",
+    "destination": "Pasta de destino do envio",
+    "downloadPaths": "Caminhos a transferir (um por linha)",
+    "downloadPathsHint": "Caminhos absolutos no servidor, p. ex. /var/log/syslog"
+  },
+  "actions": {
+    "upload": "Enviar",
+    "download": "Transferir",
+    "uploadTo": "Enviar para {{server}}",
+    "downloadFrom": "Transferir de {{server}}"
+  },
+  "dialogs": {
+    "newFolder": "Nova pasta",
+    "folderName": "Nome da pasta",
+    "rename": "Mudar o nome",
+    "newName": "Novo nome",
+    "create": "Criar",
+    "save": "Mudar o nome",
+    "deleteLocal": "Mover para o lixo?",
+    "deleteLocalBody_one": "{{count}} elemento será movido para o lixo.",
+    "deleteLocalBody_other": "{{count}} elementos serão movidos para o lixo.",
+    "deleteRemote": "Eliminar em {{server}}?",
+    "deleteRemoteBody_one": "{{count}} elemento será eliminado permanentemente do servidor, incluindo todo o conteúdo das pastas.",
+    "deleteRemoteBody_other": "{{count}} elementos serão eliminados permanentemente do servidor, incluindo todo o conteúdo das pastas.",
+    "typeName": "Este servidor pertence a um grupo sensível. Escreva o nome ({{name}}) para confirmar:",
+    "delete": "Eliminar",
+    "moveToTrash": "Mover para o lixo",
+    "trashUnavailable": "O lixo não está disponível",
+    "trashUnavailableBody": "Estes elementos não podem ser movidos para o lixo. Eliminá-los permanentemente? Não é possível anular.",
+    "deletePermanently": "Eliminar permanentemente",
+    "andMore": "…e mais {{count}}"
+  },
+  "queue": {
+    "title": "Transferências",
+    "empty": "Ainda não há transferências. Selecione ficheiros e use Enviar ou Transferir, ou arraste-os para o outro painel.",
+    "cancel": "Cancelar",
+    "cancelAll": "Cancelar tudo",
+    "retry": "Repetir as que falharam",
+    "details": "Detalhes",
+    "dismiss": "Remover da lista",
+    "clearFinished": "Remover as concluídas",
+    "to": "para",
+    "from": "de",
+    "files": "{{done}} / {{total}} ficheiros",
+    "speed": "{{speed}}/s",
+    "eta": "faltam {{time}}",
+    "more_one": "+{{count}} mais",
+    "more_other": "+{{count}} mais",
+    "state": {
+      "queued": "Em fila",
+      "running": "Em curso",
+      "waiting_conflict": "À espera da sua decisão",
+      "completed": "Concluída",
+      "partial": "Concluída em parte",
+      "failed": "Falhou",
+      "cancelled": "Cancelada",
+      "retrying": "Ligação perdida — a tentar novamente",
+      "interrupted": "Interrompida (a aplicação foi fechada)"
+    },
+    "summary": "{{done}} feitos · {{skipped}} ignorados · {{excluded}} excluídos · {{failed}} falhados",
+    "attempt": "tentativa {{attempt}} de {{max}}",
+    "retryIn": "próxima tentativa dentro de {{s}} s",
+    "resume": "Retomar",
+    "protocol": {
+      "sftp": "SFTP",
+      "scp": "SCP"
+    },
+    "unknownTotal": "{{done}} transferidos"
+  },
+  "conflict": {
+    "title": "«{{name}}» já existe",
+    "body": "O destino em {{server}} já tem um elemento com esse nome. Nada é substituído sem a sua decisão.",
+    "source": "A ser transferido",
+    "existing": "Já no destino",
+    "folder": "Pasta",
+    "overwrite": "Substituir",
+    "skip": "Ignorar",
+    "rename": "Manter ambos (como «{{name}}»)",
+    "cancelTransfer": "Cancelar transferência",
+    "applyAll_one": "Aplicar também ao conflito seguinte",
+    "applyAll_other": "Aplicar também aos {{count}} conflitos seguintes",
+    "kindMismatch": "Um é um ficheiro e o outro uma pasta: não é possível substituir."
+  },
+  "results": {
+    "title": "Detalhes da transferência",
+    "status": {
+      "done": "Feito",
+      "skipped": "Ignorado",
+      "excluded": "Não transferido",
+      "failed": "Falhou",
+      "cancelled": "Cancelado"
+    },
+    "reason": {
+      "symlink": "Ligação simbólica (não seguida)",
+      "special": "Ficheiro especial",
+      "non_utf8": "Nome inválido em UTF-8",
+      "kind_mismatch": "Ficheiro e pasta com o mesmo nome",
+      "scp_newline": "Nome com quebra de linha (não é possível com SCP)"
+    },
+    "none": "Nada para mostrar.",
+    "onlyProblems": "Só problemas",
+    "copyReport": "Copiar relatório",
+    "copied": "Relatório copiado"
+  },
+  "toast": {
+    "done": "Transferência concluída",
+    "partial": "Transferência concluída com problemas",
+    "failed": "Falha na transferência"
+  }
+}

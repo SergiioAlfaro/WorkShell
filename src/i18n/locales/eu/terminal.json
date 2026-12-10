@@ -1,0 +1,70 @@
+{
+  "empty": {
+    "title": "Ez dago terminalik irekita",
+    "body": "Ireki terminal bat konexio batetik zerbitzari batean lanean hasteko.",
+    "goConnections": "Joan konexioetara"
+  },
+  "tabs": {
+    "label": "Terminalaren fitxak",
+    "new": "Terminal berria zerbitzari honetan",
+    "close": "Itxi terminala",
+    "rename": "Aldatu fitxaren izena",
+    "renameHint": "Hutsik: erabili zerbitzariaren izena"
+  },
+  "status": {
+    "connecting": "konektatzen",
+    "running": "konektatuta",
+    "exited": "amaituta",
+    "disconnected": "deskonektatuta",
+    "failed": "huts egin du"
+  },
+  "bar": {
+    "disconnected": "Deskonektatuta",
+    "exited": "Shella amaitu da",
+    "exitedCode": "Shella amaitu da (irteera-kodea: {{code}})",
+    "failed": "Ezin izan da terminala ireki",
+    "reconnect": "Konektatu berriro",
+    "reopen": "Ireki berriro",
+    "close": "Itxi fitxa"
+  },
+  "reconnected": "berriro konektatuta",
+  "sensitive": "Sentikorra",
+  "menu": {
+    "label": "Terminalaren menua",
+    "copy": "Kopiatu",
+    "paste": "Itsatsi",
+    "selectAll": "Hautatu dena",
+    "find": "Bilatu",
+    "clear": "Garbitu korritze-historia",
+    "files": "Zerbitzari honen fitxategiak"
+  },
+  "search": {
+    "placeholder": "Bilatu terminalean",
+    "next": "Hurrengo bat-etortzea",
+    "previous": "Aurreko bat-etortzea",
+    "close": "Itxi bilaketa",
+    "none": "Ez dago bat-etortzerik"
+  },
+  "paste": {
+    "title_one": "Lerro {{count}} itsatsi?",
+    "target": "Testua hona bidaliko da:",
+    "warning": "Lerro bakoitza agindu gisa exekuta daiteke zerbitzarian.",
+    "confirm": "Itsatsi",
+    "chars_one": "karaktere {{count}}",
+    "chars_other": "{{count}} karaktere",
+    "truncated": "Aurrebista laburtua; testu osoa itsatsiko da.",
+    "title_other": "{{count}} lerro itsatsi?"
+  },
+  "link": {
+    "title": "Esteka ireki?",
+    "body": "Terminalaren irteerak esteka hau dauka. Zure web-arakatzailean irekiko da.",
+    "confirm": "Ireki arakatzailean",
+    "notAllowed": "http eta https estekak soilik ireki daitezke."
+  },
+  "toast": {
+    "inputBusy": "Zerbitzaria ez da sarrera irakurtzen ari",
+    "copyFailed": "Ezin izan da kopiatu",
+    "pasteFailed": "Ezin izan da arbela irakurri",
+    "openFailed": "Ezin izan da terminala ireki"
+  }
+}

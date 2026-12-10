@@ -1,0 +1,70 @@
+{
+  "empty": {
+    "title": "Aucun terminal ouvert",
+    "body": "Ouvrez un terminal depuis une connexion pour commencer à travailler sur un serveur.",
+    "goConnections": "Aller aux connexions"
+  },
+  "tabs": {
+    "label": "Onglets de terminal",
+    "new": "Nouveau terminal sur ce serveur",
+    "close": "Fermer le terminal",
+    "rename": "Renommer l'onglet",
+    "renameHint": "Vide : utiliser le nom du serveur"
+  },
+  "status": {
+    "connecting": "connexion",
+    "running": "connecté",
+    "exited": "terminé",
+    "disconnected": "déconnecté",
+    "failed": "échec"
+  },
+  "bar": {
+    "disconnected": "Déconnecté",
+    "exited": "Le shell s'est terminé",
+    "exitedCode": "Le shell s'est terminé (code de sortie {{code}})",
+    "failed": "Impossible d'ouvrir le terminal",
+    "reconnect": "Se reconnecter",
+    "reopen": "Rouvrir",
+    "close": "Fermer l'onglet"
+  },
+  "reconnected": "reconnecté",
+  "sensitive": "Sensible",
+  "menu": {
+    "label": "Menu du terminal",
+    "copy": "Copier",
+    "paste": "Coller",
+    "selectAll": "Tout sélectionner",
+    "find": "Rechercher",
+    "clear": "Effacer l'historique de défilement",
+    "files": "Fichiers de ce serveur"
+  },
+  "search": {
+    "placeholder": "Rechercher dans le terminal",
+    "next": "Occurrence suivante",
+    "previous": "Occurrence précédente",
+    "close": "Fermer la recherche",
+    "none": "Aucune occurrence"
+  },
+  "paste": {
+    "title_one": "Coller {{count}} ligne ?",
+    "target": "Le texte sera envoyé à :",
+    "warning": "Chaque ligne peut s'exécuter comme une commande sur le serveur.",
+    "confirm": "Coller",
+    "chars_one": "{{count}} caractère",
+    "chars_other": "{{count}} caractères",
+    "truncated": "Aperçu raccourci ; tout le texte sera collé.",
+    "title_other": "Coller {{count}} lignes ?"
+  },
+  "link": {
+    "title": "Ouvrir le lien ?",
+    "body": "La sortie du terminal contient ce lien. Il s'ouvrira dans votre navigateur web.",
+    "confirm": "Ouvrir dans le navigateur",
+    "notAllowed": "Seuls les liens http et https peuvent être ouverts."
+  },
+  "toast": {
+    "inputBusy": "Le serveur ne lit pas la saisie",
+    "copyFailed": "Impossible de copier",
+    "pasteFailed": "Impossible de lire le presse-papiers",
+    "openFailed": "Impossible d'ouvrir le terminal"
+  }
+}

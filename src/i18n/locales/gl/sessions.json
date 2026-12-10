@@ -1,0 +1,60 @@
+{
+  "hostKey": {
+    "title": "Servidor descoñecido",
+    "body": "WorkShell nunca se conectou a {{host}} e aínda non pode confirmar a súa identidade.",
+    "hop": "A través de: {{hop}}",
+    "keyType": "Tipo de chave",
+    "fingerprint": "Pegada",
+    "verify": "Compara esta pegada coa que mostra o servidor (por exemplo con ssh-keygen -lf /etc/ssh/ssh_host_{{type}}_key.pub). Se son distintas, non continúes.",
+    "otherTypes": "Este servidor coñécese cun tipo de chave distinto.",
+    "reject": "Rexeitar",
+    "acceptOnce": "Aceptar unha vez",
+    "acceptSave": "Aceptar e lembrar",
+    "alsoUser": "Engadir tamén a ~/.ssh/known_hosts (para o ssh do sistema)",
+    "copy": "Copiar a pegada",
+    "copied": "Copiada"
+  },
+  "changed": {
+    "title": "A identidade do servidor CAMBIOU",
+    "body": "A chave que presenta {{host}} non coincide coa gardada. WorkShell detivo a conexión.",
+    "causes": "Acontece cando o servidor se reinstalou ou se rexeneraron as súas chaves, pero tamén pode significar que alguén está a interceptar a conexión.",
+    "recorded": "Chave gardada",
+    "presented": "Chave presentada agora",
+    "where": "Gardada en {{path}}, liña {{line}}",
+    "whatApp": "Se estás seguro de que o cambio é lexítimo, elimina a chave antiga en Axustes → Seguridade → Hosts coñecidos e conéctate de novo.",
+    "whatUser": "A chave antiga está no teu propio ~/.ssh/known_hosts. Se o cambio é lexítimo, elimínaa con: ssh-keygen -R \"{{token}}\"",
+    "openKnownHosts": "Abrir os hosts coñecidos",
+    "close": "Pechar"
+  },
+  "credential": {
+    "passwordTitle": "Contrasinal de {{user}}@{{host}}",
+    "passphraseTitle": "Frase de paso da chave",
+    "passphraseBody": "A chave {{path}} está protexida cunha frase de paso.",
+    "kbdTitle": "Autenticación para {{user}}@{{host}}",
+    "retry": "O intento anterior non funcionou. Téntao de novo.",
+    "notSaved": "Este valor non se garda.",
+    "submit": "Continuar",
+    "cancel": "Cancelar",
+    "via": "Conexión: {{name}}",
+    "hop": "Salto: {{hop}}",
+    "sensitive": "Grupo sensible",
+    "passwordField": "Contrasinal",
+    "passphraseField": "Frase de paso"
+  },
+  "toast": {
+    "connected": "Conectado a {{label}}",
+    "failed": "Non se puido conectar a {{label}}",
+    "dropped": "Perdeuse a conexión con {{label}}"
+  },
+  "notify": {
+    "dropped": "A sesión rematou sen que a pechases. Abre WorkShell para conectarte de novo."
+  },
+  "authRetry": {
+    "title": "Volver tentar o acceso?",
+    "body_one": "O acceso a {{label}} fallou {{count}} vez nos últimos {{minutes}} minutos.",
+    "body_other": "O acceso a {{label}} fallou {{count}} veces nos últimos {{minutes}} minutos.",
+    "why": "Moitos servidores bloquean un enderezo durante un tempo tras varios accesos fallidos (fail2ban). Revisa o usuario, o contrasinal ou a chave antes de tentalo de novo.",
+    "cancel": "Cancelar",
+    "confirm": "Tentar de novo"
+  }
+}

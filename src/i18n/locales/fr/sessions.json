@@ -1,0 +1,60 @@
+{
+  "hostKey": {
+    "title": "Serveur inconnu",
+    "body": "WorkShell ne s'est jamais connecté à {{host}} et ne peut pas encore confirmer son identité.",
+    "hop": "Via : {{hop}}",
+    "keyType": "Type de clé",
+    "fingerprint": "Empreinte",
+    "verify": "Comparez cette empreinte avec celle affichée sur le serveur (par exemple avec ssh-keygen -lf /etc/ssh/ssh_host_{{type}}_key.pub). Si elles diffèrent, ne continuez pas.",
+    "otherTypes": "Ce serveur est connu avec un autre type de clé.",
+    "reject": "Refuser",
+    "acceptOnce": "Accepter une fois",
+    "acceptSave": "Accepter et mémoriser",
+    "alsoUser": "Ajouter aussi à ~/.ssh/known_hosts (pour le ssh du système)",
+    "copy": "Copier l'empreinte",
+    "copied": "Copiée"
+  },
+  "changed": {
+    "title": "L'identité du serveur a CHANGÉ",
+    "body": "La clé présentée par {{host}} ne correspond pas à celle enregistrée. WorkShell a interrompu la connexion.",
+    "causes": "Cela arrive quand le serveur a été réinstallé ou ses clés régénérées, mais cela peut aussi signifier que quelqu'un intercepte la connexion.",
+    "recorded": "Clé enregistrée",
+    "presented": "Clé présentée maintenant",
+    "where": "Enregistrée dans {{path}}, ligne {{line}}",
+    "whatApp": "Si vous êtes sûr que le changement est légitime, supprimez l'ancienne clé dans Paramètres → Sécurité → Hôtes connus, puis reconnectez-vous.",
+    "whatUser": "L'ancienne clé se trouve dans votre ~/.ssh/known_hosts. Si le changement est légitime, supprimez-la avec : ssh-keygen -R \"{{token}}\"",
+    "openKnownHosts": "Ouvrir les hôtes connus",
+    "close": "Fermer"
+  },
+  "credential": {
+    "passwordTitle": "Mot de passe de {{user}}@{{host}}",
+    "passphraseTitle": "Phrase de passe de la clé",
+    "passphraseBody": "La clé {{path}} est protégée par une phrase de passe.",
+    "kbdTitle": "Authentification pour {{user}}@{{host}}",
+    "retry": "La tentative précédente n'a pas fonctionné. Réessayez.",
+    "notSaved": "Cette valeur n'est pas enregistrée.",
+    "submit": "Continuer",
+    "cancel": "Annuler",
+    "via": "Connexion : {{name}}",
+    "hop": "Rebond : {{hop}}",
+    "sensitive": "Groupe sensible",
+    "passwordField": "Mot de passe",
+    "passphraseField": "Phrase de passe"
+  },
+  "toast": {
+    "connected": "Connecté à {{label}}",
+    "failed": "Impossible de se connecter à {{label}}",
+    "dropped": "Connexion à {{label}} perdue"
+  },
+  "notify": {
+    "dropped": "La session s'est terminée sans que vous la fermiez. Ouvrez WorkShell pour vous reconnecter."
+  },
+  "authRetry": {
+    "title": "Réessayer la connexion ?",
+    "body_one": "La connexion à {{label}} a échoué {{count}} fois au cours des {{minutes}} dernières minutes.",
+    "body_other": "La connexion à {{label}} a échoué {{count}} fois au cours des {{minutes}} dernières minutes.",
+    "why": "Beaucoup de serveurs bloquent une adresse pendant un moment après plusieurs échecs (fail2ban). Vérifiez l'utilisateur, le mot de passe ou la clé avant de réessayer.",
+    "cancel": "Annuler",
+    "confirm": "Réessayer"
+  }
+}

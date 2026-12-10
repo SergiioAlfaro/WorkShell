@@ -1,0 +1,63 @@
+{
+  "every_one": "Actualízase cada segundo",
+  "every_other": "Actualízase cada {{count}} segundos",
+  "paused": "En pausa mentres a xanela está oculta",
+  "add": "Monitorizar outro servidor",
+  "choose": "Conectar un servidor…",
+  "allWatched": "Todos os servidores están conectados",
+  "connecting": "Conectando…",
+  "connectFailed": "Non se puido conectar",
+  "empty": "Conéctate a un servidor para ver a súa CPU, memoria, discos e tempo acendido. Non se instala nada no servidor: só se len ficheiros e ordes estándar.",
+  "waiting": "Agardando a primeira lectura…",
+  "updated_one": "Actualizado hai {{count}} segundo",
+  "updated_other": "Actualizado hai {{count}} segundos",
+  "old_one": "Datos de hai {{count}} segundo",
+  "old_other": "Datos de hai {{count}} segundos",
+  "ended": "Sesión pechada",
+  "probeFailed": "A última lectura fallou; os valores mostrados son anteriores.",
+  "calculating": "Calculando… (cómpren dúas lecturas)",
+  "unavailable": "Non dispoñible",
+  "cpu": {
+    "title": "CPU",
+    "percent": "{{value}} %",
+    "cores_one": "{{count}} núcleo",
+    "cores_other": "{{count}} núcleos",
+    "chart": "Uso de CPU nos últimos 5 minutos"
+  },
+  "memory": {
+    "title": "Memoria",
+    "used": "{{used}} en uso de {{total}}",
+    "available": "{{value}} dispoñibles",
+    "swap": "intercambio {{used}} de {{total}}"
+  },
+  "disks": {
+    "title": "Almacenamento",
+    "used": "{{used}} de {{total}}",
+    "none": "Non hai sistemas de ficheiros normais",
+    "more_one": "e {{count}} máis",
+    "more_other": "e {{count}} máis"
+  },
+  "uptime": {
+    "title": "Tempo acendido",
+    "dh": "{{d}} d {{h}} h",
+    "hm": "{{h}} h {{m}} min",
+    "m": "{{m}} min"
+  },
+  "load": {
+    "title": "Carga media",
+    "hint": "1, 5 e 15 minutos"
+  },
+  "system": {
+    "title": "Sistema"
+  },
+  "problem": {
+    "line": "{{source}}: {{problem}}",
+    "file_missing": "non existe ou non se pode ler",
+    "command_missing": "orde non instalada",
+    "failed": "fallou (código de saída {{code}})",
+    "unexpected_output": "saída non recoñecida",
+    "no_output": "sen resposta",
+    "notLinux": "O servidor usa {{system}}; o monitor só admite Linux.",
+    "unsupported": "O servidor non executou a sonda (non ten shell POSIX)."
+  }
+}

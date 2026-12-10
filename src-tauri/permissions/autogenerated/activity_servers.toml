@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-activity-servers"
+description = "Enables the activity_servers command without any pre-configured scope."
+commands.allow = ["activity_servers"]
+
+[[permission]]
+identifier = "deny-activity-servers"
+description = "Denies the activity_servers command without any pre-configured scope."
+commands.deny = ["activity_servers"]

@@ -1,0 +1,132 @@
+{
+  "title": "Settings",
+  "sections": {
+    "general": "General",
+    "security": "Security",
+    "about": "About",
+    "terminal": "Terminal",
+    "transfers": "File transfer",
+    "monitorHistory": "Monitor and history",
+    "notifications": "Notifications",
+    "data": "Data on this computer",
+    "knownHosts": "Known hosts"
+  },
+  "general": {
+    "language": "Language",
+    "languageHint": "The interface language. Commands and server output are not translated.",
+    "languageSoon": "{{name}} (coming soon)",
+    "theme": "Theme"
+  },
+  "security": {
+    "autoLock": "Lock automatically after inactivity",
+    "autoLockNever": "Never",
+    "autoLockMinutes_one": "{{count}} minute",
+    "autoLockMinutes_other": "{{count}} minutes",
+    "keepSessions": "Keep SSH sessions open while locked",
+    "keepSessionsHint": "Content stays hidden until you unlock. Transfers continue either way.",
+    "retention": "Keep activity history for",
+    "retentionDays_other": "{{count}} days",
+    "retentionForever": "Forever",
+    "changePassword": "Change master password",
+    "current": "Current master password",
+    "new": "New master password",
+    "confirmNew": "Repeat the new master password",
+    "changeSubmit": "Change password",
+    "changed": "Master password changed.",
+    "danger": "Danger zone",
+    "resetTitle": "Reset WorkShell",
+    "resetBody": "Deletes all data stored by WorkShell on this computer.",
+    "resetButton": "Reset…"
+  },
+  "about": {
+    "version": "Version {{version}}",
+    "description": "Graphical SSH connection, terminal and file transfer manager for Debian and Ubuntu.",
+    "data": "Your data is encrypted with your master password and never leaves this computer.",
+    "more": "Shortcuts, licences and more in Help"
+  },
+  "knownHosts": {
+    "title": "Known hosts",
+    "hint": "Server identities WorkShell trusts. Entries from the system and from your ~/.ssh/known_hosts are shown read-only.",
+    "source": {
+      "app": "WorkShell",
+      "user": "~/.ssh/known_hosts",
+      "system": "System"
+    },
+    "host": "Host",
+    "type": "Type",
+    "fingerprint": "Fingerprint",
+    "hashed": "(hashed name)",
+    "marker": "Special entry",
+    "remove": "Remove",
+    "removeConfirm": "Remove the recorded key of {{host}}? The next connection will ask again to verify the server.",
+    "empty": "No known hosts yet.",
+    "filter": "Filter"
+  },
+  "transfers": {
+    "parallel": "Simultaneous transfers",
+    "autoRetry": "Retry automatically",
+    "autoRetryHint": "After a lost connection, up to 3 times (2, 4 and 8 seconds later), only the files that did not finish."
+  },
+  "monitor": {
+    "interval": "Monitor refresh interval",
+    "seconds_one": "Every second",
+    "seconds_other": "Every {{count}} seconds"
+  },
+  "commands": {
+    "enabled": "Record command history (off by default)",
+    "hint": "Keeps the lines you type in terminals, encrypted, so you can search them in History. It is approximate: it follows what you type, not what the shell runs; nothing is recorded while an editor or full-screen program is open or while input is not echoed (passwords). Turning it off stops recording immediately.",
+    "retention": "Keep command history for"
+  },
+  "index": "Settings sections",
+  "terminal": {
+    "font": "Font",
+    "fonts": {
+      "jetbrains_mono": "JetBrains Mono (included)",
+      "system_monospace": "System monospace font"
+    },
+    "size": "Font size",
+    "points_one": "{{count}} pixel",
+    "points_other": "{{count}} pixels",
+    "scrollback": "Lines kept for scrolling back",
+    "lines_other": "{{formatted}} lines",
+    "cursor": "Cursor",
+    "cursors": {
+      "block": "Block",
+      "bar": "Bar",
+      "underline": "Underline"
+    },
+    "blink": "Blinking cursor",
+    "theme": "Colours",
+    "themes": {
+      "auto": "Same as the application",
+      "dark": "Dark",
+      "light": "Light"
+    },
+    "preview": "Preview",
+    "sample": "alice@web-01:~$ ls -la /var/log",
+    "applies": "Changes apply at once to open terminals."
+  },
+  "notifications": {
+    "hint": "Shown by your desktop only while WorkShell is not the active window.",
+    "transfers": "When a transfer finishes or fails",
+    "disconnects": "When a connection drops unexpectedly",
+    "denied": "Your desktop is not allowing notifications from WorkShell. You can allow them in the system settings."
+  },
+  "data": {
+    "database": "Database",
+    "logs": "Logs",
+    "cache": "Cache",
+    "backup": "Encrypted backup",
+    "backupHint": "Copies the database, the vault and the known hosts into a new folder. Only your master password opens it.",
+    "backupRun": "Choose folder and back up",
+    "backupDone": "Backup created",
+    "export": "Export connections",
+    "exportHint": "Saves your connections and groups as JSON, without passwords, passphrases or keys.",
+    "exportRun": "Export…",
+    "exportDone_one": "{{count}} connection exported",
+    "exportDone_other": "{{count}} connections exported",
+    "migrated": "Data taken over from SSH Manager at this start: the old folder names now point to these folders.",
+    "legacy": "SSH Manager data left untouched",
+    "legacyHint": "WorkShell does not use or delete these (both versions had data, or the move was not possible). See the migration guide before removing them by hand."
+  }
+}

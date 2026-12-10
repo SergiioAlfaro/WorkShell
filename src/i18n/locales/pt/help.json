@@ -1,0 +1,59 @@
+{
+  "start": {
+    "title": "Primeiros passos",
+    "connect": "Adicione um servidor em Ligações (ou importe o seu ~/.ssh/config) e ligue-se: da primeira vez, verifique a impressão digital do servidor antes de a aceitar.",
+    "terminal": "Abra um terminal a partir da ligação. O separador indica sempre em que servidor está.",
+    "transfer": "Em Transferência de ficheiros, escolha o servidor e mova ficheiros entre os dois painéis com os botões, F5 ou arrastando-os.",
+    "monitor": "A monitorização remota mostra o processador, a memória e os discos dos servidores a que está ligado, sem instalar nada neles.",
+    "lock": "Bloqueie a aplicação com Ctrl+L quando se ausentar; as sessões continuam abertas."
+  },
+  "shortcuts": {
+    "title": "Atalhos de teclado",
+    "areas": {
+      "global": "Em qualquer lado",
+      "terminal": "Terminal",
+      "files": "Painéis de ficheiros"
+    },
+    "actions": {
+      "sections": "Ir para uma secção (pela ordem da barra lateral)",
+      "lock": "Bloquear",
+      "lockAnywhere": "Bloquear, mesmo a partir de um terminal",
+      "sidebar": "Recolher ou expandir a barra lateral",
+      "settings": "Definições",
+      "help": "Esta ajuda",
+      "newTab": "Novo terminal no mesmo servidor",
+      "closeTab": "Fechar terminal",
+      "nextTab": "Terminal seguinte",
+      "previousTab": "Terminal anterior",
+      "copy": "Copiar a seleção",
+      "paste": "Colar (pergunta antes se houver várias linhas)",
+      "find": "Procurar no terminal",
+      "move": "Mover a seleção",
+      "open": "Abrir pasta",
+      "up": "Pasta superior",
+      "rename": "Mudar o nome",
+      "transfer": "Transferir para o outro painel",
+      "newFolder": "Nova pasta",
+      "delete": "Eliminar (pergunta antes)",
+      "selectAll": "Selecionar tudo"
+    },
+    "terminalNote": "Num terminal, os atalhos só com Ctrl vão para o servidor (Ctrl+C, Ctrl+L…); os da aplicação usam Ctrl+Shift."
+  },
+  "about": {
+    "title": "Acerca do WorkShell",
+    "version": "Versão",
+    "author": "Autor",
+    "license": "Licença",
+    "licenseName": "Licença Pública Geral GNU, versão 3 ou posterior",
+    "data": "Os seus dados",
+    "dataLink": "Localização, cópia de segurança e exportação nas definições"
+  },
+  "components": {
+    "title": "Componentes de terceiros",
+    "summary": "{{rust}} pacotes Rust e {{npm}} pacotes JavaScript, cada um com a sua licença.",
+    "filter": "Filtrar por nome ou licença",
+    "name": "Componente",
+    "version": "Versão",
+    "license": "Licença"
+  }
+}

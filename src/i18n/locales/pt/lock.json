@@ -1,0 +1,52 @@
+{
+  "welcome": {
+    "title": "Bem-vindo ao WorkShell",
+    "body": "Gira os seus servidores SSH, abra terminais e transfira ficheiros a partir de um único local seguro.",
+    "language": "Idioma",
+    "steps": "Passo {{current}} de {{total}}"
+  },
+  "explain": {
+    "title": "Como os seus dados são protegidos",
+    "p1": "Tudo o que o WorkShell guarda neste computador — servidores, definições, histórico e palavras-passe — fica numa base de dados cifrada.",
+    "p2": "A chave que a abre é derivada de uma palavra-passe mestra que só o utilizador conhece. Não é guardada em lado nenhum e ninguém a pode recuperar.",
+    "warningTitle": "Não há recuperação",
+    "warning": "Se esquecer a palavra-passe mestra, os dados guardados não podem ser recuperados. Seria necessário repor a aplicação e começar de novo.",
+    "tip": "Sugestão: uma frase com quatro ou mais palavras sem relação entre si é longa, robusta e fácil de lembrar."
+  },
+  "create": {
+    "title": "Crie a sua palavra-passe mestra",
+    "password": "Palavra-passe mestra",
+    "confirm": "Repita a palavra-passe mestra",
+    "ack": "Compreendo que esta palavra-passe não pode ser recuperada.",
+    "submit": "Criar e continuar",
+    "creating": "A cifrar os seus dados… demora um momento",
+    "mismatch": "As palavras-passe não coincidem.",
+    "requirements": "Pelo menos 12 caracteres, que não sejam uma palavra ou sequência comum."
+  },
+  "strength": {
+    "label": "Robustez",
+    "0": "Muito fraca",
+    "1": "Fraca",
+    "2": "Razoável",
+    "3": "Forte",
+    "4": "Muito forte"
+  },
+  "unlock": {
+    "title": "O WorkShell está bloqueado",
+    "subtitle": "Introduza a palavra-passe mestra para continuar.",
+    "password": "Palavra-passe mestra",
+    "submit": "Desbloquear",
+    "unlocking": "A desbloquear…",
+    "forgot": "Esqueceu-se da palavra-passe mestra?",
+    "throttled": "Demasiadas tentativas. Tente novamente dentro de {{seconds}} s.",
+    "lockedReasonInactivity": "Bloqueado após um período de inatividade.",
+    "lockedReasonManual": "Bloqueado."
+  },
+  "reset": {
+    "title": "Repor o WorkShell",
+    "body": "Sem a palavra-passe mestra, os dados cifrados não podem ser abertos. A reposição elimina permanentemente os servidores, definições, palavras-passe guardadas e o histórico do WorkShell. As suas chaves SSH e os ficheiros em ~/.ssh não são alterados.",
+    "instruction": "Escreva RESET para confirmar.",
+    "placeholder": "RESET",
+    "confirm": "Eliminar tudo e começar de novo"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "welcome": {
+    "title": "Benvenuto in WorkShell",
+    "body": "Gestisci i tuoi server SSH, apri terminali e trasferisci file da un unico posto sicuro.",
+    "language": "Lingua",
+    "steps": "Passo {{current}} di {{total}}"
+  },
+  "explain": {
+    "title": "Come sono protetti i tuoi dati",
+    "p1": "Tutto ciò che WorkShell salva su questo computer — server, impostazioni, cronologia e password — è conservato in un database cifrato.",
+    "p2": "La chiave che lo apre deriva da una password principale che conosci solo tu. Non viene salvata da nessuna parte e nessuno può recuperarla per te.",
+    "warningTitle": "Nessun recupero possibile",
+    "warning": "Se dimentichi la password principale, i dati salvati non si possono recuperare. Bisognerebbe reimpostare l'applicazione e ricominciare.",
+    "tip": "Suggerimento: una frase di quattro o più parole senza relazione tra loro è lunga, robusta e facile da ricordare."
+  },
+  "create": {
+    "title": "Crea la tua password principale",
+    "password": "Password principale",
+    "confirm": "Ripeti la password principale",
+    "ack": "Capisco che questa password non può essere recuperata.",
+    "submit": "Crea e continua",
+    "creating": "Cifratura dei tuoi dati… ci vuole un momento",
+    "mismatch": "Le password non coincidono.",
+    "requirements": "Almeno 12 caratteri, non una parola o sequenza comune."
+  },
+  "strength": {
+    "label": "Robustezza",
+    "0": "Molto debole",
+    "1": "Debole",
+    "2": "Discreta",
+    "3": "Forte",
+    "4": "Molto forte"
+  },
+  "unlock": {
+    "title": "WorkShell è bloccato",
+    "subtitle": "Inserisci la password principale per continuare.",
+    "password": "Password principale",
+    "submit": "Sblocca",
+    "unlocking": "Sblocco…",
+    "forgot": "Hai dimenticato la password principale?",
+    "throttled": "Troppi tentativi. Riprova tra {{seconds}} s.",
+    "lockedReasonInactivity": "Bloccato dopo un periodo di inattività.",
+    "lockedReasonManual": "Bloccato."
+  },
+  "reset": {
+    "title": "Reimposta WorkShell",
+    "body": "Senza la password principale i dati cifrati non possono essere aperti. La reimpostazione elimina definitivamente server, impostazioni, password salvate e cronologia di WorkShell. Le tue chiavi SSH e i file in ~/.ssh non vengono toccati.",
+    "instruction": "Digita RESET per confermare.",
+    "placeholder": "RESET",
+    "confirm": "Elimina tutto e ricomincia"
+  }
+}

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-bulk-download-start"
+description = "Enables the bulk_download_start command without any pre-configured scope."
+commands.allow = ["bulk_download_start"]
+
+[[permission]]
+identifier = "deny-bulk-download-start"
+description = "Denies the bulk_download_start command without any pre-configured scope."
+commands.deny = ["bulk_download_start"]

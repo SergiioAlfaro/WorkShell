@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" font-family="DejaVu Sans, sans-serif">
+  <rect width="900" height="560" fill="#fff"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b21b6"/></marker></defs>
+  <g font-size="13" fill="#1f1235">
+    <rect x="320" y="15" width="260" height="44" rx="22" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/><text x="450" y="42" text-anchor="middle" font-weight="bold">Conectar</text>
+    <rect x="320" y="85" width="260" height="44" rx="8" fill="#fff" stroke="#7c3aed"/><text x="450" y="112" text-anchor="middle">Resolver el nombre (DNS)</text>
+    <polygon points="450,152 590,190 450,228 310,190" fill="#faf5ff" stroke="#7c3aed"/><text x="450" y="186" text-anchor="middle">¿Port knocking</text><text x="450" y="203" text-anchor="middle">activado?</text>
+    <rect x="620" y="168" width="250" height="44" rx="8" fill="#fff" stroke="#7c3aed"/><text x="745" y="195" text-anchor="middle">No: conexión TCP normal</text>
+    <rect x="300" y="255" width="300" height="60" rx="8" fill="#fff" stroke="#7c3aed"/><text x="450" y="279" text-anchor="middle">Enviar la secuencia: TCP 7000,</text><text x="450" y="298" text-anchor="middle">pausa, UDP 8000, pausa, TCP 9000</text>
+    <polygon points="450,338 600,378 450,418 300,378" fill="#faf5ff" stroke="#7c3aed"/><text x="450" y="373" text-anchor="middle">¿Abre el puerto SSH</text><text x="450" y="390" text-anchor="middle">dentro de la espera?</text>
+    <rect x="30" y="355" width="230" height="46" rx="8" fill="#fff" stroke="#7c3aed"/><text x="145" y="375" text-anchor="middle">No: ¿quedan reintentos?</text><text x="145" y="392" text-anchor="middle">Sí → pausa y repetir</text>
+    <rect x="30" y="450" width="300" height="60" rx="8" fill="#fef2f2" stroke="#dc2626"/><text x="180" y="474" text-anchor="middle">Agotados: PORT_KNOCK_FAILED</text><text x="180" y="493" text-anchor="middle">No se intenta SSH</text>
+    <rect x="450" y="450" width="420" height="80" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/><text x="660" y="474" text-anchor="middle">Sí: el mismo socket se entrega a SSH</text><text x="660" y="494" text-anchor="middle">→ clave de host → autenticación</text><text x="660" y="514" text-anchor="middle">(igual que sin port knocking)</text>
+  </g>
+  <g stroke="#5b21b6" stroke-width="2" fill="none">
+    <line x1="450" y1="59" x2="450" y2="83" marker-end="url(#a)"/>
+    <line x1="450" y1="129" x2="450" y2="150" marker-end="url(#a)"/>
+    <line x1="590" y1="190" x2="618" y2="190" marker-end="url(#a)"/>
+    <line x1="450" y1="228" x2="450" y2="253" marker-end="url(#a)"/>
+    <line x1="450" y1="315" x2="450" y2="336" marker-end="url(#a)"/>
+    <line x1="300" y1="378" x2="262" y2="378" marker-end="url(#a)"/>
+    <path d="M145,355 L145,285 L298,285" marker-end="url(#a)"/>
+    <line x1="145" y1="401" x2="145" y2="448" marker-end="url(#a)"/>
+    <path d="M600,378 L660,378 L660,448" marker-end="url(#a)"/>
+    <path d="M745,212 L745,300 L860,300 L860,448" marker-end="url(#a)"/>
+  </g>
+  <text x="452" y="243" font-size="12" fill="#5b21b6">Sí</text>
+</svg>

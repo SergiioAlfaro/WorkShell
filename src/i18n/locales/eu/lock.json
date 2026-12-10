@@ -1,0 +1,52 @@
+{
+  "welcome": {
+    "title": "Ongi etorri WorkShellera",
+    "body": "Kudeatu zure SSH zerbitzariak, ireki terminalak eta transferitu fitxategiak leku seguru batetik.",
+    "language": "Hizkuntza",
+    "steps": "{{current}}/{{total}} urratsa"
+  },
+  "explain": {
+    "title": "Nola babesten diren zure datuak",
+    "p1": "WorkShellek ordenagailu honetan gordetzen duen guztia —zerbitzariak, ezarpenak, historia eta pasahitzak— datu-base zifratu batean gordetzen da.",
+    "p2": "Hura irekitzen duen gakoa zuk bakarrik dakizun pasahitz nagusi batetik eratortzen da. Ez da inon gordetzen, eta inork ezin dizu berreskuratu.",
+    "warningTitle": "Ez dago berreskuratzerik",
+    "warning": "Pasahitz nagusia ahazten baduzu, gordetako datuak ezin dira berreskuratu. Aplikazioa berrezarri eta berriro hasi beharko zenuke.",
+    "tip": "Aholkua: elkarren artean loturarik ez duten lau hitz edo gehiagoko esaldi bat luzea, sendoa eta gogoratzen erraza da."
+  },
+  "create": {
+    "title": "Sortu zure pasahitz nagusia",
+    "password": "Pasahitz nagusia",
+    "confirm": "Errepikatu pasahitz nagusia",
+    "ack": "Ulertzen dut pasahitz hau ezin dela berreskuratu.",
+    "submit": "Sortu eta jarraitu",
+    "creating": "Zure datuak zifratzen… une bat behar du",
+    "mismatch": "Pasahitzak ez datoz bat.",
+    "requirements": "Gutxienez 12 karaktere, eta ez hitz edo sekuentzia ohiko bat."
+  },
+  "strength": {
+    "label": "Sendotasuna",
+    "0": "Oso ahula",
+    "1": "Ahula",
+    "2": "Onargarria",
+    "3": "Sendoa",
+    "4": "Oso sendoa"
+  },
+  "unlock": {
+    "title": "WorkShell blokeatuta dago",
+    "subtitle": "Idatzi pasahitz nagusia jarraitzeko.",
+    "password": "Pasahitz nagusia",
+    "submit": "Desblokeatu",
+    "unlocking": "Desblokeatzen…",
+    "forgot": "Pasahitz nagusia ahaztu duzu?",
+    "throttled": "Saiakera gehiegi. Saiatu berriro {{seconds}} s barru.",
+    "lockedReasonInactivity": "Jarduerarik gabeko denbora baten ondoren blokeatu da.",
+    "lockedReasonManual": "Blokeatuta."
+  },
+  "reset": {
+    "title": "Berrezarri WorkShell",
+    "body": "Pasahitz nagusirik gabe ezin dira datu zifratuak ireki. Berrezartzeak behin betiko ezabatzen ditu WorkShellek gordetako zerbitzari, ezarpen, pasahitz eta historia guztiak. Zure SSH gakoak eta ~/.ssh fitxategiak ez dira ukitzen.",
+    "instruction": "Idatzi RESET berresteko.",
+    "placeholder": "RESET",
+    "confirm": "Ezabatu dena eta hasi berriro"
+  }
+}

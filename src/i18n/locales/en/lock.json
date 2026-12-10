@@ -1,0 +1,52 @@
+{
+  "welcome": {
+    "title": "Welcome to WorkShell",
+    "body": "Manage your SSH servers, open terminals and transfer files from one secure place.",
+    "language": "Language",
+    "steps": "Step {{current}} of {{total}}"
+  },
+  "explain": {
+    "title": "How your data is protected",
+    "p1": "Everything WorkShell stores on this computer — servers, settings, history and passwords — is kept in an encrypted database.",
+    "p2": "The key that opens it is derived from a master password that only you know. It is never stored, and nobody can recover it for you.",
+    "warningTitle": "There is no recovery",
+    "warning": "If you forget the master password, the stored data cannot be recovered. You would have to reset the application and start again.",
+    "tip": "Tip: a passphrase of four or more unrelated words is long, strong and easy to remember."
+  },
+  "create": {
+    "title": "Create your master password",
+    "password": "Master password",
+    "confirm": "Repeat the master password",
+    "ack": "I understand that this password cannot be recovered.",
+    "submit": "Create and continue",
+    "creating": "Encrypting your data… this takes a moment",
+    "mismatch": "The passwords do not match.",
+    "requirements": "At least 12 characters, not a common word or sequence."
+  },
+  "strength": {
+    "label": "Strength",
+    "0": "Very weak",
+    "1": "Weak",
+    "2": "Fair",
+    "3": "Strong",
+    "4": "Very strong"
+  },
+  "unlock": {
+    "title": "WorkShell is locked",
+    "subtitle": "Enter your master password to continue.",
+    "password": "Master password",
+    "submit": "Unlock",
+    "unlocking": "Unlocking…",
+    "forgot": "Forgot the master password?",
+    "throttled": "Too many attempts. Try again in {{seconds}} s.",
+    "lockedReasonInactivity": "Locked after a period of inactivity.",
+    "lockedReasonManual": "Locked."
+  },
+  "reset": {
+    "title": "Reset WorkShell",
+    "body": "Without the master password the encrypted data cannot be opened. Resetting permanently deletes all servers, settings, saved passwords and history stored by WorkShell. Your SSH keys and ~/.ssh files are not touched.",
+    "instruction": "Type RESET to confirm.",
+    "placeholder": "RESET",
+    "confirm": "Delete everything and start over"
+  }
+}

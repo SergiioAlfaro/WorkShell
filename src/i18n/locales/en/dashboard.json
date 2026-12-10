@@ -1,0 +1,79 @@
+{
+  "title": "Dashboard",
+  "summary": {
+    "title": "Overview",
+    "servers": "Registered servers",
+    "favorites": "Favourites",
+    "sessions": "Active connections",
+    "transfers": "Transfers in progress"
+  },
+  "favorites": {
+    "title": "Favourites",
+    "empty": "Mark servers as favourites to reach them in one click.",
+    "connect": "Terminal"
+  },
+  "recentConnections": {
+    "title": "Latest connections",
+    "empty": "Your connections will appear here.",
+    "never": "never"
+  },
+  "transfers": {
+    "title": "Transfers",
+    "empty": "No transfers yet.",
+    "progress": "{{pct}} % · {{done}} of {{total}}"
+  },
+  "errors": {
+    "title": "Recent warnings and errors",
+    "empty": "No warnings or errors. All good."
+  },
+  "activity": {
+    "title": "Recent activity",
+    "empty": "No activity yet."
+  },
+  "status": {
+    "title": "Server status",
+    "empty": "Status appears when you connect to servers.",
+    "cpu": "CPU {{value}} %",
+    "memory": "memory {{value}} %",
+    "age_one": "read {{count}} minute ago",
+    "age_other": "read {{count}} minutes ago",
+    "noMetrics": "No monitor reading yet",
+    "openMonitor": "Open Remote Monitor"
+  },
+  "quick": {
+    "title": "Quick actions",
+    "newConnection": "New connection",
+    "importConfig": "Import ~/.ssh/config",
+    "openTransfers": "Open file transfer",
+    "soon": "Available soon",
+    "terminal": "Terminal",
+    "monitor": "Remote Monitor",
+    "history": "History"
+  },
+  "firstRun": {
+    "title": "Create your first connection",
+    "body": "Add a server or import the hosts you already have in ~/.ssh/config."
+  },
+  "cards": {
+    "status": "Server status",
+    "quick_actions": "Quick actions",
+    "stats": "Overview",
+    "active_sessions": "Active connections",
+    "favorites": "Favourites",
+    "recent_connections": "Latest connections",
+    "transfers": "Transfers",
+    "recent_errors": "Recent warnings and errors",
+    "recent_activity": "Recent activity"
+  },
+  "customize": {
+    "start": "Customise",
+    "done": "Done",
+    "reset": "Restore default layout",
+    "up": "Move up",
+    "down": "Move down",
+    "hide": "Hide card",
+    "hidden": "Hidden cards",
+    "cardActions": "Arrange «{{card}}»",
+    "allHidden": "Every card is hidden. Use Customise to show them again."
+  }
+}

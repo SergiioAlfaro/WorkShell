@@ -1,0 +1,75 @@
+.TH WORKSHELL 1 "December 2026" "WorkShell" "User Commands"
+.SH NAME
+workshell \- advanced SSH server management platform
+.SH SYNOPSIS
+.B workshell
+.SH DESCRIPTION
+.B WorkShell
+is a desktop application that keeps SSH servers in one place, opens real
+terminals on them, transfers files with SFTP or SCP, shows CPU, memory and
+disk usage without installing anything on the servers, and runs commands and
+transfers on several servers at once. Servers can be reached through port
+knocking.
+.PP
+Everything it stores (servers, settings, history and saved passwords) is kept
+in an encrypted database that only opens with a master password. The master
+password cannot be recovered: if it is forgotten the application has to be
+reset, which deletes its data but never touches
+.I ~/.ssh
+or the system SSH configuration.
+.PP
+New host keys are always shown for confirmation, and a changed host key stops
+the connection.
+.SH OPTIONS
+The program takes no command-line options. It refuses to run as root.
+.SH ENVIRONMENT
+.TP
+.B SSHM_WEBKIT_ACCELERATION=1
+Use GPU compositing in the interface (off by default to save memory).
+.TP
+.B SSHM_LOG
+Log level for the log file, for example
+.BR info " or " debug .
+Secrets and terminal contents are never logged.
+.SH FILES
+.TP
+.I ~/.local/share/workshell/
+Encrypted database, key material and the application's own known_hosts.
+.TP
+.I ~/.local/state/workshell/logs/
+Log files.
+.TP
+.I ~/.cache/workshell/
+Cache that can be deleted at any time.
+.PP
+Removing the package does not delete these folders; delete them by hand, or
+use Settings \(-> Security \(-> Reset WorkShell, to remove your data.
+.SH MIGRATION FROM SSH MANAGER
+WorkShell was called SSH Manager up to version 0.10.0. At its first start it
+renames the folders
+.IR ~/.local/share/ssh-manager ,
+.I ~/.local/state/ssh-manager
+and
+.I ~/.cache/ssh-manager
+to the names above, leaves a symbolic link with the old name and renames
+.I ssh-manager.db
+to
+.IR workshell.db .
+Nothing is copied or deleted. If SSH Manager is running, the migration waits
+for a later start; if both folders exist, the old one is left untouched and
+shown in Settings \(-> Data.
+.SH AUTHOR
+Sergio Alfaro Lorite.
+.SH COPYRIGHT
+Copyright \(co 2026 Sergio Alfaro Lorite.
+License GPL-3.0-or-later: GNU GPL version 3 or later
+<https://www.gnu.org/licenses/gpl.html>.
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+.SH SEE ALSO
+.BR ssh (1),
+.BR ssh-keygen (1),
+.BR ssh_config (5)
+.PP
+The full user guide is in
+.IR /usr/share/doc/workshell/ .

@@ -1,0 +1,59 @@
+{
+  "start": {
+    "title": "Primeros pasos",
+    "connect": "Añade un servidor en Conexiones (o importa tu ~/.ssh/config) y conéctate: la primera vez, comprueba la huella del servidor antes de aceptarla.",
+    "terminal": "Abre una terminal desde la conexión. La pestaña siempre indica en qué servidor estás.",
+    "transfer": "En Transferencia de archivos, elige el servidor y mueve archivos entre los dos paneles con los botones, F5 o arrastrando.",
+    "monitor": "El monitor remoto muestra CPU, memoria y discos de los servidores a los que estás conectado, sin instalar nada en ellos.",
+    "lock": "Bloquea la aplicación con Ctrl+L cuando te ausentes; tus sesiones siguen abiertas."
+  },
+  "shortcuts": {
+    "title": "Atajos de teclado",
+    "areas": {
+      "global": "En toda la aplicación",
+      "terminal": "Terminal",
+      "files": "Paneles de archivos"
+    },
+    "actions": {
+      "sections": "Ir a una sección (en el orden de la barra lateral)",
+      "lock": "Bloquear",
+      "lockAnywhere": "Bloquear, también desde una terminal",
+      "sidebar": "Plegar o desplegar la barra lateral",
+      "settings": "Ajustes",
+      "help": "Esta ayuda",
+      "newTab": "Nueva terminal en el mismo servidor",
+      "closeTab": "Cerrar la terminal",
+      "nextTab": "Terminal siguiente",
+      "previousTab": "Terminal anterior",
+      "copy": "Copiar la selección",
+      "paste": "Pegar (pregunta antes si son varias líneas)",
+      "find": "Buscar en la terminal",
+      "move": "Mover la selección",
+      "open": "Abrir la carpeta",
+      "up": "Carpeta superior",
+      "rename": "Renombrar",
+      "transfer": "Transferir al otro panel",
+      "newFolder": "Nueva carpeta",
+      "delete": "Borrar (pregunta antes)",
+      "selectAll": "Seleccionar todo"
+    },
+    "terminalNote": "Dentro de una terminal, los atajos con Ctrl solo van al servidor (Ctrl+C, Ctrl+L…); los de la aplicación usan Ctrl+Mayús."
+  },
+  "about": {
+    "title": "Acerca de WorkShell",
+    "version": "Versión",
+    "author": "Autor",
+    "license": "Licencia",
+    "licenseName": "Licencia Pública General de GNU, versión 3 o posterior",
+    "data": "Tus datos",
+    "dataLink": "Ubicación, copia de seguridad y exportación en Ajustes"
+  },
+  "components": {
+    "title": "Componentes de terceros",
+    "summary": "{{rust}} paquetes de Rust y {{npm}} de JavaScript, cada uno con su propia licencia.",
+    "filter": "Filtrar por nombre o licencia",
+    "name": "Componente",
+    "version": "Versión",
+    "license": "Licencia"
+  }
+}

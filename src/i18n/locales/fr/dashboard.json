@@ -1,0 +1,79 @@
+{
+  "title": "Tableau de bord",
+  "summary": {
+    "title": "Vue d'ensemble",
+    "servers": "Serveurs enregistrés",
+    "favorites": "Favoris",
+    "sessions": "Connexions actives",
+    "transfers": "Transferts en cours"
+  },
+  "favorites": {
+    "title": "Favoris",
+    "empty": "Marquez des serveurs comme favoris pour y accéder en un clic.",
+    "connect": "Terminal"
+  },
+  "recentConnections": {
+    "title": "Dernières connexions",
+    "empty": "Vos connexions apparaîtront ici.",
+    "never": "jamais"
+  },
+  "transfers": {
+    "title": "Transferts",
+    "empty": "Aucun transfert pour l'instant.",
+    "progress": "{{pct}} % · {{done}} sur {{total}}"
+  },
+  "errors": {
+    "title": "Avertissements et erreurs récents",
+    "empty": "Aucun avertissement ni erreur. Tout va bien."
+  },
+  "activity": {
+    "title": "Activité récente",
+    "empty": "Aucune activité pour l'instant."
+  },
+  "status": {
+    "title": "État des serveurs",
+    "empty": "L'état apparaît lorsque vous vous connectez à des serveurs.",
+    "cpu": "CPU {{value}} %",
+    "memory": "mémoire {{value}} %",
+    "age_one": "lu il y a {{count}} minute",
+    "age_other": "lu il y a {{count}} minutes",
+    "noMetrics": "Pas encore de mesure de supervision",
+    "openMonitor": "Ouvrir la supervision"
+  },
+  "quick": {
+    "title": "Actions rapides",
+    "newConnection": "Nouvelle connexion",
+    "importConfig": "Importer ~/.ssh/config",
+    "openTransfers": "Ouvrir le transfert de fichiers",
+    "soon": "Bientôt disponible",
+    "terminal": "Terminal",
+    "monitor": "Supervision à distance",
+    "history": "Historique"
+  },
+  "firstRun": {
+    "title": "Créez votre première connexion",
+    "body": "Ajoutez un serveur ou importez les hôtes déjà présents dans ~/.ssh/config."
+  },
+  "cards": {
+    "status": "État des serveurs",
+    "quick_actions": "Actions rapides",
+    "stats": "Vue d'ensemble",
+    "active_sessions": "Connexions actives",
+    "favorites": "Favoris",
+    "recent_connections": "Dernières connexions",
+    "transfers": "Transferts",
+    "recent_errors": "Avertissements et erreurs récents",
+    "recent_activity": "Activité récente"
+  },
+  "customize": {
+    "start": "Personnaliser",
+    "done": "Terminé",
+    "reset": "Rétablir la disposition par défaut",
+    "up": "Monter",
+    "down": "Descendre",
+    "hide": "Masquer la carte",
+    "hidden": "Cartes masquées",
+    "cardActions": "Organiser « {{card}} »",
+    "allHidden": "Toutes les cartes sont masquées. Utilisez Personnaliser pour les afficher à nouveau."
+  }
+}

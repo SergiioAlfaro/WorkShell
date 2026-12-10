@@ -1,0 +1,59 @@
+{
+  "start": {
+    "title": "Primeiros pasos",
+    "connect": "Engade un servidor en Conexións (ou importa o teu ~/.ssh/config) e conéctate: a primeira vez, comproba a pegada do servidor antes de aceptala.",
+    "terminal": "Abre un terminal desde a conexión. A lapela sempre indica en que servidor estás.",
+    "transfer": "En Transferencia de ficheiros, escolle o servidor e move ficheiros entre os dous paneis cos botóns, F5 ou arrastrando.",
+    "monitor": "O monitor remoto mostra a CPU, a memoria e os discos dos servidores aos que estás conectado, sen instalar nada neles.",
+    "lock": "Bloquea a aplicación con Ctrl+L cando te ausentes; as túas sesións seguen abertas."
+  },
+  "shortcuts": {
+    "title": "Atallos de teclado",
+    "areas": {
+      "global": "En toda a aplicación",
+      "terminal": "Terminal",
+      "files": "Paneis de ficheiros"
+    },
+    "actions": {
+      "sections": "Ir a unha sección (na orde da barra lateral)",
+      "lock": "Bloquear",
+      "lockAnywhere": "Bloquear, tamén desde un terminal",
+      "sidebar": "Pregar ou despregar a barra lateral",
+      "settings": "Axustes",
+      "help": "Esta axuda",
+      "newTab": "Novo terminal no mesmo servidor",
+      "closeTab": "Pechar o terminal",
+      "nextTab": "Terminal seguinte",
+      "previousTab": "Terminal anterior",
+      "copy": "Copiar a selección",
+      "paste": "Pegar (pregunta antes se ten varias liñas)",
+      "find": "Buscar no terminal",
+      "move": "Mover a selección",
+      "open": "Abrir o cartafol",
+      "up": "Cartafol superior",
+      "rename": "Renomear",
+      "transfer": "Transferir ao outro panel",
+      "newFolder": "Novo cartafol",
+      "delete": "Eliminar (pregunta antes)",
+      "selectAll": "Seleccionar todo"
+    },
+    "terminalNote": "Dentro dun terminal, os atallos con Ctrl só van ao servidor (Ctrl+C, Ctrl+L…); os da aplicación usan Ctrl+Maiús."
+  },
+  "about": {
+    "title": "Acerca de WorkShell",
+    "version": "Versión",
+    "author": "Autor",
+    "license": "Licenza",
+    "licenseName": "Licenza Pública Xeral de GNU, versión 3 ou posterior",
+    "data": "Os teus datos",
+    "dataLink": "Localización, copia de seguranza e exportación en Axustes"
+  },
+  "components": {
+    "title": "Compoñentes de terceiros",
+    "summary": "{{rust}} paquetes de Rust e {{npm}} de JavaScript, cada un coa súa licenza.",
+    "filter": "Filtrar por nome ou licenza",
+    "name": "Compoñente",
+    "version": "Versión",
+    "license": "Licenza"
+  }
+}

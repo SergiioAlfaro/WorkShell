@@ -1,0 +1,198 @@
+# Continuous integration (TESTING_STRATEGY §4) for
+# https://github.com/SergiioAlfaro/WorkShell. Actions are pinned to commit SHAs.
+# Results of the first runs on GitHub have not been verified yet.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  checks:
+    name: Lint and tests
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: System packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev build-essential pkg-config librsvg2-dev libssl-dev
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master, 2026-12
+        with:
+          toolchain: stable
+          components: clippy, rustfmt
+      - uses: Swatinem/rust-cache@2201cc584a476d1b508be977bbe4b7d1c7a52e9c # v2.9.3
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Frontend build (needed by tauri::generate_context)
+        run: npm run build
+      - run: cargo fmt --all --check
+      - run: cargo clippy --workspace --all-targets -- -D warnings
+      - run: cargo test --workspace
+      - name: Generated TypeScript bindings are up to date
+        run: git diff --exit-code src/shared/ipc/bindings
+      - run: npm run lint
+      - run: npm test
+      # Phase 7: colour tokens meet WCAG 2.1 AA in both themes (ADR-45).
+      - run: npm run contrast
+      - name: Third-party licence list is up to date (RF-CFG-09)
+        run: npm run licenses && git diff --exit-code src/generated/third-party.json
+
+  audit:
+    name: Dependency audit
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master, 2026-12
+        with:
+          toolchain: stable
+      - run: cargo install cargo-audit cargo-deny --locked
+      - run: cargo audit
+      - run: cargo deny check
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - run: npm ci && npm audit --audit-level=high
+
+  package:
+    name: .deb (built on Debian 12, ADR-16)
+    needs: checks
+    runs-on: ubuntu-24.04
+    container: debian:12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Toolchain
+        run: |
+          apt-get update
+          apt-get install -y curl ca-certificates build-essential pkg-config perl \
+            libwebkit2gtk-4.1-dev librsvg2-dev libssl-dev file lintian desktop-file-utils
+          curl -fsSL https://deb.nodesource.com/setup_22.x | bash -
+          apt-get install -y nodejs
+          curl -fsSL https://sh.rustup.rs | sh -s -- -y --profile minimal
+      - name: Build
+        run: |
+          . "$HOME/.cargo/env"
+          npm ci
+          # copyright, changelog, manual page, licences and guides; fails on lintian errors
+          scripts/build-deb.sh
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: deb
+          path: target/release/bundle/deb/*.deb
+
+  install-test:
+    name: Install on ${{ matrix.image }}
+    needs: package
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        image: ["debian:13", "ubuntu:24.04", "ubuntu:26.04"]
+    container: ${{ matrix.image }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: deb
+      - run: sh scripts/install-test.sh ./workshell_*_amd64.deb
+
+  e2e:
+    name: End-to-end (WebDriver)
+    needs: checks
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev build-essential pkg-config librsvg2-dev libssl-dev webkit2gtk-driver xvfb
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master, 2026-12
+        with:
+          toolchain: stable
+      - uses: Swatinem/rust-cache@2201cc584a476d1b508be977bbe4b7d1c7a52e9c # v2.9.3
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: cargo install tauri-driver --locked
+      - run: npx tauri build --no-bundle
+      - run: xvfb-run -a node e2e/smoke.mjs target/release/workshell
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: e2e-screenshots
+          path: e2e/screenshots
+
+  ssh-integration:
+    name: SSH integration (OpenSSH containers)
+    needs: checks
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev build-essential pkg-config librsvg2-dev libssl-dev openssh-client webkit2gtk-driver xvfb
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master, 2026-12
+        with:
+          toolchain: stable
+      - uses: Swatinem/rust-cache@2201cc584a476d1b508be977bbe4b7d1c7a52e9c # v2.9.3
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci && npm run build
+      - run: scripts/test-servers.sh up
+      - run: SSHM_TEST_SSH=1 cargo test --workspace
+      - run: SSHM_TEST_SSH=1 cargo test --release -p sshm-ssh --test openssh -- --ignored --test-threads=1 --nocapture
+      - run: SSHM_TEST_SSH=1 cargo test --release -p sshm-transfer --test sftp -- --ignored --nocapture
+      - run: SSHM_TEST_SSH=1 SSHM_TEST_DOCKER=1 cargo test -p workshell tests_phase5b -- --test-threads=1
+      - run: SSHM_TEST_SSH=1 SSHM_TEST_DOCKER=1 cargo test -p workshell tests_phase6 -- --test-threads=1
+      - run: SSHM_TEST_SSH=1 SSHM_TEST_DOCKER=1 cargo test -p sshm-monitor --test servers -- --test-threads=1 --nocapture
+      - run: cargo install tauri-driver --locked && npx tauri build --no-bundle
+      - run: xvfb-run -a node e2e/connections.mjs target/release/workshell
+      - run: xvfb-run -a -s '-screen 0 1600x1000x24' node e2e/terminal.mjs target/release/workshell
+      - run: xvfb-run -a -s '-screen 0 1600x1000x24' node e2e/transfer.mjs target/release/workshell
+      - run: xvfb-run -a -s '-screen 0 1600x1000x24' node e2e/transfer5b.mjs target/release/workshell
+      # Phase 6: the lab server loses df; the monitor must pause (0 exec
+      # requests logged by the servers while the view is hidden or locked).
+      - run: scripts/e2e-monitor-prepare.sh break
+      - run: SSHM_E2E_SHOTS=e2e/screenshots xvfb-run -a -s '-screen 0 1600x1000x24' node e2e/monitor_history.mjs target/release/workshell
+      - run: scripts/e2e-monitor-prepare.sh count e2e/screenshots/p6-pause-windows.json
+      - if: always()
+        run: scripts/e2e-monitor-prepare.sh restore
+      # Phase 7: axe on every screen in both themes, keyboard focus, settings and
+      # Dashboard persistence, backup/export, Basque and French at 1024×640.
+      - run: SSHM_E2E_SHOTS=e2e/screenshots xvfb-run -a -s '-screen 0 1600x1000x24' node e2e/phase7.mjs target/release/workshell
+      # Phase 8: probes from inside the WebView (capabilities, CSP, lock).
+      - run: xvfb-run -a node e2e/security.mjs target/release/workshell
+      # Phase 8: the same application as a Wayland client (headless Weston).
+      - run: sudo apt-get install -y weston xwayland
+      - run: scripts/wayland-run.sh node e2e/smoke.mjs target/release/workshell
+      - run: scripts/wayland-run.sh node e2e/terminal.mjs target/release/workshell
+      - run: scripts/wayland-run.sh node e2e/transfer.mjs target/release/workshell
+
+  # SCP parser fuzzing (ADR-38): 10 minutes per run; 1 hour before releases.
+  fuzz-scp:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master, 2026-12
+        with:
+          toolchain: nightly
+      - run: cargo install cargo-fuzz --locked
+      - run: cargo fuzz run scp_receive -- -max_total_time=600 -max_len=4096
+        working-directory: crates/sshm-transfer/fuzz
+      - run: cargo fuzz run scp_header -- -max_total_time=300 -max_len=512
+        working-directory: crates/sshm-transfer/fuzz
+      # Monitor output parsers (ADR-40).
+      - run: cargo fuzz run probe_output -- -max_total_time=600 -max_len=4096
+        working-directory: crates/sshm-monitor/fuzz

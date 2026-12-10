@@ -1,0 +1,38 @@
+{
+  "_comment": "Shared by the backend (src-tauri/src/services/bulk.rs, include_str!) and the UI (src/features/bulk/rules.ts). A command is lowercased, the characters ; | & ( ) ` ' \" \\n \\r \\t become spaces, whitespace is collapsed and a space is added at both ends; a rule matches when it is a substring of that text. Warnings only: they never block a command, they ask for a stronger confirmation (destructive, privileged) or keep it out of the command history (secret).",
+  "destructive": [
+    " rm ", "/rm ", " rmdir ", " shred ", " unlink ", " mkfs", " dd ", " wipefs ", " fdisk ", " sfdisk ", " parted ", " mkswap ",
+    " shutdown", " reboot", " poweroff", " halt ", " init 0", " init 6", " telinit ",
+    " systemctl stop ", " systemctl disable ", " systemctl mask ", " systemctl kill ", " systemctl reboot", " systemctl poweroff", " systemctl halt",
+    " service stop", " kill ", " killall ", " pkill ",
+    " userdel ", " groupdel ", " deluser ", " passwd ", " usermod ", " chpasswd ",
+    " chmod -r", " chown -r", " chgrp -r", " truncate ", " find . -delete", " -delete ",
+    " iptables -f", " iptables --flush", " nft flush", " ufw disable", " ufw reset",
+    " apt remove", " apt purge", " apt-get remove", " apt-get purge", " apt autoremove", " apt-get autoremove", " dnf remove", " yum remove", " zypper remove", " pacman -r",
+    " git reset --hard", " git clean ", " docker rm", " docker system prune", " docker volume rm", " crontab -r",
+    "> /dev/sd", "> /dev/nvme", "> /etc/", ":(){", " mv / ", " > /", " drop database", " drop table", " truncate table"
+  ],
+  "privileged": [" sudo ", "/sudo ", " su ", " su - ", " doas ", " pkexec ", " run0 "],
+  "secret": [
+    "password", "passwd=", "pass=", "pwd=", "token", "secret", "api_key", "apikey", "api-key", "authorization:", "bearer ",
+    " sshpass ", " --pass", "private_key", "begin openssh", "begin rsa", "aws_access", "aws_secret"
+  ],
+  "cases": [
+    { "command": "uptime", "destructive": false, "privileged": false, "secret": false },
+    { "command": "df -h && free -m", "destructive": false, "privileged": false, "secret": false },
+    { "command": "mkdir -p /tmp/x", "destructive": false, "privileged": false, "secret": false },
+    { "command": "rm -rf /tmp/old", "destructive": true, "privileged": false, "secret": false },
+    { "command": "ls;rm x", "destructive": true, "privileged": false, "secret": false },
+    { "command": "/bin/rm -f x", "destructive": true, "privileged": false, "secret": false },
+    { "command": "sudo systemctl restart nginx", "destructive": false, "privileged": true, "secret": false },
+    { "command": "sudo reboot", "destructive": true, "privileged": true, "secret": false },
+    { "command": "mkfs.ext4 /dev/sdb1", "destructive": true, "privileged": false, "secret": false },
+    { "command": "echo x > /dev/sda", "destructive": true, "privileged": false, "secret": false },
+    { "command": "SYSTEMCTL STOP sshd", "destructive": true, "privileged": false, "secret": false },
+    { "command": "mysql -u root --password=Hunter2 -e 'show databases'", "destructive": false, "privileged": false, "secret": true },
+    { "command": "curl -H 'Authorization: Bearer abc' https://x", "destructive": false, "privileged": false, "secret": true },
+    { "command": "export API_TOKEN=abc", "destructive": false, "privileged": false, "secret": true },
+    { "command": "cat /etc/os-release", "destructive": false, "privileged": false, "secret": false },
+    { "command": "su - postgres -c 'psql -c \"drop database x\"'", "destructive": true, "privileged": true, "secret": false }
+  ]
+}

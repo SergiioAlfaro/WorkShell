@@ -1,0 +1,104 @@
+{
+  "tabs": {
+    "label": "Histórico",
+    "activity": "Atividade",
+    "commands": "Comandos"
+  },
+  "filters": {
+    "search": "Procurar",
+    "searchPlaceholder": "Servidor, caminho, nome de ficheiro, código de erro…",
+    "server": "Servidor",
+    "allServers": "Todos os servidores",
+    "outcome": "Resultado",
+    "allOutcomes": "Todos os resultados",
+    "from": "De",
+    "to": "Até",
+    "categories": "Categorias",
+    "reset": "Limpar filtros"
+  },
+  "categories": {
+    "connection": "Ligação",
+    "authentication": "Autenticação",
+    "host_key": "Chave do anfitrião",
+    "transfer": "Transferência",
+    "file_operation": "Operação com ficheiros",
+    "security": "Segurança",
+    "application": "Aplicação",
+    "error": "Erro",
+    "bulk_operation": "Operação em massa"
+  },
+  "outcomes": {
+    "success": "Sucesso",
+    "failure": "Falha",
+    "cancelled": "Cancelado"
+  },
+  "severities": {
+    "info": "Informação",
+    "warning": "Aviso",
+    "error": "Erro"
+  },
+  "columns": {
+    "date": "Data",
+    "category": "Categoria",
+    "action": "Evento",
+    "server": "Servidor",
+    "outcome": "Resultado",
+    "duration": "Duração"
+  },
+  "ms": "{{value}} ms",
+  "total_one": "{{count}} evento",
+  "total_other": "{{count}} eventos",
+  "loading": "A carregar…",
+  "empty": "Ainda não foi registado nada.",
+  "emptyFiltered": "Nada corresponde a estes filtros.",
+  "detail": {
+    "title": "Detalhes do evento",
+    "date": "Data",
+    "severity": "Gravidade",
+    "session": "Sessão",
+    "transfer": "Transferência",
+    "details": "Detalhes"
+  },
+  "export": {
+    "button": "Exportar",
+    "title": "Exportar histórico",
+    "description": "Os eventos que correspondem aos filtros atuais são guardados no ficheiro que escolher.",
+    "format": "Formato",
+    "csv": "CSV (folhas de cálculo)",
+    "json": "JSON",
+    "run": "Escolher ficheiro e exportar",
+    "secrets": "Palavras-passe, chaves e outros segredos nunca fazem parte do histórico, e a exportação omite qualquer campo que os possa conter.",
+    "includeCommands_one": "Incluir também o histórico de comandos ({{count}} linha)",
+    "includeCommands_other": "Incluir também o histórico de comandos ({{count}} linhas)",
+    "includeCommandsHint": "Os comandos escritos podem revelar informação sensível. Só são exportados se marcar esta caixa.",
+    "done_one": "{{count}} evento exportado",
+    "done_other": "{{count}} eventos exportados",
+    "doneCommands": "{{path}} (com {{count}} linhas de comandos)"
+  },
+  "clear": {
+    "button": "Limpar",
+    "title": "Limpar histórico",
+    "description": "Os eventos eliminados não podem ser recuperados. Fica registo da limpeza.",
+    "older": "Eventos anteriores a",
+    "olderDate": "Data",
+    "server": "Todos os eventos de {{server}}",
+    "serverHint": "Todos os eventos de um servidor (escolha-o primeiro no filtro Servidor)",
+    "all": "Todo o histórico de atividade",
+    "run": "Eliminar",
+    "done_one": "{{count}} evento eliminado",
+    "done_other": "{{count}} eventos eliminados"
+  },
+  "commands": {
+    "on": "O histórico de comandos está ativado: as linhas que escreve nos terminais são guardadas, cifradas.",
+    "off": "O histórico de comandos está desativado (predefinição): nada é guardado.",
+    "settings": "Alterar nas definições",
+    "approximate": "Aproximado: reconstruído a partir do que foi escrito e mostrado, não do que a shell executou. Nada é guardado em editores ou programas em ecrã inteiro nem quando a entrada está oculta (palavras-passe).",
+    "empty": "Nenhum comando guardado.",
+    "clear": "Eliminar histórico de comandos",
+    "clearTitle": "Eliminar o histórico de comandos?",
+    "clearDescription_one": "Será eliminada {{count}} linha. Não é possível anular.",
+    "clearDescription_other": "Serão eliminadas {{count}} linhas. Não é possível anular.",
+    "cleared_one": "{{count}} linha eliminada",
+    "cleared_other": "{{count}} linhas eliminadas"
+  }
+}

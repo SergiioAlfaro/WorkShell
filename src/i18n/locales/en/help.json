@@ -1,0 +1,59 @@
+{
+  "start": {
+    "title": "First steps",
+    "connect": "Add a server in Connections (or import your ~/.ssh/config) and connect: the first time, check the server's fingerprint before accepting it.",
+    "terminal": "Open a terminal from the connection. The tab always shows which server it is on.",
+    "transfer": "In File transfer, choose the server and move files between the two panels with the buttons, F5 or by dragging.",
+    "monitor": "Remote Monitor shows CPU, memory and disks of the servers you are connected to, without installing anything on them.",
+    "lock": "Lock the application with Ctrl+L when you step away; your sessions stay open."
+  },
+  "shortcuts": {
+    "title": "Keyboard shortcuts",
+    "areas": {
+      "global": "Everywhere",
+      "terminal": "Terminal",
+      "files": "File panels"
+    },
+    "actions": {
+      "sections": "Go to a section (in the order of the sidebar)",
+      "lock": "Lock",
+      "lockAnywhere": "Lock, also from a terminal",
+      "sidebar": "Collapse or expand the sidebar",
+      "settings": "Settings",
+      "help": "This help",
+      "newTab": "New terminal on the same server",
+      "closeTab": "Close terminal",
+      "nextTab": "Next terminal",
+      "previousTab": "Previous terminal",
+      "copy": "Copy selection",
+      "paste": "Paste (asks first if it has several lines)",
+      "find": "Search in the terminal",
+      "move": "Move the selection",
+      "open": "Open folder",
+      "up": "Parent folder",
+      "rename": "Rename",
+      "transfer": "Transfer to the other panel",
+      "newFolder": "New folder",
+      "delete": "Delete (asks first)",
+      "selectAll": "Select all"
+    },
+    "terminalNote": "Inside a terminal, plain Ctrl shortcuts go to the server (Ctrl+C, Ctrl+L…); the application's own use Ctrl+Shift."
+  },
+  "about": {
+    "title": "About WorkShell",
+    "version": "Version",
+    "author": "Author",
+    "license": "Licence",
+    "licenseName": "GNU General Public License, version 3 or later",
+    "data": "Your data",
+    "dataLink": "Location, backup and export in Settings"
+  },
+  "components": {
+    "title": "Third-party components",
+    "summary": "{{rust}} Rust crates and {{npm}} JavaScript packages, each under its own licence.",
+    "filter": "Filter by name or licence",
+    "name": "Component",
+    "version": "Version",
+    "license": "Licence"
+  }
+}

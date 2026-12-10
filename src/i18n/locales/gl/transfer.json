@@ -1,0 +1,149 @@
+{
+  "local": "Local",
+  "remote": "Remoto",
+  "panel": {
+    "back": "Atrás",
+    "forward": "Adiante",
+    "up": "Cartafol superior",
+    "home": "Cartafol persoal",
+    "refresh": "Actualizar (F5)",
+    "path": "Ruta",
+    "newFolder": "Novo cartafol (F7)",
+    "rename": "Renomear (F2)",
+    "delete": "Eliminar (Supr)",
+    "showHidden": "Mostrar os ficheiros ocultos",
+    "empty": "Este cartafol está baleiro",
+    "loading": "Cargando…",
+    "items_one": "{{count}} elemento",
+    "items_other": "{{count}} elementos",
+    "selected_one": "{{count}} seleccionado",
+    "selected_other": "{{count}} seleccionados",
+    "lossyName": "Este nome non é UTF-8 válido e non se pode usar aquí"
+  },
+  "columns": {
+    "name": "Nome",
+    "size": "Tamaño",
+    "modified": "Modificado",
+    "sortedAsc": ", orde ascendente",
+    "sortedDesc": ", orde descendente"
+  },
+  "server": {
+    "choose": "Escolle un servidor",
+    "placeholder": "Selecciona un servidor…",
+    "connecting": "Conectando…",
+    "disconnect": "Pechar o panel remoto",
+    "noServer": "Escolle un servidor para explorar os seus ficheiros.",
+    "sftpUnavailable": "Este servidor non ofrece SFTP: úsase o modo só SCP, sen exploración.",
+    "lost": "Perdeuse a conexión co servidor.",
+    "reconnect": "Conectar de novo",
+    "scpMode": "Modo só SCP",
+    "scpModeBody": "Este servidor non ten SFTP, ou a conexión está configurada con SCP: non se poden listar cartafoles. Sube a un cartafol que indiques ou descarga rutas que coñezas.",
+    "destination": "Cartafol de destino da subida",
+    "downloadPaths": "Rutas para descargar (unha por liña)",
+    "downloadPathsHint": "Rutas absolutas no servidor, p. ex. /var/log/syslog"
+  },
+  "actions": {
+    "upload": "Subir",
+    "download": "Descargar",
+    "uploadTo": "Subir a {{server}}",
+    "downloadFrom": "Descargar de {{server}}"
+  },
+  "dialogs": {
+    "newFolder": "Novo cartafol",
+    "folderName": "Nome do cartafol",
+    "rename": "Renomear",
+    "newName": "Novo nome",
+    "create": "Crear",
+    "save": "Renomear",
+    "deleteLocal": "Enviar ao lixo?",
+    "deleteLocalBody_one": "Enviarase {{count}} elemento ao lixo.",
+    "deleteLocalBody_other": "Enviaranse {{count}} elementos ao lixo.",
+    "deleteRemote": "Eliminar en {{server}}?",
+    "deleteRemoteBody_one": "Eliminarase definitivamente {{count}} elemento do servidor, con todo o contido dos cartafoles.",
+    "deleteRemoteBody_other": "Eliminaranse definitivamente {{count}} elementos do servidor, con todo o contido dos cartafoles.",
+    "typeName": "Este servidor pertence a un grupo sensible. Escribe o seu nome ({{name}}) para confirmar:",
+    "delete": "Eliminar",
+    "moveToTrash": "Enviar ao lixo",
+    "trashUnavailable": "O lixo non está dispoñible",
+    "trashUnavailableBody": "Estes elementos non se poden enviar ao lixo. Eliminalos definitivamente? Non se pode desfacer.",
+    "deletePermanently": "Eliminar definitivamente",
+    "andMore": "…e {{count}} máis"
+  },
+  "queue": {
+    "title": "Transferencias",
+    "empty": "Aínda non hai transferencias. Selecciona ficheiros e usa Subir ou Descargar, ou arrástraos ao outro panel.",
+    "cancel": "Cancelar",
+    "cancelAll": "Cancelar todas",
+    "retry": "Reintentar as fallidas",
+    "details": "Detalles",
+    "dismiss": "Quitar da lista",
+    "clearFinished": "Quitar as rematadas",
+    "to": "a",
+    "from": "desde",
+    "files": "{{done}} / {{total}} ficheiros",
+    "speed": "{{speed}}/s",
+    "eta": "quedan {{time}}",
+    "more_one": "+{{count}} máis",
+    "more_other": "+{{count}} máis",
+    "state": {
+      "queued": "Na cola",
+      "running": "En curso",
+      "waiting_conflict": "Agardando a túa decisión",
+      "completed": "Completada",
+      "partial": "Completada parcialmente",
+      "failed": "Fallida",
+      "cancelled": "Cancelada",
+      "retrying": "Conexión perdida: reintentando",
+      "interrupted": "Interrompida (pechouse a aplicación)"
+    },
+    "summary": "{{done}} feitos · {{skipped}} omitidos · {{excluded}} excluídos · {{failed}} fallidos",
+    "attempt": "intento {{attempt}} de {{max}}",
+    "retryIn": "seguinte intento en {{s}} s",
+    "resume": "Retomar",
+    "protocol": {
+      "sftp": "SFTP",
+      "scp": "SCP"
+    },
+    "unknownTotal": "{{done}} transferidos"
+  },
+  "conflict": {
+    "title": "«{{name}}» xa existe",
+    "body": "O destino en {{server}} xa ten un elemento con este nome. Non se substitúe nada sen a túa decisión.",
+    "source": "O que se transfire",
+    "existing": "O que xa está no destino",
+    "folder": "Cartafol",
+    "overwrite": "Substituír",
+    "skip": "Omitir",
+    "rename": "Conservar os dous (como «{{name}}»)",
+    "cancelTransfer": "Cancelar a transferencia",
+    "applyAll_one": "Aplicar tamén ao seguinte conflito",
+    "applyAll_other": "Aplicar tamén aos seguintes {{count}} conflitos",
+    "kindMismatch": "Un é un ficheiro e o outro un cartafol: non se pode substituír."
+  },
+  "results": {
+    "title": "Detalles da transferencia",
+    "status": {
+      "done": "Feito",
+      "skipped": "Omitido",
+      "excluded": "Non transferido",
+      "failed": "Fallido",
+      "cancelled": "Cancelado"
+    },
+    "reason": {
+      "symlink": "Ligazón simbólica (non se segue)",
+      "special": "Ficheiro especial",
+      "non_utf8": "O nome non é UTF-8 válido",
+      "kind_mismatch": "Ficheiro e cartafol co mesmo nome",
+      "scp_newline": "Nome cun salto de liña (non é posible con SCP)"
+    },
+    "none": "Non hai nada que mostrar.",
+    "onlyProblems": "Só os problemas",
+    "copyReport": "Copiar o informe",
+    "copied": "Informe copiado"
+  },
+  "toast": {
+    "done": "Transferencia completada",
+    "partial": "A transferencia rematou con problemas",
+    "failed": "A transferencia fallou"
+  }
+}

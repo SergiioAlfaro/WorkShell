@@ -1,0 +1,149 @@
+{
+  "local": "Lokala",
+  "remote": "Urrunekoa",
+  "panel": {
+    "back": "Atzera",
+    "forward": "Aurrera",
+    "up": "Goiko karpeta",
+    "home": "Karpeta pertsonala",
+    "refresh": "Freskatu (F5)",
+    "path": "Bide-izena",
+    "newFolder": "Karpeta berria (F7)",
+    "rename": "Aldatu izena (F2)",
+    "delete": "Ezabatu (Supr)",
+    "showHidden": "Erakutsi ezkutuko fitxategiak",
+    "empty": "Karpeta hau hutsik dago",
+    "loading": "Kargatzen…",
+    "items_one": "Elementu {{count}}",
+    "items_other": "{{count}} elementu",
+    "selected_one": "{{count}} hautatuta",
+    "selected_other": "{{count}} hautatuta",
+    "lossyName": "Izen hau ez da baliozko UTF-8 eta ezin da hemen erabili"
+  },
+  "columns": {
+    "name": "Izena",
+    "size": "Tamaina",
+    "modified": "Aldatua",
+    "sortedAsc": ", goranzko ordena",
+    "sortedDesc": ", beheranzko ordena"
+  },
+  "server": {
+    "choose": "Aukeratu zerbitzari bat",
+    "placeholder": "Hautatu zerbitzari bat…",
+    "connecting": "Konektatzen…",
+    "disconnect": "Itxi urruneko panela",
+    "noServer": "Aukeratu zerbitzari bat haren fitxategiak arakatzeko.",
+    "sftpUnavailable": "Zerbitzari honek ez du SFTP eskaintzen: SCP soileko modua erabiltzen da, arakatu gabe.",
+    "lost": "Zerbitzariarekiko konexioa galdu da.",
+    "reconnect": "Konektatu berriro",
+    "scpMode": "SCP soileko modua",
+    "scpModeBody": "Zerbitzari honek ez du SFTPrik, edo konexioa SCPrekin konfiguratuta dago: ezin dira karpetak zerrendatu. Igo adierazten duzun karpeta batera, edo deskargatu ezagutzen dituzun bide-izenak.",
+    "destination": "Igoeraren helburu-karpeta",
+    "downloadPaths": "Deskargatzeko bide-izenak (bat lerro bakoitzeko)",
+    "downloadPathsHint": "Zerbitzariko bide-izen absolutuak, adib. /var/log/syslog"
+  },
+  "actions": {
+    "upload": "Igo",
+    "download": "Deskargatu",
+    "uploadTo": "Igo hona: {{server}}",
+    "downloadFrom": "Deskargatu hemendik: {{server}}"
+  },
+  "dialogs": {
+    "newFolder": "Karpeta berria",
+    "folderName": "Karpetaren izena",
+    "rename": "Aldatu izena",
+    "newName": "Izen berria",
+    "create": "Sortu",
+    "save": "Aldatu izena",
+    "deleteLocal": "Zakarrontzira bota?",
+    "deleteLocalBody_one": "Elementu {{count}} zakarrontzira botako da.",
+    "deleteLocalBody_other": "{{count}} elementu zakarrontzira botako dira.",
+    "deleteRemote": "Ezabatu zerbitzarian ({{server}})?",
+    "deleteRemoteBody_one": "Elementu {{count}} behin betiko ezabatuko da zerbitzarian, karpeten barruko guztiarekin.",
+    "deleteRemoteBody_other": "{{count}} elementu behin betiko ezabatuko dira zerbitzarian, karpeten barruko guztiarekin.",
+    "typeName": "Zerbitzari hau talde sentikor batekoa da. Idatzi haren izena ({{name}}) berresteko:",
+    "delete": "Ezabatu",
+    "moveToTrash": "Bota zakarrontzira",
+    "trashUnavailable": "Zakarrontzia ez dago erabilgarri",
+    "trashUnavailableBody": "Elementu hauek ezin dira zakarrontzira bota. Behin betiko ezabatu? Ezin da desegin.",
+    "deletePermanently": "Ezabatu behin betiko",
+    "andMore": "…eta {{count}} gehiago"
+  },
+  "queue": {
+    "title": "Transferentziak",
+    "empty": "Oraindik ez dago transferentziarik. Hautatu fitxategiak eta erabili Igo edo Deskargatu, edo arrastatu beste panelera.",
+    "cancel": "Utzi",
+    "cancelAll": "Utzi denak",
+    "retry": "Saiatu berriro huts egindakoak",
+    "details": "Xehetasunak",
+    "dismiss": "Kendu zerrendatik",
+    "clearFinished": "Kendu amaitutakoak",
+    "to": "hona:",
+    "from": "hemendik:",
+    "files": "{{done}} / {{total}} fitxategi",
+    "speed": "{{speed}}/s",
+    "eta": "{{time}} falta",
+    "more_one": "+{{count}} gehiago",
+    "more_other": "+{{count}} gehiago",
+    "state": {
+      "queued": "Ilaran",
+      "running": "Abian",
+      "waiting_conflict": "Zure erabakiaren zain",
+      "completed": "Osatuta",
+      "partial": "Partzialki osatuta",
+      "failed": "Huts egin du",
+      "cancelled": "Bertan behera utzita",
+      "retrying": "Konexioa galdu da: berriro saiatzen",
+      "interrupted": "Etenda (aplikazioa itxi zen)"
+    },
+    "summary": "{{done}} eginda · {{skipped}} saltatuta · {{excluded}} baztertuta · {{failed}} huts",
+    "attempt": "{{attempt}}/{{max}} saiakera",
+    "retryIn": "hurrengo saiakera {{s}} s barru",
+    "resume": "Berrekin",
+    "protocol": {
+      "sftp": "SFTP",
+      "scp": "SCP"
+    },
+    "unknownTotal": "{{done}} transferituta"
+  },
+  "conflict": {
+    "title": "«{{name}}» badago dagoeneko",
+    "body": "Helburuak ({{server}}) badu izen hori duen elementu bat. Ez da ezer ordezten zure erabakirik gabe.",
+    "source": "Transferitzen ari dena",
+    "existing": "Helburuan dagoeneko dagoena",
+    "folder": "Karpeta",
+    "overwrite": "Ordeztu",
+    "skip": "Saltatu",
+    "rename": "Gorde biak (honela: «{{name}}»)",
+    "cancelTransfer": "Utzi transferentzia",
+    "applyAll_one": "Aplikatu hurrengo gatazkari ere",
+    "applyAll_other": "Aplikatu hurrengo {{count}} gatazkei ere",
+    "kindMismatch": "Bata fitxategia da eta bestea karpeta: ezin da ordeztu."
+  },
+  "results": {
+    "title": "Transferentziaren xehetasunak",
+    "status": {
+      "done": "Eginda",
+      "skipped": "Saltatuta",
+      "excluded": "Transferitu gabe",
+      "failed": "Huts egin du",
+      "cancelled": "Bertan behera utzita"
+    },
+    "reason": {
+      "symlink": "Esteka sinbolikoa (ez da jarraitzen)",
+      "special": "Fitxategi berezia",
+      "non_utf8": "Izena ez da baliozko UTF-8",
+      "kind_mismatch": "Izen bereko fitxategia eta karpeta",
+      "scp_newline": "Lerro-jauzia duen izena (ezin da SCPrekin)"
+    },
+    "none": "Ez dago erakusteko ezer.",
+    "onlyProblems": "Arazoak soilik",
+    "copyReport": "Kopiatu txostena",
+    "copied": "Txostena kopiatuta"
+  },
+  "toast": {
+    "done": "Transferentzia osatu da",
+    "partial": "Transferentzia arazoekin amaitu da",
+    "failed": "Transferentziak huts egin du"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "empty": {
+    "title": "Nenhum terminal aberto",
+    "body": "Abra um terminal a partir de uma ligação para começar a trabalhar num servidor.",
+    "goConnections": "Ir para Ligações"
+  },
+  "tabs": {
+    "label": "Separadores de terminal",
+    "new": "Novo terminal neste servidor",
+    "close": "Fechar terminal",
+    "rename": "Mudar o nome do separador",
+    "renameHint": "Vazio: usar o nome do servidor"
+  },
+  "status": {
+    "connecting": "a ligar",
+    "running": "ligado",
+    "exited": "terminado",
+    "disconnected": "desligado",
+    "failed": "falhou"
+  },
+  "bar": {
+    "disconnected": "Desligado",
+    "exited": "A shell terminou",
+    "exitedCode": "A shell terminou (código de saída {{code}})",
+    "failed": "Não foi possível abrir o terminal",
+    "reconnect": "Voltar a ligar",
+    "reopen": "Reabrir",
+    "close": "Fechar separador"
+  },
+  "reconnected": "religado",
+  "sensitive": "Sensível",
+  "menu": {
+    "label": "Menu do terminal",
+    "copy": "Copiar",
+    "paste": "Colar",
+    "selectAll": "Selecionar tudo",
+    "find": "Procurar",
+    "clear": "Limpar o histórico de deslocamento",
+    "files": "Ficheiros deste servidor"
+  },
+  "search": {
+    "placeholder": "Procurar no terminal",
+    "next": "Resultado seguinte",
+    "previous": "Resultado anterior",
+    "close": "Fechar pesquisa",
+    "none": "Sem resultados"
+  },
+  "paste": {
+    "title_one": "Colar {{count}} linha?",
+    "target": "O texto será enviado para:",
+    "warning": "Cada linha pode ser executada como um comando no servidor.",
+    "confirm": "Colar",
+    "chars_one": "{{count}} carácter",
+    "chars_other": "{{count}} caracteres",
+    "truncated": "Pré-visualização abreviada; será colado todo o texto.",
+    "title_other": "Colar {{count}} linhas?"
+  },
+  "link": {
+    "title": "Abrir a ligação?",
+    "body": "A saída do terminal contém esta ligação. Será aberta no seu navegador web.",
+    "confirm": "Abrir no navegador",
+    "notAllowed": "Só é possível abrir ligações http e https."
+  },
+  "toast": {
+    "inputBusy": "O servidor não está a ler a entrada",
+    "copyFailed": "Não foi possível copiar",
+    "pasteFailed": "Não foi possível ler a área de transferência",
+    "openFailed": "Não foi possível abrir o terminal"
+  }
+}

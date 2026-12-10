@@ -1,0 +1,63 @@
+{
+  "every_one": "Aggiornato ogni secondo",
+  "every_other": "Aggiornato ogni {{count}} secondi",
+  "paused": "In pausa mentre la finestra è nascosta",
+  "add": "Monitora un altro server",
+  "choose": "Connetti un server…",
+  "allWatched": "Tutti i server sono connessi",
+  "connecting": "Connessione…",
+  "connectFailed": "Impossibile connettersi",
+  "empty": "Connettiti a un server per vederne processore, memoria, dischi e tempo di attività. Sul server non viene installato nulla: si leggono solo file e comandi standard.",
+  "waiting": "In attesa della prima lettura…",
+  "updated_one": "Aggiornato {{count}} secondo fa",
+  "updated_other": "Aggiornato {{count}} secondi fa",
+  "old_one": "Dati di {{count}} secondo fa",
+  "old_other": "Dati di {{count}} secondi fa",
+  "ended": "Sessione chiusa",
+  "probeFailed": "L'ultima lettura non è riuscita; i valori mostrati sono più vecchi.",
+  "calculating": "Calcolo… (servono due letture)",
+  "unavailable": "Non disponibile",
+  "cpu": {
+    "title": "Processore",
+    "percent": "{{value}}%",
+    "cores_one": "{{count}} core",
+    "cores_other": "{{count}} core",
+    "chart": "Uso del processore negli ultimi 5 minuti"
+  },
+  "memory": {
+    "title": "Memoria",
+    "used": "{{used}} usati su {{total}}",
+    "available": "{{value}} disponibili",
+    "swap": "swap {{used}} su {{total}}"
+  },
+  "disks": {
+    "title": "Archiviazione",
+    "used": "{{used}} su {{total}}",
+    "none": "Nessun file system ordinario",
+    "more_one": "e {{count}} altro",
+    "more_other": "e altri {{count}}"
+  },
+  "uptime": {
+    "title": "Tempo di attività",
+    "dh": "{{d}} g {{h}} h",
+    "hm": "{{h}} h {{m}} min",
+    "m": "{{m}} min"
+  },
+  "load": {
+    "title": "Carico medio",
+    "hint": "1, 5 e 15 minuti"
+  },
+  "system": {
+    "title": "Sistema"
+  },
+  "problem": {
+    "line": "{{source}}: {{problem}}",
+    "file_missing": "non esiste o non è leggibile",
+    "command_missing": "comando non installato",
+    "failed": "non riuscito (codice di uscita {{code}})",
+    "unexpected_output": "output non riconosciuto",
+    "no_output": "nessuna risposta",
+    "notLinux": "Il server usa {{system}}; il monitoraggio supporta solo Linux.",
+    "unsupported": "Il server non ha eseguito la sonda (nessuna shell POSIX)."
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "hostKey": {
+    "title": "Servidor desconegut",
+    "body": "WorkShell no s'ha connectat mai a {{host}} i encara no en pot confirmar la identitat.",
+    "hop": "A través de: {{hop}}",
+    "keyType": "Tipus de clau",
+    "fingerprint": "Empremta",
+    "verify": "Compareu aquesta empremta amb la que mostra el servidor (per exemple amb ssh-keygen -lf /etc/ssh/ssh_host_{{type}}_key.pub). Si són diferents, no continueu.",
+    "otherTypes": "Aquest servidor és conegut amb un altre tipus de clau.",
+    "reject": "Rebutja",
+    "acceptOnce": "Accepta un cop",
+    "acceptSave": "Accepta i recorda",
+    "alsoUser": "Afegeix-la també a ~/.ssh/known_hosts (per a l'ssh del sistema)",
+    "copy": "Copia l'empremta",
+    "copied": "Copiada"
+  },
+  "changed": {
+    "title": "La identitat del servidor HA CANVIAT",
+    "body": "La clau que presenta {{host}} no coincideix amb la desada. WorkShell ha aturat la connexió.",
+    "causes": "Passa quan el servidor s'ha reinstal·lat o se n'han regenerat les claus, però també pot voler dir que algú està interceptant la connexió.",
+    "recorded": "Clau desada",
+    "presented": "Clau presentada ara",
+    "where": "Desada a {{path}}, línia {{line}}",
+    "whatApp": "Si esteu segur que el canvi és legítim, elimineu la clau antiga a Configuració → Seguretat → Hosts coneguts i torneu-vos a connectar.",
+    "whatUser": "La clau antiga és al vostre ~/.ssh/known_hosts. Si el canvi és legítim, elimineu-la amb: ssh-keygen -R \"{{token}}\"",
+    "openKnownHosts": "Obre els hosts coneguts",
+    "close": "Tanca"
+  },
+  "credential": {
+    "passwordTitle": "Contrasenya de {{user}}@{{host}}",
+    "passphraseTitle": "Frase de pas de la clau",
+    "passphraseBody": "La clau {{path}} està protegida amb una frase de pas.",
+    "kbdTitle": "Autenticació de {{user}}@{{host}}",
+    "retry": "L'intent anterior no ha funcionat. Torneu-ho a provar.",
+    "notSaved": "Aquest valor no es desa.",
+    "submit": "Continua",
+    "cancel": "Cancel·la",
+    "via": "Connexió: {{name}}",
+    "hop": "Salt: {{hop}}",
+    "sensitive": "Grup sensible",
+    "passwordField": "Contrasenya",
+    "passphraseField": "Frase de pas"
+  },
+  "toast": {
+    "connected": "Connectat a {{label}}",
+    "failed": "No s'ha pogut connectar a {{label}}",
+    "dropped": "S'ha perdut la connexió amb {{label}}"
+  },
+  "notify": {
+    "dropped": "La sessió ha acabat sense que la tanquéssiu. Obriu WorkShell per tornar-vos a connectar."
+  },
+  "authRetry": {
+    "title": "Tornar a intentar l'accés?",
+    "body_one": "L'accés a {{label}} ha fallat {{count}} vegada en els darrers {{minutes}} minuts.",
+    "body_other": "L'accés a {{label}} ha fallat {{count}} vegades en els darrers {{minutes}} minuts.",
+    "why": "Molts servidors bloquegen una adreça durant una estona després de diversos accessos fallits (fail2ban). Revisa l'usuari, la contrasenya o la clau abans de tornar-ho a provar.",
+    "cancel": "Cancel·la",
+    "confirm": "Torna-ho a provar"
+  }
+}

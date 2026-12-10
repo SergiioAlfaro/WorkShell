@@ -1,0 +1,59 @@
+{
+  "start": {
+    "title": "Primers passos",
+    "connect": "Afegiu un servidor a Connexions (o importeu el vostre ~/.ssh/config) i connecteu-vos: la primera vegada, comproveu l'empremta del servidor abans d'acceptar-la.",
+    "terminal": "Obriu un terminal des de la connexió. La pestanya sempre indica en quin servidor sou.",
+    "transfer": "A Transferència de fitxers, trieu el servidor i moveu fitxers entre els dos taulers amb els botons, F5 o arrossegant.",
+    "monitor": "El monitor remot mostra la CPU, la memòria i els discos dels servidors on esteu connectat, sense instal·lar-hi res.",
+    "lock": "Bloquegeu l'aplicació amb Ctrl+L quan us absenteu; les sessions continuen obertes."
+  },
+  "shortcuts": {
+    "title": "Dreceres de teclat",
+    "areas": {
+      "global": "A tota l'aplicació",
+      "terminal": "Terminal",
+      "files": "Taulers de fitxers"
+    },
+    "actions": {
+      "sections": "Ves a una secció (en l'ordre de la barra lateral)",
+      "lock": "Bloqueja",
+      "lockAnywhere": "Bloqueja, també des d'un terminal",
+      "sidebar": "Plega o desplega la barra lateral",
+      "settings": "Configuració",
+      "help": "Aquesta ajuda",
+      "newTab": "Terminal nou al mateix servidor",
+      "closeTab": "Tanca el terminal",
+      "nextTab": "Terminal següent",
+      "previousTab": "Terminal anterior",
+      "copy": "Copia la selecció",
+      "paste": "Enganxa (pregunta abans si hi ha diverses línies)",
+      "find": "Cerca al terminal",
+      "move": "Mou la selecció",
+      "open": "Obre la carpeta",
+      "up": "Carpeta superior",
+      "rename": "Canvia el nom",
+      "transfer": "Transfereix a l'altre tauler",
+      "newFolder": "Carpeta nova",
+      "delete": "Elimina (pregunta abans)",
+      "selectAll": "Selecciona-ho tot"
+    },
+    "terminalNote": "Dins d'un terminal, les dreceres amb Ctrl sol van al servidor (Ctrl+C, Ctrl+L…); les de l'aplicació fan servir Ctrl+Maj."
+  },
+  "about": {
+    "title": "Quant a WorkShell",
+    "version": "Versió",
+    "author": "Autor",
+    "license": "Llicència",
+    "licenseName": "Llicència Pública General de GNU, versió 3 o posterior",
+    "data": "Les vostres dades",
+    "dataLink": "Ubicació, còpia de seguretat i exportació a la configuració"
+  },
+  "components": {
+    "title": "Components de tercers",
+    "summary": "{{rust}} paquets de Rust i {{npm}} de JavaScript, cadascun amb la seva llicència.",
+    "filter": "Filtra per nom o llicència",
+    "name": "Component",
+    "version": "Versió",
+    "license": "Llicència"
+  }
+}

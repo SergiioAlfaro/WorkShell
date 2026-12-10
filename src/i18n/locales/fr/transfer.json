@@ -1,0 +1,149 @@
+{
+  "local": "Local",
+  "remote": "Distant",
+  "panel": {
+    "back": "Précédent",
+    "forward": "Suivant",
+    "up": "Dossier parent",
+    "home": "Dossier personnel",
+    "refresh": "Actualiser (F5)",
+    "path": "Chemin",
+    "newFolder": "Nouveau dossier (F7)",
+    "rename": "Renommer (F2)",
+    "delete": "Supprimer (Suppr)",
+    "showHidden": "Afficher les fichiers cachés",
+    "empty": "Ce dossier est vide",
+    "loading": "Chargement…",
+    "items_one": "{{count}} élément",
+    "items_other": "{{count}} éléments",
+    "selected_one": "{{count}} sélectionné",
+    "selected_other": "{{count}} sélectionnés",
+    "lossyName": "Ce nom n'est pas en UTF-8 valide et ne peut pas être utilisé ici"
+  },
+  "columns": {
+    "name": "Nom",
+    "size": "Taille",
+    "modified": "Modifié",
+    "sortedAsc": ", tri croissant",
+    "sortedDesc": ", tri décroissant"
+  },
+  "server": {
+    "choose": "Choisir un serveur",
+    "placeholder": "Sélectionnez un serveur…",
+    "connecting": "Connexion…",
+    "disconnect": "Fermer le panneau distant",
+    "noServer": "Choisissez un serveur pour parcourir ses fichiers.",
+    "sftpUnavailable": "Ce serveur ne propose pas SFTP : le mode SCP seul est utilisé, sans navigation.",
+    "lost": "La connexion au serveur a été perdue.",
+    "reconnect": "Se reconnecter",
+    "scpMode": "Mode SCP seul",
+    "scpModeBody": "Ce serveur n'a pas SFTP, ou la connexion est réglée sur SCP : les dossiers ne peuvent pas être listés. Envoyez vers un dossier que vous indiquez, ou téléchargez des chemins que vous connaissez.",
+    "destination": "Dossier de destination de l'envoi",
+    "downloadPaths": "Chemins à télécharger (un par ligne)",
+    "downloadPathsHint": "Chemins absolus sur le serveur, par ex. /var/log/syslog"
+  },
+  "actions": {
+    "upload": "Envoyer",
+    "download": "Télécharger",
+    "uploadTo": "Envoyer vers {{server}}",
+    "downloadFrom": "Télécharger depuis {{server}}"
+  },
+  "dialogs": {
+    "newFolder": "Nouveau dossier",
+    "folderName": "Nom du dossier",
+    "rename": "Renommer",
+    "newName": "Nouveau nom",
+    "create": "Créer",
+    "save": "Renommer",
+    "deleteLocal": "Mettre à la corbeille ?",
+    "deleteLocalBody_one": "{{count}} élément sera mis à la corbeille.",
+    "deleteLocalBody_other": "{{count}} éléments seront mis à la corbeille.",
+    "deleteRemote": "Supprimer sur {{server}} ?",
+    "deleteRemoteBody_one": "{{count}} élément sera supprimé définitivement sur le serveur, y compris tout le contenu des dossiers.",
+    "deleteRemoteBody_other": "{{count}} éléments seront supprimés définitivement sur le serveur, y compris tout le contenu des dossiers.",
+    "typeName": "Ce serveur appartient à un groupe sensible. Tapez son nom ({{name}}) pour confirmer :",
+    "delete": "Supprimer",
+    "moveToTrash": "Mettre à la corbeille",
+    "trashUnavailable": "La corbeille n'est pas disponible",
+    "trashUnavailableBody": "Ces éléments ne peuvent pas être mis à la corbeille. Les supprimer définitivement ? Cette action est irréversible.",
+    "deletePermanently": "Supprimer définitivement",
+    "andMore": "…et {{count}} de plus"
+  },
+  "queue": {
+    "title": "Transferts",
+    "empty": "Aucun transfert pour l'instant. Sélectionnez des fichiers et utilisez Envoyer ou Télécharger, ou faites-les glisser vers l'autre panneau.",
+    "cancel": "Annuler",
+    "cancelAll": "Tout annuler",
+    "retry": "Réessayer les échecs",
+    "details": "Détails",
+    "dismiss": "Retirer de la liste",
+    "clearFinished": "Retirer les terminés",
+    "to": "vers",
+    "from": "depuis",
+    "files": "{{done}} / {{total}} fichiers",
+    "speed": "{{speed}}/s",
+    "eta": "{{time}} restant",
+    "more_one": "+{{count}} autre",
+    "more_other": "+{{count}} autres",
+    "state": {
+      "queued": "En attente",
+      "running": "En cours",
+      "waiting_conflict": "En attente de votre décision",
+      "completed": "Terminé",
+      "partial": "Partiellement terminé",
+      "failed": "Échec",
+      "cancelled": "Annulé",
+      "retrying": "Connexion perdue — nouvelle tentative",
+      "interrupted": "Interrompu (l'application a été fermée)"
+    },
+    "summary": "{{done}} faits · {{skipped}} ignorés · {{excluded}} exclus · {{failed}} en échec",
+    "attempt": "tentative {{attempt}} sur {{max}}",
+    "retryIn": "prochaine tentative dans {{s}} s",
+    "resume": "Reprendre",
+    "protocol": {
+      "sftp": "SFTP",
+      "scp": "SCP"
+    },
+    "unknownTotal": "{{done}} transférés"
+  },
+  "conflict": {
+    "title": "« {{name}} » existe déjà",
+    "body": "La destination sur {{server}} contient déjà un élément de ce nom. Rien n'est remplacé sans votre décision.",
+    "source": "En cours de transfert",
+    "existing": "Déjà à la destination",
+    "folder": "Dossier",
+    "overwrite": "Remplacer",
+    "skip": "Ignorer",
+    "rename": "Garder les deux (sous « {{name}} »)",
+    "cancelTransfer": "Annuler le transfert",
+    "applyAll_one": "Appliquer aussi au conflit suivant",
+    "applyAll_other": "Appliquer aussi aux {{count}} conflits suivants",
+    "kindMismatch": "L'un est un fichier et l'autre un dossier : impossible de remplacer."
+  },
+  "results": {
+    "title": "Détails du transfert",
+    "status": {
+      "done": "Fait",
+      "skipped": "Ignoré",
+      "excluded": "Non transféré",
+      "failed": "Échec",
+      "cancelled": "Annulé"
+    },
+    "reason": {
+      "symlink": "Lien symbolique (non suivi)",
+      "special": "Fichier spécial",
+      "non_utf8": "Nom non valide en UTF-8",
+      "kind_mismatch": "Fichier et dossier de même nom",
+      "scp_newline": "Nom contenant un saut de ligne (impossible avec SCP)"
+    },
+    "none": "Rien à afficher.",
+    "onlyProblems": "Problèmes uniquement",
+    "copyReport": "Copier le rapport",
+    "copied": "Rapport copié"
+  },
+  "toast": {
+    "done": "Transfert terminé",
+    "partial": "Transfert terminé avec des problèmes",
+    "failed": "Échec du transfert"
+  }
+}

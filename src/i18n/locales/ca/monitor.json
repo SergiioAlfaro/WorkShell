@@ -1,0 +1,63 @@
+{
+  "every_one": "S'actualitza cada segon",
+  "every_other": "S'actualitza cada {{count}} segons",
+  "paused": "En pausa mentre la finestra està amagada",
+  "add": "Monitora un altre servidor",
+  "choose": "Connecta un servidor…",
+  "allWatched": "Tots els servidors estan connectats",
+  "connecting": "S'està connectant…",
+  "connectFailed": "No s'ha pogut connectar",
+  "empty": "Connecteu-vos a un servidor per veure'n la CPU, la memòria, els discos i el temps en marxa. No s'instal·la res al servidor: només es llegeixen fitxers i ordres estàndard.",
+  "waiting": "S'està esperant la primera lectura…",
+  "updated_one": "Actualitzat fa {{count}} segon",
+  "updated_other": "Actualitzat fa {{count}} segons",
+  "old_one": "Dades de fa {{count}} segon",
+  "old_other": "Dades de fa {{count}} segons",
+  "ended": "Sessió tancada",
+  "probeFailed": "La darrera lectura ha fallat; els valors mostrats són anteriors.",
+  "calculating": "S'està calculant… (calen dues lectures)",
+  "unavailable": "No disponible",
+  "cpu": {
+    "title": "CPU",
+    "percent": "{{value}} %",
+    "cores_one": "{{count}} nucli",
+    "cores_other": "{{count}} nuclis",
+    "chart": "Ús de CPU dels darrers 5 minuts"
+  },
+  "memory": {
+    "title": "Memòria",
+    "used": "{{used}} en ús de {{total}}",
+    "available": "{{value}} disponibles",
+    "swap": "intercanvi {{used}} de {{total}}"
+  },
+  "disks": {
+    "title": "Emmagatzematge",
+    "used": "{{used}} de {{total}}",
+    "none": "No hi ha sistemes de fitxers normals",
+    "more_one": "i {{count}} més",
+    "more_other": "i {{count}} més"
+  },
+  "uptime": {
+    "title": "Temps en marxa",
+    "dh": "{{d}} d {{h}} h",
+    "hm": "{{h}} h {{m}} min",
+    "m": "{{m}} min"
+  },
+  "load": {
+    "title": "Càrrega mitjana",
+    "hint": "1, 5 i 15 minuts"
+  },
+  "system": {
+    "title": "Sistema"
+  },
+  "problem": {
+    "line": "{{source}}: {{problem}}",
+    "file_missing": "no existeix o no es pot llegir",
+    "command_missing": "ordre no instal·lada",
+    "failed": "ha fallat (codi de sortida {{code}})",
+    "unexpected_output": "sortida no reconeguda",
+    "no_output": "sense resposta",
+    "notLinux": "El servidor fa servir {{system}}; el monitor només admet Linux.",
+    "unsupported": "El servidor no ha executat la sonda (no té intèrpret POSIX)."
+  }
+}

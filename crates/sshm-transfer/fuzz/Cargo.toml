@@ -1,0 +1,32 @@
+[package]
+name = "sshm-transfer-fuzz"
+version = "0.0.0"
+publish = false
+license = "GPL-3.0-or-later"
+edition = "2024"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+sshm-transfer = { path = ".." }
+tokio = { version = "1.54.1", features = ["rt", "io-util"] }
+tokio-util = "0.7.20"
+
+# Not part of the main workspace.
+[workspace]
+
+[[bin]]
+name = "scp_receive"
+path = "fuzz_targets/scp_receive.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "scp_header"
+path = "fuzz_targets/scp_header.rs"
+test = false
+doc = false
+bench = false

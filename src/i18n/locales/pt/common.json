@@ -1,0 +1,42 @@
+{
+  "appName": "WorkShell",
+  "actions": {
+    "continue": "Continuar",
+    "back": "Voltar",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "saved": "Guardado",
+    "close": "Fechar",
+    "lock": "Bloquear",
+    "unlock": "Desbloquear",
+    "retry": "Tentar novamente"
+  },
+  "states": {
+    "loading": "A carregar…",
+    "working": "A processar…",
+    "empty": "Ainda nada"
+  },
+  "theme": {
+    "light": "Claro",
+    "dark": "Escuro",
+    "system": "Sistema",
+    "toggle": "Mudar tema"
+  },
+  "time": {
+    "seconds_one": "{{count}} segundo",
+    "seconds_other": "{{count}} segundos"
+  },
+  "statusBar": {
+    "sessions_one": "{{count}} sessão",
+    "sessions_other": "{{count}} sessões",
+    "transfers_one": "{{count}} transferência",
+    "transfers_other": "{{count}} transferências",
+    "lockedIn": "Bloqueio automático após {{minutes}} min de inatividade",
+    "autoLockOff": "Bloqueio automático desativado"
+  },
+  "comingSoon": {
+    "title": "{{module}}",
+    "body": "Este módulo está planeado e chegará numa próxima versão.",
+    "badge": "Em breve"
+  }
+}

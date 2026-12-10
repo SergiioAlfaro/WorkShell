@@ -1,0 +1,149 @@
+{
+  "local": "Local",
+  "remote": "Remot",
+  "panel": {
+    "back": "Enrere",
+    "forward": "Endavant",
+    "up": "Carpeta superior",
+    "home": "Carpeta personal",
+    "refresh": "Actualitza (F5)",
+    "path": "Camí",
+    "newFolder": "Carpeta nova (F7)",
+    "rename": "Canvia el nom (F2)",
+    "delete": "Elimina (Supr)",
+    "showHidden": "Mostra els fitxers ocults",
+    "empty": "Aquesta carpeta és buida",
+    "loading": "S'està carregant…",
+    "items_one": "{{count}} element",
+    "items_other": "{{count}} elements",
+    "selected_one": "{{count}} seleccionat",
+    "selected_other": "{{count}} seleccionats",
+    "lossyName": "Aquest nom no és UTF-8 vàlid i no es pot fer servir aquí"
+  },
+  "columns": {
+    "name": "Nom",
+    "size": "Mida",
+    "modified": "Modificat",
+    "sortedAsc": ", ordre ascendent",
+    "sortedDesc": ", ordre descendent"
+  },
+  "server": {
+    "choose": "Trieu un servidor",
+    "placeholder": "Seleccioneu un servidor…",
+    "connecting": "S'està connectant…",
+    "disconnect": "Tanca el tauler remot",
+    "noServer": "Trieu un servidor per explorar-ne els fitxers.",
+    "sftpUnavailable": "Aquest servidor no ofereix SFTP: es fa servir el mode només SCP, sense exploració.",
+    "lost": "S'ha perdut la connexió amb el servidor.",
+    "reconnect": "Torna't a connectar",
+    "scpMode": "Mode només SCP",
+    "scpModeBody": "Aquest servidor no té SFTP, o la connexió està configurada amb SCP: no es poden llistar carpetes. Pugeu a una carpeta que indiqueu o baixeu camins que conegueu.",
+    "destination": "Carpeta de destinació de la pujada",
+    "downloadPaths": "Camins per baixar (un per línia)",
+    "downloadPathsHint": "Camins absoluts al servidor, p. ex. /var/log/syslog"
+  },
+  "actions": {
+    "upload": "Puja",
+    "download": "Baixa",
+    "uploadTo": "Puja a {{server}}",
+    "downloadFrom": "Baixa de {{server}}"
+  },
+  "dialogs": {
+    "newFolder": "Carpeta nova",
+    "folderName": "Nom de la carpeta",
+    "rename": "Canvia el nom",
+    "newName": "Nom nou",
+    "create": "Crea",
+    "save": "Canvia el nom",
+    "deleteLocal": "Voleu enviar-ho a la paperera?",
+    "deleteLocalBody_one": "S'enviarà {{count}} element a la paperera.",
+    "deleteLocalBody_other": "S'enviaran {{count}} elements a la paperera.",
+    "deleteRemote": "Voleu eliminar-ho a {{server}}?",
+    "deleteRemoteBody_one": "S'eliminarà definitivament {{count}} element del servidor, amb tot el contingut de les carpetes.",
+    "deleteRemoteBody_other": "S'eliminaran definitivament {{count}} elements del servidor, amb tot el contingut de les carpetes.",
+    "typeName": "Aquest servidor pertany a un grup sensible. Escriviu-ne el nom ({{name}}) per confirmar-ho:",
+    "delete": "Elimina",
+    "moveToTrash": "Envia a la paperera",
+    "trashUnavailable": "La paperera no està disponible",
+    "trashUnavailableBody": "Aquests elements no es poden enviar a la paperera. Voleu eliminar-los definitivament? No es pot desfer.",
+    "deletePermanently": "Elimina definitivament",
+    "andMore": "…i {{count}} més"
+  },
+  "queue": {
+    "title": "Transferències",
+    "empty": "Encara no hi ha transferències. Seleccioneu fitxers i feu servir Puja o Baixa, o arrossegueu-los a l'altre tauler.",
+    "cancel": "Cancel·la",
+    "cancelAll": "Cancel·la-les totes",
+    "retry": "Reintenta les fallides",
+    "details": "Detalls",
+    "dismiss": "Treu de la llista",
+    "clearFinished": "Treu les acabades",
+    "to": "a",
+    "from": "des de",
+    "files": "{{done}} / {{total}} fitxers",
+    "speed": "{{speed}}/s",
+    "eta": "en queden {{time}}",
+    "more_one": "+{{count}} més",
+    "more_other": "+{{count}} més",
+    "state": {
+      "queued": "En cua",
+      "running": "En curs",
+      "waiting_conflict": "Esperant la vostra decisió",
+      "completed": "Completada",
+      "partial": "Completada parcialment",
+      "failed": "Fallida",
+      "cancelled": "Cancel·lada",
+      "retrying": "Connexió perduda: s'està reintentant",
+      "interrupted": "Interrompuda (es va tancar l'aplicació)"
+    },
+    "summary": "{{done}} fets · {{skipped}} omesos · {{excluded}} exclosos · {{failed}} fallits",
+    "attempt": "intent {{attempt}} de {{max}}",
+    "retryIn": "proper intent d'aquí a {{s}} s",
+    "resume": "Reprèn",
+    "protocol": {
+      "sftp": "SFTP",
+      "scp": "SCP"
+    },
+    "unknownTotal": "{{done}} transferits"
+  },
+  "conflict": {
+    "title": "«{{name}}» ja existeix",
+    "body": "La destinació a {{server}} ja té un element amb aquest nom. No se substitueix res sense la vostra decisió.",
+    "source": "El que es transfereix",
+    "existing": "El que ja hi ha a la destinació",
+    "folder": "Carpeta",
+    "overwrite": "Substitueix",
+    "skip": "Omet",
+    "rename": "Conserva tots dos (com a «{{name}}»)",
+    "cancelTransfer": "Cancel·la la transferència",
+    "applyAll_one": "Aplica-ho també al conflicte següent",
+    "applyAll_other": "Aplica-ho també als {{count}} conflictes següents",
+    "kindMismatch": "Un és un fitxer i l'altre una carpeta: no es pot substituir."
+  },
+  "results": {
+    "title": "Detalls de la transferència",
+    "status": {
+      "done": "Fet",
+      "skipped": "Omès",
+      "excluded": "No transferit",
+      "failed": "Fallit",
+      "cancelled": "Cancel·lat"
+    },
+    "reason": {
+      "symlink": "Enllaç simbòlic (no se segueix)",
+      "special": "Fitxer especial",
+      "non_utf8": "El nom no és UTF-8 vàlid",
+      "kind_mismatch": "Fitxer i carpeta amb el mateix nom",
+      "scp_newline": "Nom amb un salt de línia (no és possible amb SCP)"
+    },
+    "none": "No hi ha res a mostrar.",
+    "onlyProblems": "Només els problemes",
+    "copyReport": "Copia l'informe",
+    "copied": "S'ha copiat l'informe"
+  },
+  "toast": {
+    "done": "Transferència completada",
+    "partial": "La transferència ha acabat amb problemes",
+    "failed": "La transferència ha fallat"
+  }
+}

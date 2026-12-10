@@ -1,0 +1,21 @@
+[package]
+name = "sshm-monitor"
+version.workspace = true
+license.workspace = true
+authors.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+getrandom = "0.4.4"
+serde = { version = "1.0.230", features = ["derive"] }
+ts-rs = "12.0.1"
+
+[dev-dependencies]
+tokio = { version = "1.54.1", features = ["rt", "rt-multi-thread", "macros", "time"] }
+sshm-ssh = { path = "../sshm-ssh" }
+secrecy = "0.10.3"
+
+[lints]
+workspace = true

@@ -1,0 +1,52 @@
+{
+  "welcome": {
+    "title": "Us donem la benvinguda a WorkShell",
+    "body": "Gestioneu els vostres servidors SSH, obriu terminals i transferiu fitxers des d'un lloc segur.",
+    "language": "Llengua",
+    "steps": "Pas {{current}} de {{total}}"
+  },
+  "explain": {
+    "title": "Com es protegeixen les vostres dades",
+    "p1": "Tot el que WorkShell desa en aquest ordinador —servidors, configuració, historial i contrasenyes— es guarda en una base de dades xifrada.",
+    "p2": "La clau que l'obre deriva d'una contrasenya mestra que només coneixeu vós. No es desa enlloc i ningú no la pot recuperar per vós.",
+    "warningTitle": "No hi ha recuperació",
+    "warning": "Si oblideu la contrasenya mestra, les dades desades no es poden recuperar. Caldria restablir l'aplicació i començar de nou.",
+    "tip": "Consell: una frase de quatre o més paraules sense relació és llarga, forta i fàcil de recordar."
+  },
+  "create": {
+    "title": "Creeu la contrasenya mestra",
+    "password": "Contrasenya mestra",
+    "confirm": "Repetiu la contrasenya mestra",
+    "ack": "Entenc que aquesta contrasenya no es pot recuperar.",
+    "submit": "Crea i continua",
+    "creating": "S'estan xifrant les dades… triga un moment",
+    "mismatch": "Les contrasenyes no coincideixen.",
+    "requirements": "Com a mínim 12 caràcters, que no sigui una paraula o seqüència habitual."
+  },
+  "strength": {
+    "label": "Robustesa",
+    "0": "Molt feble",
+    "1": "Feble",
+    "2": "Acceptable",
+    "3": "Forta",
+    "4": "Molt forta"
+  },
+  "unlock": {
+    "title": "WorkShell està bloquejat",
+    "subtitle": "Introduïu la contrasenya mestra per continuar.",
+    "password": "Contrasenya mestra",
+    "submit": "Desbloqueja",
+    "unlocking": "S'està desbloquejant…",
+    "forgot": "Heu oblidat la contrasenya mestra?",
+    "throttled": "Massa intents. Torneu-ho a provar d'aquí a {{seconds}} s.",
+    "lockedReasonInactivity": "S'ha bloquejat després d'un període d'inactivitat.",
+    "lockedReasonManual": "Bloquejat."
+  },
+  "reset": {
+    "title": "Restableix WorkShell",
+    "body": "Sense la contrasenya mestra no es poden obrir les dades xifrades. Restablir elimina definitivament tots els servidors, la configuració, les contrasenyes desades i l'historial d'WorkShell. Les claus SSH i els fitxers de ~/.ssh no es toquen.",
+    "instruction": "Escriviu RESET per confirmar-ho.",
+    "placeholder": "RESET",
+    "confirm": "Elimina-ho tot i comença de nou"
+  }
+}

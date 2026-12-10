@@ -1,0 +1,15 @@
+{
+  "dashboard": "Panela",
+  "connections": "Konexioak",
+  "transfer": "Fitxategi-transferentzia",
+  "terminal": "Terminala",
+  "monitor": "Urruneko monitorea",
+  "history": "Historia",
+  "groups": "Taldeak",
+  "settings": "Ezarpenak",
+  "help": "Laguntza / Honi buruz",
+  "collapse": "Tolestu alboko barra",
+  "expand": "Zabaldu alboko barra",
+  "main": "Nabigazio nagusia",
+  "bulk": "Eragiketa masiboak"
+}

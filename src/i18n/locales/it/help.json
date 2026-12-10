@@ -1,0 +1,59 @@
+{
+  "start": {
+    "title": "Primi passi",
+    "connect": "Aggiungi un server in Connessioni (o importa il tuo ~/.ssh/config) e connettiti: la prima volta verifica l'impronta del server prima di accettarla.",
+    "terminal": "Apri un terminale dalla connessione. La scheda indica sempre su quale server ti trovi.",
+    "transfer": "In Trasferimento file scegli il server e sposta i file tra i due pannelli con i pulsanti, F5 o trascinandoli.",
+    "monitor": "Il monitoraggio remoto mostra processore, memoria e dischi dei server a cui sei connesso, senza installarvi nulla.",
+    "lock": "Blocca l'applicazione con Ctrl+L quando ti allontani; le sessioni restano aperte."
+  },
+  "shortcuts": {
+    "title": "Scorciatoie da tastiera",
+    "areas": {
+      "global": "Ovunque",
+      "terminal": "Terminale",
+      "files": "Pannelli dei file"
+    },
+    "actions": {
+      "sections": "Vai a una sezione (nell'ordine della barra laterale)",
+      "lock": "Blocca",
+      "lockAnywhere": "Blocca, anche da un terminale",
+      "sidebar": "Comprimi o espandi la barra laterale",
+      "settings": "Impostazioni",
+      "help": "Questo aiuto",
+      "newTab": "Nuovo terminale sullo stesso server",
+      "closeTab": "Chiudi terminale",
+      "nextTab": "Terminale successivo",
+      "previousTab": "Terminale precedente",
+      "copy": "Copia la selezione",
+      "paste": "Incolla (chiede prima se ci sono più righe)",
+      "find": "Cerca nel terminale",
+      "move": "Sposta la selezione",
+      "open": "Apri cartella",
+      "up": "Cartella superiore",
+      "rename": "Rinomina",
+      "transfer": "Trasferisci all'altro pannello",
+      "newFolder": "Nuova cartella",
+      "delete": "Elimina (chiede prima)",
+      "selectAll": "Seleziona tutto"
+    },
+    "terminalNote": "In un terminale, le scorciatoie con solo Ctrl vanno al server (Ctrl+C, Ctrl+L…); quelle dell'applicazione usano Ctrl+Maiusc."
+  },
+  "about": {
+    "title": "Informazioni su WorkShell",
+    "version": "Versione",
+    "author": "Autore",
+    "license": "Licenza",
+    "licenseName": "Licenza Pubblica Generica GNU, versione 3 o successiva",
+    "data": "I tuoi dati",
+    "dataLink": "Posizione, copia di sicurezza ed esportazione nelle impostazioni"
+  },
+  "components": {
+    "title": "Componenti di terze parti",
+    "summary": "{{rust}} pacchetti Rust e {{npm}} pacchetti JavaScript, ciascuno con la propria licenza.",
+    "filter": "Filtra per nome o licenza",
+    "name": "Componente",
+    "version": "Versione",
+    "license": "Licenza"
+  }
+}

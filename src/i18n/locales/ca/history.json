@@ -1,0 +1,104 @@
+{
+  "tabs": {
+    "label": "Historial",
+    "activity": "Activitat",
+    "commands": "Ordres"
+  },
+  "filters": {
+    "search": "Cerca",
+    "searchPlaceholder": "Servidor, camí, nom de fitxer, codi d'error…",
+    "server": "Servidor",
+    "allServers": "Tots els servidors",
+    "outcome": "Resultat",
+    "allOutcomes": "Qualsevol resultat",
+    "from": "Des de",
+    "to": "Fins a",
+    "categories": "Categories",
+    "reset": "Treu els filtres"
+  },
+  "categories": {
+    "connection": "Connexió",
+    "authentication": "Autenticació",
+    "host_key": "Clau de servidor",
+    "transfer": "Transferència",
+    "file_operation": "Operació de fitxers",
+    "security": "Seguretat",
+    "application": "Aplicació",
+    "error": "Error",
+    "bulk_operation": "Operació massiva"
+  },
+  "outcomes": {
+    "success": "Correcte",
+    "failure": "Fallit",
+    "cancelled": "Cancel·lat"
+  },
+  "severities": {
+    "info": "Informació",
+    "warning": "Avís",
+    "error": "Error"
+  },
+  "columns": {
+    "date": "Data",
+    "category": "Categoria",
+    "action": "Esdeveniment",
+    "server": "Servidor",
+    "outcome": "Resultat",
+    "duration": "Durada"
+  },
+  "ms": "{{value}} ms",
+  "total_one": "{{count}} esdeveniment",
+  "total_other": "{{count}} esdeveniments",
+  "loading": "S'està carregant…",
+  "empty": "Encara no s'ha registrat res.",
+  "emptyFiltered": "Res no coincideix amb aquests filtres.",
+  "detail": {
+    "title": "Detall de l'esdeveniment",
+    "date": "Data",
+    "severity": "Gravetat",
+    "session": "Sessió",
+    "transfer": "Transferència",
+    "details": "Detalls"
+  },
+  "export": {
+    "button": "Exporta",
+    "title": "Exporta l'historial",
+    "description": "Els esdeveniments que compleixen els filtres actuals es desen al fitxer que trieu.",
+    "format": "Format",
+    "csv": "CSV (fulls de càlcul)",
+    "json": "JSON",
+    "run": "Tria el fitxer i exporta",
+    "secrets": "Les contrasenyes, les claus i altres secrets no formen mai part de l'historial, i l'exportació omet qualsevol camp que en pogués contenir.",
+    "includeCommands_one": "Inclou també l'historial d'ordres ({{count}} línia)",
+    "includeCommands_other": "Inclou també l'historial d'ordres ({{count}} línies)",
+    "includeCommandsHint": "Les ordres escrites poden revelar informació sensible. Només s'exporten si marqueu aquesta casella.",
+    "done_one": "S'ha exportat {{count}} esdeveniment",
+    "done_other": "S'han exportat {{count}} esdeveniments",
+    "doneCommands": "{{path}} (amb {{count}} línies d'ordres)"
+  },
+  "clear": {
+    "button": "Neteja",
+    "title": "Neteja l'historial",
+    "description": "Els esdeveniments esborrats no es poden recuperar. Es conserva un registre que s'ha netejat l'historial.",
+    "older": "Esdeveniments anteriors al",
+    "olderDate": "Data",
+    "server": "Tots els esdeveniments de {{server}}",
+    "serverHint": "Tots els esdeveniments d'un servidor (trieu-lo abans al filtre Servidor)",
+    "all": "Tot l'historial d'activitat",
+    "run": "Esborra",
+    "done_one": "S'ha esborrat {{count}} esdeveniment",
+    "done_other": "S'han esborrat {{count}} esdeveniments"
+  },
+  "commands": {
+    "on": "L'historial d'ordres està activat: es desen, xifrades, les línies que escriviu als terminals.",
+    "off": "L'historial d'ordres està desactivat (és el predeterminat), així que no es registra res.",
+    "settings": "Canvia-ho a la configuració",
+    "approximate": "Aproximat: es reconstrueix a partir del que s'ha teclejat i mostrat, no del que ha executat l'intèrpret. No es registra res dins d'editors o programes a pantalla completa ni mentre l'entrada està oculta (contrasenyes).",
+    "empty": "No hi ha ordres registrades.",
+    "clear": "Esborra l'historial d'ordres",
+    "clearTitle": "Voleu esborrar l'historial d'ordres?",
+    "clearDescription_one": "S'esborrarà {{count}} línia. No es pot desfer.",
+    "clearDescription_other": "S'esborraran {{count}} línies. No es pot desfer.",
+    "cleared_one": "S'ha esborrat {{count}} línia",
+    "cleared_other": "S'han esborrat {{count}} línies"
+  }
+}

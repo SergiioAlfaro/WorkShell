@@ -1,0 +1,79 @@
+{
+  "title": "Panela",
+  "summary": {
+    "title": "Laburpena",
+    "servers": "Erregistratutako zerbitzariak",
+    "favorites": "Gogokoak",
+    "sessions": "Konexio aktiboak",
+    "transfers": "Abian dauden transferentziak"
+  },
+  "favorites": {
+    "title": "Gogokoak",
+    "empty": "Markatu zerbitzariak gogoko gisa klik batekin iristeko.",
+    "connect": "Terminala"
+  },
+  "recentConnections": {
+    "title": "Azken konexioak",
+    "empty": "Zure konexioak hemen agertuko dira.",
+    "never": "inoiz ez"
+  },
+  "transfers": {
+    "title": "Transferentziak",
+    "empty": "Oraindik ez dago transferentziarik.",
+    "progress": "% {{pct}} · {{done}} / {{total}}"
+  },
+  "errors": {
+    "title": "Azken abisuak eta erroreak",
+    "empty": "Ez dago abisurik ez errorerik. Dena ondo."
+  },
+  "activity": {
+    "title": "Azken jarduera",
+    "empty": "Oraindik ez dago jarduerarik."
+  },
+  "status": {
+    "title": "Zerbitzarien egoera",
+    "empty": "Egoera zerbitzarietara konektatzean agertzen da.",
+    "cpu": "PUZ % {{value}}",
+    "memory": "memoria % {{value}}",
+    "age_one": "duela minutu {{count}} irakurria",
+    "age_other": "duela {{count}} minutu irakurria",
+    "noMetrics": "Oraindik ez dago monitorearen irakurketarik",
+    "openMonitor": "Ireki urruneko monitorea"
+  },
+  "quick": {
+    "title": "Ekintza azkarrak",
+    "newConnection": "Konexio berria",
+    "importConfig": "Inportatu ~/.ssh/config",
+    "openTransfers": "Ireki fitxategi-transferentzia",
+    "soon": "Laster erabilgarri",
+    "terminal": "Terminala",
+    "monitor": "Urruneko monitorea",
+    "history": "Historia"
+  },
+  "firstRun": {
+    "title": "Sortu zure lehen konexioa",
+    "body": "Gehitu zerbitzari bat edo inportatu ~/.ssh/config fitxategian dituzun ostalariak."
+  },
+  "cards": {
+    "status": "Zerbitzarien egoera",
+    "quick_actions": "Ekintza azkarrak",
+    "stats": "Laburpena",
+    "active_sessions": "Konexio aktiboak",
+    "favorites": "Gogokoak",
+    "recent_connections": "Azken konexioak",
+    "transfers": "Transferentziak",
+    "recent_errors": "Azken abisuak eta erroreak",
+    "recent_activity": "Azken jarduera"
+  },
+  "customize": {
+    "start": "Pertsonalizatu",
+    "done": "Eginda",
+    "reset": "Leheneratu diseinu lehenetsia",
+    "up": "Igo",
+    "down": "Jaitsi",
+    "hide": "Ezkutatu txartela",
+    "hidden": "Ezkutatutako txartelak",
+    "cardActions": "Ordenatu: «{{card}}»",
+    "allHidden": "Txartel guztiak ezkutatuta daude. Erabili Pertsonalizatu berriro erakusteko."
+  }
+}

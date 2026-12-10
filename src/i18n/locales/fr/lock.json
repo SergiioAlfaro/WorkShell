@@ -1,0 +1,52 @@
+{
+  "welcome": {
+    "title": "Bienvenue dans WorkShell",
+    "body": "Gérez vos serveurs SSH, ouvrez des terminaux et transférez des fichiers depuis un seul endroit sûr.",
+    "language": "Langue",
+    "steps": "Étape {{current}} sur {{total}}"
+  },
+  "explain": {
+    "title": "Comment vos données sont protégées",
+    "p1": "Tout ce que WorkShell enregistre sur cet ordinateur — serveurs, paramètres, historique et mots de passe — est conservé dans une base de données chiffrée.",
+    "p2": "La clé qui l'ouvre est dérivée d'un mot de passe principal que vous seul connaissez. Il n'est enregistré nulle part et personne ne peut le récupérer pour vous.",
+    "warningTitle": "Aucune récupération possible",
+    "warning": "Si vous oubliez le mot de passe principal, les données enregistrées sont irrécupérables. Il faudrait réinitialiser l'application et recommencer.",
+    "tip": "Astuce : une phrase de quatre mots ou plus sans rapport entre eux est longue, robuste et facile à retenir."
+  },
+  "create": {
+    "title": "Créez votre mot de passe principal",
+    "password": "Mot de passe principal",
+    "confirm": "Répétez le mot de passe principal",
+    "ack": "Je comprends que ce mot de passe ne peut pas être récupéré.",
+    "submit": "Créer et continuer",
+    "creating": "Chiffrement de vos données… cela prend un instant",
+    "mismatch": "Les mots de passe ne correspondent pas.",
+    "requirements": "Au moins 12 caractères, pas un mot ni une suite courante."
+  },
+  "strength": {
+    "label": "Robustesse",
+    "0": "Très faible",
+    "1": "Faible",
+    "2": "Moyenne",
+    "3": "Forte",
+    "4": "Très forte"
+  },
+  "unlock": {
+    "title": "WorkShell est verrouillé",
+    "subtitle": "Saisissez votre mot de passe principal pour continuer.",
+    "password": "Mot de passe principal",
+    "submit": "Déverrouiller",
+    "unlocking": "Déverrouillage…",
+    "forgot": "Mot de passe principal oublié ?",
+    "throttled": "Trop de tentatives. Réessayez dans {{seconds}} s.",
+    "lockedReasonInactivity": "Verrouillé après une période d'inactivité.",
+    "lockedReasonManual": "Verrouillé."
+  },
+  "reset": {
+    "title": "Réinitialiser WorkShell",
+    "body": "Sans le mot de passe principal, les données chiffrées ne peuvent pas être ouvertes. La réinitialisation supprime définitivement les serveurs, paramètres, mots de passe enregistrés et l'historique de WorkShell. Vos clés SSH et vos fichiers ~/.ssh ne sont pas modifiés.",
+    "instruction": "Tapez RESET pour confirmer.",
+    "placeholder": "RESET",
+    "confirm": "Tout supprimer et recommencer"
+  }
+}
