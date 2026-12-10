@@ -18,7 +18,14 @@ fi
 if command -v desktop-file-validate >/dev/null; then
   tmp=$(mktemp -d)
   dpkg-deb -x "$deb" "$tmp"
-  desktop-file-validate "$tmp/usr/share/applications/workshell.desktop"
+  # desktop-file-utils < 0.27 (Debian 12, the build system, ADR-16) does not
+  # know Desktop Entry spec 1.5: ignore only those two errors there.
+  out=$(desktop-file-validate "$tmp/usr/share/applications/workshell.desktop" 2>&1) || true
+  dfu=$(dpkg-query -W -f='${Version}' desktop-file-utils 2>/dev/null || echo 0)
+  if dpkg --compare-versions "$dfu" lt 0.27; then
+    out=$(printf '%s\n' "$out" | grep -v -e 'value "1.5" for key "Version"' -e 'key "SingleMainWindow"' || true)
+  fi
+  if [ -n "$out" ]; then printf '%s\n' "$out" >&2; rm -r -- "$tmp"; exit 1; fi
   rm -r -- "$tmp"
 fi
 echo "$deb"

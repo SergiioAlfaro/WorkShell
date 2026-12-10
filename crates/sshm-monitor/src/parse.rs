@@ -393,7 +393,7 @@ pub fn uptime_cmd(lines: &[String]) -> Option<u64> {
             if m >= 60 || unit.is_some() {
                 return None;
             }
-            h * 3600 + m * 60
+            h.checked_mul(3600)?.checked_add(m * 60)?
         } else {
             let n: u64 = first.parse().ok()?;
             match unit? {
@@ -625,6 +625,15 @@ proc                     0        0         0       0% /proc",
         assert_eq!(w[0].filesystem, "/dev/mapper/very-long-volume-name");
         assert!(df(&l("not df")).is_none());
         assert!(df(&l("Filesystem x\ngarbage line here x y z")).is_none());
+    }
+
+    #[test]
+    fn uptime_huge_hours_is_rejected_not_panic() {
+        // Found by fuzzing (probe_output): h * 3600 overflowed.
+        let l = vec![" 10:00:00 up 99999999999999999:00,  1 user".to_string()];
+        assert_eq!(uptime_cmd(&l), None);
+        let l = vec![" 10:00:00 up 2:03,  1 user".to_string()];
+        assert_eq!(uptime_cmd(&l), Some(2 * 3600 + 3 * 60));
     }
 
     #[test]
