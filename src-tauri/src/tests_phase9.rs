@@ -64,6 +64,27 @@ fn the_sequence() -> PortKnocking {
     ])
 }
 
+/// Tests that use the shared knock server (its firewall state) run one at a
+/// time: one test's right sequence or reset must not affect another's.
+static KNOCK_SERVER: tokio::sync::Mutex<()> = tokio::sync::Mutex::const_new(());
+
+/// Waits (up to 10 s) for an activity event: the session's "failed" event is
+/// emitted just before the failure is written to the activity log.
+async fn wait_activity(
+    st: &AppState,
+    cats: Vec<ActivityCategory>,
+    found: impl Fn(&sshm_core::activity::ActivityEvent) -> bool,
+) -> Vec<sshm_core::activity::ActivityEvent> {
+    let until = Instant::now() + Duration::from_secs(10);
+    loop {
+        let ev = activity(st, cats.clone()).await;
+        if ev.iter().any(&found) || Instant::now() > until {
+            return ev;
+        }
+        tokio::time::sleep(Duration::from_millis(50)).await;
+    }
+}
+
 async fn activity(
     st: &AppState,
     cats: Vec<ActivityCategory>,
@@ -585,15 +606,24 @@ fn alice(name: &str, host: &str, port: u16) -> sshm_core::model::ConnectionInput
     i
 }
 
-async fn knock_world() -> Option<(tempfile::TempDir, Arc<AppState>, Events, String)> {
+type KnockWorld = (
+    tempfile::TempDir,
+    Arc<AppState>,
+    Events,
+    String,
+    tokio::sync::MutexGuard<'static, ()>,
+);
+
+async fn knock_world() -> Option<KnockWorld> {
     if !ssh_enabled() {
         return None;
     }
     let host = knock_host()?;
+    let guard = KNOCK_SERVER.lock().await;
     reset_knock_firewall();
     let dir = tempfile::tempdir().unwrap();
     let (st, events) = unlocked(dir.path()).await;
-    Some((dir, st, events, host))
+    Some((dir, st, events, host, guard))
 }
 
 fn steps_of(events: &Events, attempt: &str) -> Vec<(String, String)> {
@@ -613,7 +643,7 @@ fn steps_of(events: &Events, attempt: &str) -> Vec<(String, String)> {
 
 #[tokio::test]
 async fn ssh_knocking_opens_the_port_and_the_session_connects() {
-    let Some((_d, st, events, host)) = knock_world().await else {
+    let Some((_d, st, events, host, _knock)) = knock_world().await else {
         return;
     };
     let answers = auto_answer(st.clone(), events.clone(), HostKeyDecision::AcceptOnce);
@@ -659,7 +689,7 @@ async fn ssh_knocking_opens_the_port_and_the_session_connects() {
 
 #[tokio::test]
 async fn ssh_wrong_sequence_fails_with_retries_and_no_ssh_attempt() {
-    let Some((_d, st, events, host)) = knock_world().await else {
+    let Some((_d, st, events, host, _knock)) = knock_world().await else {
         return;
     };
     let answers = auto_answer(st.clone(), events.clone(), HostKeyDecision::AcceptOnce);
@@ -688,7 +718,10 @@ async fn ssh_wrong_sequence_fails_with_retries_and_no_ssh_attempt() {
         steps.iter().all(|(s, _)| s == "resolve" || s == "knock"),
         "{steps:?}"
     );
-    let ev = activity(&st, vec![ActivityCategory::Connection]).await;
+    let ev = wait_activity(&st, vec![ActivityCategory::Connection], |e| {
+        e.action == "connect_failed" && e.details["code"] == "PORT_KNOCK_FAILED"
+    })
+    .await;
     let failed = ev.iter().find(|e| e.action == "port_knock_failed").unwrap();
     assert_eq!(failed.details["attempts"], 2);
     assert!(
@@ -735,7 +768,10 @@ async fn ssh_bulk_command_reports_each_server_independently() {
     let mut down = alice("down", "127.0.0.1", 1);
     down.options.connect_timeout_secs = 3;
     ids.push(st.connection_save(None, down).await.unwrap().id);
+    // Held until the end of the test: it knocks on the shared knock server.
+    let mut _knock = None;
     if let Some(host) = knock_host() {
+        _knock = Some(KNOCK_SERVER.lock().await);
         reset_knock_firewall();
         let mut k = alice("knock", &host, 22);
         k.port_knocking = Some(the_sequence());
